@@ -69,10 +69,10 @@ No hay que quitar el driver WiFi del sistema: se suelta solo cuando la app abre 
 ## 4. El primer vídeo
 
 1. Enciende el VTX en un sitio ventilado y **con la antena puesta**. Sin antena se puede quemar.
-2. Abre la app. Conecta el adaptador sola: el chip tarda unos segundos en arrancar (algo más si antes tiene que pasar
-   de USB 2 a USB 3). Cuando está listo, abajo a la izquierda pone **Conectado**.
-3. La primera vez escanea toda la banda y, al terminar, muestra el piloto analógico con más señal. Las siguientes
-   veces vuelve al último canal que viste.
+2. Abre la app. El adaptador se conecta solo: el chip tarda unos segundos en arrancar (algo más si antes tiene que
+   pasar de USB 2 a USB 3). Cuando está listo, abajo a la izquierda pone **Conectado**.
+3. La primera vez, la app escanea toda la banda y, al terminar, muestra el piloto analógico con más señal. Las
+   siguientes veces vuelve al último canal que viste.
 
 ![La sección Vídeo: los pilotos encontrados a la izquierda y la imagen a la derecha](img/video-es.png)
 
