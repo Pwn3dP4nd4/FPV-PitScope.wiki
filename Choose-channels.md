@@ -1,0 +1,84 @@
+# Choose 5.8 GHz channels
+
+***English** · [Español](Elegir-canales)*
+
+How to share out channels between several pilots with the **5.8 GHz channels** section. For how the recommendation is
+worked out, see [5.8 GHz analyzer](Channel-analyzer).
+
+![The 5.8 GHz analyzer in demo mode, with four recommended channels](img/channels-en.png)
+
+*Simulated data from demo mode.*
+
+## Step by step
+
+1. **Put the adapter where you will receive the video.** The analyzer only measures what reaches that spot.
+2. **Turn off your group's VTXs.** If one has to stay on, see [Pilots on the air](#pilots-on-the-air).
+3. **Tick the bands** that every VTX supports. The **▾** next to each band lets you leave out single channels.
+   Leaving out the channels at the ends shortens the sweep. The L band is unticked by default.
+4. **Set how many pilots fly together**, with analog and HDZero counted separately. Only tick **HDZero narrow mode**
+   if every HDZero pilot uses it.
+5. **Choose the WiFi rules** for where you fly: *Europe* or *USA and others*. They only tell the app which channels a
+   WiFi network can use. They do not check which video channels are legal.
+6. Press **Start analysis** and wait **at least a minute**. A WiFi network with no traffic may not show up in the first
+   sweeps.
+7. Hand out the **Recommended** channels and press **Stop**.
+
+> **Legal limits:** the app chooses from the bands you tick, but it does not know which ones are allowed where you fly.
+> Check first; there is more in [Regulations](Channel-analyzer#regulations).
+
+## Read the graph
+
+| What you see | What it means |
+|---|---|
+| Blue area above the axis | Average level over the noise: what is there almost all the time |
+| Orange line | Strongest recent burst: what comes and goes |
+| Brown background | Bursty interference, typical of WiFi |
+| Blue or purple vertical band | Recommended channel, analog or HDZero |
+| Red dashed vertical line | A pilot on the air that is not taken as yours |
+| **WiFi 165** | A WiFi network that was seen. The dashed part is what it could grow to use |
+| **Sweep** bar | The bright part has just been measured |
+
+Below it there is a mark for each analog and HDZero channel: **green** (clean), **yellow** (some interference) or
+**red** (busy or noisy). Move the mouse over the graph to see the frequency, channel and measured levels.
+
+In the **Recommendation** tab, each channel has:
+
+- **Interference**: the average level across the channel. Lower is better.
+- **Bursts**: the share of the time that intermittent signals hit the channel. The closer to 0 %, the better.
+- **Notes**: other problems, such as a nearby WiFi network or a pilot that is too close.
+
+**Remember** sets how many sweeps are averaged. With fewer, changes show sooner. With more, the result is steadier.
+
+## Pin channels already handed out
+
+If someone cannot change channel, **pin** it and the app will look for compatible channels for everyone else:
+
+- tick **Pin** on its row in the table, or
+- **right-click the channel's mark** on the graph. This lets you pin any channel, even one that is not recommended.
+
+Pinned channels count towards the total: with 4 pilots and 2 pinned, the app looks for 2 more. They are saved when you
+close the app. Before another session, check them or press **Unpin all**.
+
+## Pilots on the air
+
+The **On the air** list shows the VTXs that were detected. Unless it is pinned or ticked, each one counts as taken by
+someone else.
+
+| Situation | What to do |
+|---|---|
+| It is yours and **stays** on that channel | **Pin** the channel. It will be shown as *(pinned)* |
+| It is yours and **can move** | **Tick** it in the list. Its signal will not count as interference |
+| It is not yours | Leave it unticked |
+
+Ticks only last for the current analysis. If someone else is on a channel you have pinned, the app takes them for your
+pilot: unpin it.
+
+## Common messages
+
+- **Not enough room for that many pilots...**: add bands, unpin a channel or fly fewer at once.
+- **Even the best channels have noticeable interference here**: try another spot or turn off any WiFi networks that
+  are yours.
+- **on WiFi network... (quiet now, not when it is used)**: the channel looks free, but it will not be once someone uses
+  that network.
+
+Once the channels are handed out, you can [track the race](Track-a-race).
