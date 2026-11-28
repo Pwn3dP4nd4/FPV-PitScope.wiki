@@ -69,8 +69,7 @@ You do not have to remove the system's WiFi driver: it lets go by itself when th
 
 ## 4. Your first picture
 
-1. Power up the **drone** somewhere with airflow, **with the propellers off** and **its VTX antenna fitted**. Without
-   that antenna, the VTX can burn out.
+1. Power up the **drone**, with its VTX antenna fitted.
 2. Open the app. It connects to the adapter by itself: the chip takes a few seconds to start (a bit longer if it has
    to switch from USB 2 to USB 3 first). When it is ready, the bottom left corner says **Connected**.
 3. The first time, it scans the whole band and then shows the analog pilot with the strongest signal. After that, it

@@ -69,8 +69,7 @@ No hay que quitar el driver WiFi del sistema: se suelta solo cuando la app abre 
 
 ## 4. El primer vídeo
 
-1. Enciende el **dron** en un sitio ventilado, **sin hélices** y con **la antena de su VTX puesta**. Sin ella, el VTX
-   se puede quemar.
+1. Enciende el **dron**, con la antena de su VTX puesta.
 2. Abre la app. El adaptador se conecta solo: el chip tarda unos segundos en arrancar (algo más si antes tiene que
    pasar de USB 2 a USB 3). Cuando está listo, abajo a la izquierda pone **Conectado**.
 3. La primera vez, la app escanea toda la banda y, al terminar, muestra el piloto analógico con más señal. Las
