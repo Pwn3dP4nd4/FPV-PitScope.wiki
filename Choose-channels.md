@@ -12,7 +12,8 @@ worked out, see [5.8 GHz analyzer](Channel-analyzer).
 ## Step by step
 
 1. **Put the adapter where you will receive the video.** The analyzer only measures what reaches that spot.
-2. **Turn off your group's VTXs.** If one has to stay on, see [Pilots on the air](#pilots-on-the-air).
+2. **Turn off your group's VTXs** (the video transmitters on the drones). If one has to stay on, see
+   [Pilots on the air](#pilots-on-the-air).
 3. **Tick the bands** that every VTX supports. The **▾** next to each band lets you leave out single channels.
    Leaving out the channels at the ends shortens the sweep. The L band is unticked by default.
 4. **Set how many pilots fly together**, with analog and HDZero counted separately. Only tick **HDZero narrow mode**

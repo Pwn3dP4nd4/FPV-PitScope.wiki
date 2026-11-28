@@ -52,7 +52,7 @@ Al desactivarlo, el muestreo y la ganancia vuelven a sus valores por defecto.
 Añade a la lista del escaneo **señales digitales** como HDZero. Salen en cursiva desde el siguiente escaneo. Sirve para
 saber qué canales están ocupados, **pero su vídeo no se puede ver**.
 
-La detección solo se ha probado con señales sintéticas, **no con un VTX HDZero real**. Puede fallar o confundir una
+La detección solo se ha probado con señales sintéticas, **no con un dron HDZero real**. Puede fallar o confundir una
 señal con otra, así que no la uses como única prueba de que un canal está libre. Los detalles están en el
 [README](https://github.com/Pwn3dP4nd4/FPVDesktopWiFiReceiver/blob/main/README.es.md#hdzero-experimental).
 

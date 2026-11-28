@@ -12,7 +12,7 @@ recomendación, consulta [Analizador de 5,8 GHz](Analizador-de-canales).
 ## Paso a paso
 
 1. **Pon el adaptador donde vais a recibir el vídeo.** El analizador solo mide lo que llega a ese punto.
-2. **Apaga los VTX del grupo.** Si alguno tiene que seguir encendido, consulta
+2. **Apaga los VTX del grupo** (los emisores de vídeo de los drones). Si alguno tiene que seguir encendido, consulta
    [Pilotos en el aire](#pilotos-en-el-aire).
 3. **Marca las bandas** que admiten todos los VTX. Con el **▾** de cada banda puedes quitar canales sueltos. Quitar
    los canales de los extremos acorta el barrido. La banda L está desmarcada por defecto.

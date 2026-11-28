@@ -57,11 +57,13 @@ arrives, **unplug it for a few seconds**. The chip can lock up, and restarting t
 
 ## The scan does not find my drone
 
-1. Check that the VTX is **analog** and 5.8 GHz, and that it is on and transmitting. Some do not transmit, or lower
-   their power, until the drone is armed (*pit mode*). **Do not arm it to test this with the propellers on.**
+1. Check that the VTX (the video transmitter **on the drone**) is **analog** and 5.8 GHz, and that it is on and
+   transmitting. Some do not transmit, or lower their power, until the drone is armed (*pit mode*). **Do not arm it
+   to test this with the propellers on.**
 2. Open **⚙** and press **All**. Your VTX's channel may not be ticked.
 3. Pick the channel in **Manual channel...**.
-4. Change the distance. Too far away, the signal is weak; right next to the adapter, the VTX can overload it.
+4. Change the distance between the drone and the adapter. Too far away, the signal is weak; if the drone is very
+   close, its VTX can overload the adapter.
 
 HDZero can only show up in [experimental mode](Settings-and-files#experimental-mode-hdzero), and its video is never
 shown.
@@ -70,8 +72,8 @@ shown.
 
 | What happens | What to try |
 |---|---|
-| Snow or **no sync** | Check the channel, bring the drone closer and check the VTX antenna. If it is very close, move it away |
-| **NO SIGNAL** | Check that the VTX is still on and on the same channel |
+| Snow or **no sync** | Check the channel, bring the drone closer and check its VTX antenna. If the drone is very close to the adapter, move it away |
+| **NO SIGNAL** | Check that the drone's VTX is still on and on the same channel |
 | Black and white (**B/W**) | Try with a stronger signal and check the camera |
 | Squashed or stretched picture | Change **View → Picture shape** |
 | The edges are missing | Turn off **View → Crop the borders** |

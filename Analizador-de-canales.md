@@ -14,7 +14,7 @@ ya hay en el aire.
 Con ganancia fija, por cada 156 kHz de la banda guarda tres cosas, como media de los últimos barridos
 (**Recordar**: 5, 10, 20 o 40):
 
-- **Nivel medio** sobre el ruido: lo que está siempre (un VTX, un router muy usado).
+- **Nivel medio** sobre el ruido: lo que está siempre (el VTX de un dron, un router muy usado).
 - **Ráfaga más fuerte reciente**, que se va olvidando: delata lo que aparece a ratos.
 - **Parte del tiempo encendido**: cuánto pisa ese trozo de banda algo intermitente.
 

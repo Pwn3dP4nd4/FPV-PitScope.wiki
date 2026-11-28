@@ -14,7 +14,7 @@ already on the air.
 With a fixed gain, for every 156 kHz of the band it keeps three things, averaged over the last sweeps
 (**Remember**: 5, 10, 20 or 40):
 
-- **Average level** over the noise floor: whatever is always there (a VTX, a busy router).
+- **Average level** over the noise floor: whatever is always there (a drone's VTX, a busy router).
 - **Strongest recent burst**, which fades over time: it gives away what comes and goes.
 - **Share of time on**: how much of the time something intermittent hits that slice of the band.
 

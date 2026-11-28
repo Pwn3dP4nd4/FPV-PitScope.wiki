@@ -52,7 +52,7 @@ When you turn it off, the sample rate and gain go back to their defaults.
 This adds **digital signals** such as HDZero to the scan list. They appear in italics from the next scan. It helps you
 see which channels are taken, **but their video cannot be shown**.
 
-Detection has only been tested with synthetic signals, **not with a real HDZero VTX**. It can miss a signal or mistake
+Detection has only been tested with synthetic signals, **not with a real HDZero drone**. It can miss a signal or mistake
 one for another, so do not rely on it alone to decide that a channel is free. The details are in the
 [README](https://github.com/Pwn3dP4nd4/FPVDesktopWiFiReceiver/blob/main/README.md#hdzero-experimental).
 

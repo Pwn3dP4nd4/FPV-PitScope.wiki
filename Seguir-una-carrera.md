@@ -7,7 +7,7 @@ canal y si conviene cambiarlo. Mientras funciona **no hay vídeo en la app**, po
 
 ![La pestaña Carrera en modo demo: recomienda mover a dos pilotos](img/race-es.png)
 
-*Datos simulados. El demo pone a otros dos VTX emitiendo cerca de R3 y R6.*
+*Datos simulados. El demo pone otros dos VTX (emisores de vídeo de drones) emitiendo cerca de R3 y R6.*
 
 ## Antes de la carrera
 
@@ -37,7 +37,7 @@ Los primeros 10 barridos sirven para aprender cómo está cada canal. Después, 
 | **Bien** | Nada |
 | **→ F3 (5780 MHz, +19 dB)** | Su canal tiene un problema y hay otro libre claramente mejor. El valor en dB es la mejora estimada. Consulta [cómo cambiarlo](#cambiar-a-un-piloto-de-canal) |
 | **No hay canal libre mejor** | Cambiar no ayuda ahora. Cuando acabe la carrera, quita algún fijado o añade bandas |
-| **Vídeo flojo: no es el canal** | Revisa las antenas, la potencia del VTX y la distancia |
+| **Vídeo flojo: no es el canal** | Revisa las antenas, la potencia del VTX del dron y la distancia |
 
 Deja el ratón sobre la recomendación para ver la causa. El resto de columnas muestra los datos que hay detrás:
 
@@ -51,7 +51,7 @@ Deja el ratón sobre la recomendación para ver la causa. El resto de columnas m
 
 ## Cambiar a un piloto de canal
 
-**Aplicar no cambia el canal del VTX.** Solo actualiza el canal fijado en la app.
+**Aplicar no cambia el canal del VTX del dron.** Solo actualiza el canal fijado en la app.
 
 1. Avisa al piloto. Debe cambiar de canal **en tierra**, cuando sea seguro y el organizador lo permita, y comprobar
    que no hay nadie usando el canal nuevo.

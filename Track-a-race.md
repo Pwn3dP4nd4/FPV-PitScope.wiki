@@ -7,7 +7,7 @@ and whether a move is worthwhile. While it runs **there is no video in the app**
 
 ![The Race tab in demo mode, suggesting a move for two pilots](img/race-en.png)
 
-*Simulated data. The demo adds two other VTXs transmitting near R3 and R6.*
+*Simulated data. The demo adds two other VTXs (video transmitters on drones) transmitting near R3 and R6.*
 
 ## Before the race
 
@@ -37,7 +37,7 @@ The first 10 sweeps are used to learn what each channel is like. After that, loo
 | **OK** | Nothing |
 | **→ F3 (5780 MHz, +19 dB)** | Its channel has a problem and another free one is clearly better. The dB value is the estimated gain. See [how to move it](#move-a-pilot-to-another-channel) |
 | **No better free channel** | Moving does not help right now. After the race, unpin a channel or add bands |
-| **Weak video: not the channel** | Check the antennas, VTX power and distance |
+| **Weak video: not the channel** | Check the antennas, the drone's VTX power and the distance |
 
 Hover over the recommendation to see the cause. The other columns show the data behind it:
 
@@ -51,7 +51,7 @@ Hover over the recommendation to see the cause. The other columns show the data 
 
 ## Move a pilot to another channel
 
-**Apply does not change the VTX's channel.** It only updates the channel pinned in the app.
+**Apply does not change the channel of the drone's VTX.** It only updates the channel pinned in the app.
 
 1. Tell the pilot. They should change channel **on the ground**, when it is safe and the organiser allows it, after
    checking that nobody is using the new channel.

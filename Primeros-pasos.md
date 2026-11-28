@@ -22,7 +22,8 @@ De la descarga a ver el primer vídeo.
 - Un **puerto USB 3**. Enchufa el adaptador directamente en un puerto USB 3 trasero de la placa base, sin hub ni
   alargador. Con USB 2 funciona más limitado. Si hay cortes, consulta
   [Solución de problemas](Solucion-de-problemas#la-imagen-se-corta-cada-pocos-segundos).
-- Un VTX **analógico** de 5,8 GHz. El vídeo digital (HDZero, DJI, Walksnail) no se puede ver.
+- Un **dron con VTX analógico** de 5,8 GHz. El VTX es el emisor de vídeo que va **en el dron**; el adaptador USB, en
+  el PC, solo recibe. El vídeo digital (HDZero, DJI, Walksnail) no se puede ver.
 
 > Mientras lo usa esta app, el adaptador no sirve para conectarse a Internet. En Windows tampoco servirá mientras
 > tenga instalado el driver WinUSB.
@@ -68,7 +69,8 @@ No hay que quitar el driver WiFi del sistema: se suelta solo cuando la app abre 
 
 ## 4. El primer vídeo
 
-1. Enciende el VTX en un sitio ventilado y **con la antena puesta**. Sin antena se puede quemar.
+1. Enciende el **dron** en un sitio ventilado, **sin hélices** y con **la antena de su VTX puesta**. Sin ella, el VTX
+   se puede quemar.
 2. Abre la app. El adaptador se conecta solo: el chip tarda unos segundos en arrancar (algo más si antes tiene que
    pasar de USB 2 a USB 3). Cuando está listo, abajo a la izquierda pone **Conectado**.
 3. La primera vez, la app escanea toda la banda y, al terminar, muestra el piloto analógico con más señal. Las

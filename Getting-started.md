@@ -22,7 +22,8 @@ From the download to your first picture.
 - A **USB 3 port**. Plug the adapter straight into a USB 3 port on the back of the motherboard, with no hub or
   extension cable. It also works on USB 2, with limitations. If the picture drops out, see
   [Troubleshooting](Troubleshooting#the-picture-drops-out-every-few-seconds).
-- A 5.8 GHz **analog** VTX. Digital video (HDZero, DJI, Walksnail) cannot be shown.
+- A **drone with a 5.8 GHz analog VTX**. The VTX is the video transmitter **on the drone**; the USB adapter, on the
+  PC, only receives. Digital video (HDZero, DJI, Walksnail) cannot be shown.
 
 > While this app is using the adapter, it cannot connect you to the Internet. On Windows, it also cannot do so while
 > the WinUSB driver is installed for it.
@@ -68,7 +69,8 @@ You do not have to remove the system's WiFi driver: it lets go by itself when th
 
 ## 4. Your first picture
 
-1. Power the VTX somewhere with airflow and **with its antenna fitted**. Without one it can burn out.
+1. Power up the **drone** somewhere with airflow, **with the propellers off** and **its VTX antenna fitted**. Without
+   that antenna, the VTX can burn out.
 2. Open the app. It connects to the adapter by itself: the chip takes a few seconds to start (a bit longer if it has
    to switch from USB 2 to USB 3 first). When it is ready, the bottom left corner says **Connected**.
 3. The first time, it scans the whole band and then shows the analog pilot with the strongest signal. After that, it

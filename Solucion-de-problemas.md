@@ -56,11 +56,13 @@ datos, **desenchúfalo unos segundos**. El chip puede quedarse bloqueado y reini
 
 ## El escaneo no encuentra mi dron
 
-1. Comprueba que el VTX es **analógico** y de 5,8 GHz, y que está encendido y emitiendo. Algunos no emiten o bajan la
-   potencia hasta que se arma el dron (*pit mode*). **No lo armes para probarlo con las hélices puestas.**
+1. Comprueba que el VTX (el emisor de vídeo **del dron**) es **analógico** y de 5,8 GHz, y que está encendido y
+   emitiendo. Algunos no emiten o bajan la potencia hasta que se arma el dron (*pit mode*). **No lo armes para
+   probarlo con las hélices puestas.**
 2. Abre el **⚙** y pulsa **Todos**. Puede que el canal de tu VTX no esté marcado.
 3. Elige el canal en **Canal manual...**.
-4. Cambia la distancia. Muy lejos llega poca señal; pegado al adaptador, el VTX puede saturarlo.
+4. Cambia la distancia entre el dron y el adaptador. Muy lejos llega poca señal; si el dron está muy cerca, su
+   VTX puede saturar el adaptador.
 
 HDZero solo puede aparecer con el [modo experimental](Ajustes-y-archivos#modo-experimental-hdzero) y nunca se ve su
 vídeo.
@@ -69,8 +71,8 @@ vídeo.
 
 | Qué pasa | Qué probar |
 |---|---|
-| Nieve o **sin sincronismo** | Comprueba el canal, acerca el dron y revisa la antena del VTX. Si está muy cerca, aléjalo |
-| **SIN SEÑAL** | Comprueba que el VTX sigue encendido y en el mismo canal |
+| Nieve o **sin sincronismo** | Comprueba el canal, acerca el dron y revisa la antena de su VTX. Si el dron está muy cerca del adaptador, aléjalo |
+| **SIN SEÑAL** | Comprueba que el VTX del dron sigue encendido y en el mismo canal |
 | Blanco y negro (**B/N**) | Prueba con más señal y revisa la cámara |
 | Imagen achatada o alargada | Cambia **Ver → Forma de la imagen** |
 | Faltan los bordes | Desactiva **Ver → Recortar los bordes** |
