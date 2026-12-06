@@ -18,21 +18,35 @@ mueve a nadie. Mientras funciona **no hay vídeo en la app**, porque el adaptado
 
 ## Empezar y parar
 
-Abre la pestaña **Carrera** y elige una de estas formas:
+Abre la pestaña **Carrera**. El botón de arriba empieza y para la carrera; su flecha elige cómo empieza:
 
-- **Automática:** pulsa **Empezar al salir los pilotos**. Si el análisis está parado, lo arranca. El seguimiento
-  empieza cuando emite en sus canales fijados el número de **Pilotos** elegido. *todos* significa uno por canal
-  fijado. Para cancelar, vuelve a pulsar el botón.
-- **A mano:** pulsa **Empezar el análisis** y, en la salida, marca **Seguimiento de carrera**.
+- **Empezar a mano:** el botón dice **Empezar la carrera**. Púlsalo en la salida (el análisis tiene que estar en
+  marcha).
+- **Empezar al salir los pilotos:** el botón lo dice, y **Pilotos**, a su lado, elige cuántos tienen que estar
+  emitiendo en sus canales fijados (*todos* significa uno por canal fijado). Púlsalo antes de la salida: si el
+  análisis está parado, lo arranca, y la carrera empieza sola. Mientras espera, el botón dice **Dejar de esperar**.
+- **Parar cuando aterricen todos** (marcado en el mismo menú): la carrera termina sola cuando no se ve a ningún piloto
+  fijado durante cerca de minuto y medio. Un VTX que siga encendido la mantiene en marcha.
 
-Con **Parar cuando aterricen todos**, el seguimiento termina cuando no se ve a ningún piloto fijado durante cerca de
-minuto y medio. Un VTX que siga encendido lo mantiene en marcha. También puedes desmarcar **Seguimiento de carrera**;
-el análisis continúa hasta que pulses **Parar**.
+Durante la carrera el botón dice **Parar la carrera**. Pararla no para el análisis: sigue hasta que pulses **Parar**
+arriba.
 
-## Qué hacer con cada recomendación
+## La tabla de la carrera
 
-Los primeros 10 barridos sirven para aprender cómo está cada canal. Después, mira la columna **Recomendación**.
-Durante la carrera dice cómo va cada canal:
+Los primeros 10 barridos sirven para aprender cómo está cada canal. Después, cada fila muestra, de izquierda a
+derecha:
+
+| Columna | Qué mide |
+|---|---|
+| **Canal**, **MHz** | El canal fijado |
+| **SNR (mediana / baja)** | La señal habitual y la de los peores momentos |
+| **Cortes** | Barridos en los que no se vio al piloto, sin contar el despegue ni el aterrizaje |
+| **Intrusos** | Parte de los barridos con la señal de otro encima |
+| **Interferencia** | Nivel en su canal, sin contar la señal del piloto |
+| **Calidad** | Estimación del vídeo: más es mejor. El peor sale resaltado |
+| **Recomendación** | Qué hacer (abajo) |
+
+Durante la carrera, la columna **Recomendación** dice cómo va cada canal:
 
 | Recomendación | Qué significa |
 |---|---|
@@ -47,21 +61,13 @@ Al parar la carrera, con todo lo medido, dice qué hacer **para la próxima**:
 | **→ F3 (5780 MHz, +19 dB)** | Hay otro canal libre claramente mejor. El valor en dB es la mejora estimada. Consulta [cómo cambiarlo](#cambiar-a-un-piloto-de-canal-para-la-próxima-carrera) |
 | **No hay canal libre mejor** | Cambiar no ayudaría: quita algún fijado o añade bandas |
 
-Deja el ratón sobre la recomendación para ver la causa. El resto de columnas muestra los datos que hay detrás:
-
-| Columna | Qué mide |
-|---|---|
-| **SNR (mediana / baja)** | La señal habitual y la de los peores momentos |
-| **Cortes** | Barridos en los que no se vio al piloto, sin contar el despegue ni el aterrizaje |
-| **Intrusos** | Parte de los barridos con la señal de otro encima |
-| **Interferencia** | Nivel en su canal, sin contar la señal del piloto |
-| **Calidad** | Estimación del vídeo: más es mejor. El peor sale resaltado |
+Deja el ratón sobre la recomendación para ver la causa.
 
 ## Cambiar a un piloto de canal para la próxima carrera
 
-Las recomendaciones de cambio salen **al acabar la carrera**, debajo de la tabla (*Para la próxima carrera: R3 → F3,
-R6 → B6*), y también quedan en el Historial y en el informe. **Aplicar no cambia el canal del VTX del dron.** Solo
-actualiza los canales fijados en la app.
+Debajo de la tabla, al acabar la carrera, se resumen los cambios (*Para la próxima carrera: R3 → F3, R6 → B6*), con
+**Aplicar** al lado. También quedan en el Historial y en el informe. **Aplicar no cambia el canal del VTX del dron.**
+Solo actualiza los canales fijados en la app.
 
 1. Avisa al piloto. Debe cambiar de canal **en tierra**, antes de la próxima carrera, y comprobar que no hay nadie
    usando el canal nuevo.
@@ -78,25 +84,23 @@ No quites ni añadas canales fijados a mano durante la carrera, porque eso reini
 *Datos simulados del modo demo.*
 
 La pestaña **Historial** guarda los avisos y los cambios de todas las carreras, con un resumen de cada una al parar.
-Arriba se elige qué carrera ver (cada una con su número, hora de salida y pilotos) o **Todas las carreras**. El botón
-de la flecha abre el historial en su propia ventana, con más sitio para las imágenes.
+Su fila de arriba, de izquierda a derecha:
 
-- **Por piloto** pone primero a los pilotos que tuvieron problemas, del peor vídeo al mejor; los que no se vieron
-  nunca van detrás. Sus eventos se agrupan en graves, avisos, cambios de canal e información.
-- **Cronológico** muestra todos los eventos por orden.
+- **Qué carrera** ver: cada una con su número, hora de salida y pilotos, o **Todas las carreras**.
+- **Por piloto** o **Cronológico**:
+  - **Por piloto** pone primero a los pilotos que tuvieron problemas, del peor vídeo al mejor; los que no se vieron
+    nunca van detrás. Sus eventos se agrupan en graves, avisos, cambios de canal e información. Al lado, quién tuvo
+    más problemas y quién ninguno.
+  - **Cronológico** muestra todos los eventos por orden.
+- **Informe...**, el engranaje y la flecha, explicados [más abajo](#el-informe-de-carrera).
 
-Lo que apunta además de las recomendaciones:
+Además de las recomendaciones, apunta:
 
 - **Vídeo degradado, con imagen.** Cuando el vídeo de un piloto analógico empeora, la app guarda una imagen de su
   peor momento. Es lo que recibió el adaptador en boxes, no lo que vio el piloto en las gafas. Haz clic para verla en
   grande.
 - **Cortes.** Cuando un piloto desaparece a media carrera y vuelve, el Historial apunta desde cuándo no se le veía y
-  cuánto duró. Menos de 30 s sin verlo no cuenta, ni antes de despegar, ni después de aterrizar, ni mientras cambia
-  de canal.
-
-**Copiar como texto** lleva la carrera al portapapeles y **Exportar...** crea un archivo CSV o de texto. En los vídeos
-degradados y los cortes, el CSV lleva las columnas *Desde* y *Duración (s)*, y el texto acaba cada línea con su
-intervalo.
+  cuánto duró. Menos de 30 s sin verlo no cuenta, ni antes de despegar ni después de aterrizar.
 
 ### El informe de carrera
 
@@ -119,9 +123,21 @@ Si una carrera siguió más de 2 minutos sin ver a nadie, su subtítulo lo dice:
 
 ### Guardar automáticamente
 
-El engranaje junto a **Informe...** guarda **su informe** y/o **sus datos (CSV e imágenes)** al acabar cada carrera,
-en *Documentos/FPV-PitScope/carreras* (se puede cambiar la carpeta). Si se guardan los dos, el informe enlaza las
-imágenes de la carpeta de los datos en lugar de llevarlas otra vez: deja la carpeta junto al informe.
+El **engranaje** junto a **Informe...** guarda **su informe** y/o **sus datos (CSV e imágenes)** al acabar cada
+carrera, en *Documentos/FPV-PitScope/carreras* (se puede cambiar la carpeta). Si se guardan los dos, el informe
+enlaza las imágenes de la carpeta de los datos en lugar de llevarlas otra vez: deja la carpeta junto al informe.
+
+La **flecha** de al lado abre el historial en su propia ventana, con más sitio para las imágenes; el mismo botón lo
+devuelve a la pestaña.
+
+### Copiar, exportar y limpiar
+
+Los botones de abajo:
+
+- **Copiar como texto** lleva al portapapeles la carrera que se ve.
+- **Exportar...** crea un archivo CSV o de texto. En los vídeos degradados y los cortes, el CSV lleva las columnas
+  *Desde* y *Duración (s)*, y el texto acaba cada línea con su intervalo.
+- **Limpiar historial** quita las carreras terminadas y sus imágenes. Pregunta antes, porque no se puede deshacer.
 
 **El historial se pierde al cerrar la app**: guárdalo o activa el guardado automático si lo necesitas.
 

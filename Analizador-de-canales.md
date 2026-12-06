@@ -77,8 +77,8 @@ darles otro, o poner a alguien a su lado, como si también se fueran a mover. Si
 recomendado, su fila dice *ya está aquí tu piloto …*; si no, el resumen avisa de que tiene que cambiar de canal. Si
 se va a quedar donde está, fija su canal en vez de marcarlo. La marca vale para un análisis.
 
-**Seguimiento de carrera** (pestaña *Carrera*). Con canales fijados y el análisis en marcha, marca **Seguimiento
-de carrera** cuando empiece la carrera: el analizador sigue barriendo y, barrido a barrido, apunta para cada canal
+**Seguimiento de carrera** (pestaña *Carrera*). Con canales fijados y el análisis en marcha, pulsa **Empezar la
+carrera** cuando empiece la carrera: el analizador sigue barriendo y, barrido a barrido, apunta para cada canal
 fijado:
 
 - la **SNR** de su piloto (mediana y los peores momentos, percentil 10);
@@ -112,11 +112,11 @@ un piloto alternó entre *→ R6 +3 dB* y *No hay canal libre mejor* cuatro vece
 Un intruso cuenta una vez: como intruso, no también como interferencia del canal. Cambiar los fijados a mano en
 plena carrera reinicia el seguimiento; cambiar el modo estrecho de HDZero solo reinicia los HDZero.
 
-**Empezar sola.** En vez de marcar la casilla en la salida, pulsa **Empezar al salir los pilotos** (arranca el
-análisis si no lo estaba) y elige cuántos (**Pilotos**: *todos* = uno por canal fijado). El seguimiento empieza solo
-en cuanto ese número de pilotos está en el aire en sus canales fijados; mientras, dice cuántos lleva (*Esperando a
-los pilotos: 3 de 4*). Vuelve a pulsarlo para cancelar. Un VTX encendido en boxes ya cuenta: no pasa nada, lo de
-antes de despegar no cuenta como cortes. Con **Parar cuando aterricen todos**, el seguimiento se para solo si no se
+**Empezar sola.** En vez de pulsar el botón en la salida, elige **Empezar al salir los pilotos** en el menú de su
+flecha, elige cuántos (**Pilotos**: *todos* = uno por canal fijado) y púlsalo (arranca el análisis si no lo estaba).
+El seguimiento empieza solo en cuanto ese número de pilotos está en el aire en sus canales fijados; mientras, dice
+cuántos lleva (*Esperando a los pilotos: 3 de 4*). **Dejar de esperar** lo cancela. Un VTX encendido en boxes ya cuenta: no pasa nada, lo de
+antes de despegar no cuenta como cortes. Con **Parar cuando aterricen todos** (en el mismo menú), el seguimiento se para solo si no se
 ve a ningún piloto fijado durante cerca de minuto y medio (un VTX que se queda encendido al aterrizar lo mantiene).
 
 **Historial** (pestaña *Historial*). Todo lo que ha ido avisando la carrera queda apuntado con la hora y el tiempo

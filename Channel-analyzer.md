@@ -77,7 +77,7 @@ another one, or put someone else next to them, as if they were going to move too
 recommended channel, its row says *your pilot … is already here*; if not, the summary says it must change channel.
 If it is going to stay where it is, pin its channel instead. The tick lasts one analysis.
 
-**Race tracking** (*Race* tab). With pinned channels and the analysis running, tick **Race tracking** when the race
+**Race tracking** (*Race* tab). With pinned channels and the analysis running, press **Start race** when the race
 starts: the analyzer keeps sweeping and, sweep by sweep, records for each pinned channel:
 
 - the **SNR** of its pilot (median and the worst moments, 10th percentile);
@@ -112,11 +112,11 @@ channel* four times in 3 minutes).
 An intruder counts once: as intruder, not also as interference on the channel. Changing the pinned channels by hand
 mid-race restarts the tracking; toggling HDZero narrow mode only restarts the HDZero ones.
 
-**Starting by itself.** Instead of ticking the box at the start, press **Start when the pilots are up** (it starts
-the analysis if it was not running) and choose how many (**Pilots**: *all* = one per pinned channel). Tracking
-starts by itself as soon as that many pilots are on the air on their pinned channels; meanwhile it shows how many
-it has (*Waiting for the pilots: 3 of 4*). Press it again to cancel. A VTX powered on in the pits already counts:
-that is fine, nothing before take-off counts as dropouts. With **Stop when all have landed**, tracking stops by
+**Starting by itself.** Instead of pressing the button at the start, choose **Start when the pilots are up** in its
+arrow menu, choose how many (**Pilots**: *all* = one per pinned channel) and press it (it starts the analysis if it
+was not running). Tracking starts by itself as soon as that many pilots are on the air on their pinned channels;
+meanwhile it shows how many it has (*Waiting for the pilots: 3 of 4*). **Stop waiting** cancels it. A VTX powered on in the pits already counts:
+that is fine, nothing before take-off counts as dropouts. With **Stop when all have landed** (in the same menu), tracking stops by
 itself when no pinned pilot has been seen for about a minute and a half (a VTX left on after landing keeps it going).
 
 **History** (*History* tab). Everything the race warned about is kept with the clock time and the race time: when

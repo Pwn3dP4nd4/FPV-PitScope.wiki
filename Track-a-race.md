@@ -18,21 +18,34 @@ runs **there is no video in the app**, because the adapter is measuring.
 
 ## Start and stop
 
-Open the **Race** tab and choose one of these:
+Open the **Race** tab. The button at the top starts and stops the race; its arrow chooses how it starts:
 
-- **Automatic:** press **Start when the pilots are up**. If the analysis is stopped, this starts it. Tracking begins
-  once the chosen number of **Pilots** are transmitting on their pinned channels. *all* means one per pinned channel.
-  To cancel, press the button again.
-- **By hand:** press **Start analysis** and tick **Race tracking** at the start of the race.
+- **Start race now:** the button says **Start race**. Press it at the start of the race (the analysis must be
+  running).
+- **Start when the pilots are up:** the button says so, and **Pilots** next to it chooses how many must be
+  transmitting on their pinned channels (*all* means one per pinned channel). Press it before the start: if the
+  analysis is stopped, this starts it, and the race begins by itself. While it waits, the button says **Stop waiting**.
+- **Stop when all have landed** (ticked in the same menu): the race ends by itself when no pinned pilot has been seen
+  for about a minute and a half. A VTX that stays on keeps it running.
 
-With **Stop when all have landed**, tracking ends when no pinned pilot has been seen for about a minute and a half. A
-VTX that stays on keeps it running. You can also untick **Race tracking**; the analysis goes on until you press
-**Stop**.
+During the race the button says **Stop race**. Stopping it does not stop the analysis: that goes on until you press
+**Stop** at the top.
 
-## What to do with each recommendation
+## The race table
 
-The first 10 sweeps are used to learn what each channel is like. After that, look at the **Recommendation** column.
-During the race it says how each channel is doing:
+The first 10 sweeps are used to learn what each channel is like. Then each row shows, from left to right:
+
+| Column | What it measures |
+|---|---|
+| **Channel**, **MHz** | The pinned channel |
+| **SNR (median / low)** | The usual signal, and the signal in the worst moments |
+| **Dropouts** | Sweeps in which the pilot was not seen, not counting take-off and landing |
+| **Intruders** | Share of the sweeps with someone else's signal on top |
+| **Interference** | Level on its channel, not counting the pilot's own signal |
+| **Quality** | Estimate of the video: higher is better. The worst one is highlighted |
+| **Recommendation** | What to do (below) |
+
+During the race, the **Recommendation** column says how each channel is doing:
 
 | Recommendation | What it means |
 |---|---|
@@ -47,21 +60,13 @@ When the race stops, with everything it measured, it says what to do **for the n
 | **→ F3 (5780 MHz, +19 dB)** | Another free channel is clearly better. The dB value is the estimated gain. See [how to change it](#change-a-pilots-channel-for-the-next-race) |
 | **No better free channel** | Changing would not help: unpin a channel or add bands |
 
-Hover over the recommendation to see the cause. The other columns show the data behind it:
-
-| Column | What it measures |
-|---|---|
-| **SNR (median / low)** | The usual signal, and the signal in the worst moments |
-| **Dropouts** | Sweeps in which the pilot was not seen, not counting take-off and landing |
-| **Intruders** | Share of the sweeps with someone else's signal on top |
-| **Interference** | Level on its channel, not counting the pilot's own signal |
-| **Quality** | Estimate of the video: higher is better. The worst one is highlighted |
+Hover over the recommendation to see the cause.
 
 ## Change a pilot's channel for the next race
 
-The channel changes come **when the race ends**, below the table (*For the next race: R3 → F3, R6 → B6*), and they
-are also kept in the History and the report. **Apply does not change the channel of the drone's VTX.** It only
-updates the channels pinned in the app.
+Below the table, when the race ends, the changes are summed up (*For the next race: R3 → F3, R6 → B6*), with **Apply**
+next to them. They are also kept in the History and the report. **Apply does not change the channel of the drone's
+VTX.** It only updates the channels pinned in the app.
 
 1. Tell the pilot. They should change channel **on the ground**, before the next race, after checking that nobody is
    using the new channel.
@@ -77,25 +82,24 @@ Do not pin or unpin channels by hand during the race, because that restarts trac
 
 *Simulated data from demo mode.*
 
-The **History** tab keeps the warnings and changes from every race, with a summary of each one when it stops. At
-the top, choose which race to see (each one with its number, start time and pilots) or **All races**. The arrow
-button opens the history in its own window, with more room for the pictures.
+The **History** tab keeps the warnings and changes from every race, with a summary of each one when it stops. Its
+top row, from left to right:
 
-- **By pilot** puts first the pilots who had trouble, from the worst video to the best; pilots never seen go after
-  them. Their events are grouped into serious, warnings, channel changes and information.
-- **Timeline** shows every event in order.
+- **Which race** to see: each one with its number, start time and pilots, or **All races**.
+- **By pilot** or **Timeline**:
+  - **By pilot** puts first the pilots who had trouble, from the worst video to the best; pilots never seen go after
+    them. Their events are grouped into serious, warnings, channel changes and information. Next to it, who had the
+    most trouble and who had none.
+  - **Timeline** shows every event in order.
+- **Report...**, the gear and the arrow, explained [below](#the-race-report).
 
-What it records besides the recommendations:
+Besides the recommendations, it records:
 
 - **Weak video, with a picture.** When an analog pilot's video gets weak, the app keeps a picture of its worst
   moment. It is what the adapter received in the pits, not what the pilot saw in the goggles. Click it to see it
   large.
 - **Dropouts.** When a pilot disappears mid-race and comes back, the History notes since when it was not seen and for
-  how long. Under 30 s without it is not counted, and neither is before take-off, after landing or while it changes
-  channel.
-
-**Copy as text** puts the race on the clipboard and **Export...** creates a CSV or text file. For weak video and
-dropouts, the CSV has *From* and *Duration (s)* columns, and the text ends each line with its time span.
+  how long. Under 30 s without it is not counted, and neither is before take-off or after landing.
 
 ### The race report
 
@@ -118,9 +122,21 @@ If a race went on for more than 2 minutes with nobody seen, its subtitle says so
 
 ### Save automatically
 
-The gear next to **Report...** saves **its report** and/or **its data (CSV and pictures)** by themselves when each
+The **gear** next to **Report...** saves **its report** and/or **its data (CSV and pictures)** by themselves when each
 race ends, in *Documents/FPV-PitScope/carreras* (you can change the folder). If both are saved, the report links the
 pictures in the data folder instead of carrying them again: keep the folder next to the report.
+
+The **arrow** next to it opens the history in its own window, with more room for the pictures; the same button takes
+it back to the tab.
+
+### Copy, export and clear
+
+The buttons at the bottom:
+
+- **Copy as text** puts the race shown on the clipboard.
+- **Export...** creates a CSV or text file. For weak video and dropouts, the CSV has *From* and *Duration (s)* columns,
+  and the text ends each line with its time span.
+- **Clear history** removes the finished races and their pictures. It asks first, because it cannot be undone.
 
 **The history is lost when you close the app**: save it or turn on automatic saving if you need it.
 
