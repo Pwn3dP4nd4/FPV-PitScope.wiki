@@ -27,6 +27,23 @@ worked out, see [5.8 GHz analyzer](Channel-analyzer).
 > **Legal limits:** the app chooses from the bands you tick, but it does not know which ones are allowed where you fly.
 > Check first; there is more in [Regulations](Channel-analyzer#regulations).
 
+## Pilots on the air
+
+The **On the air** list shows the VTXs that were detected. Unless it is pinned or ticked, each one counts as taken by
+someone else.
+
+| Situation | What to do |
+|---|---|
+| It is yours and **stays** on that channel | **Pin** the channel. It will be shown as *(pinned)* |
+| It is yours and **can move** | **Tick** it in the list. Its signal will not count as interference |
+| It is not yours | Leave it unticked |
+
+Ticks only last for the current analysis. If someone else is on a channel you have pinned, the app takes them for your
+pilot: unpin it.
+
+Below the list, **Remember** sets how many sweeps are averaged. With fewer, changes show sooner. With more, the result
+is steadier.
+
 ## Read the graph
 
 | What you see | What it means |
@@ -42,15 +59,17 @@ worked out, see [5.8 GHz analyzer](Channel-analyzer).
 Below it there is a mark for each analog and HDZero channel: **green** (clean), **yellow** (some interference) or
 **red** (busy or noisy). Move the mouse over the graph to see the frequency, channel and measured levels.
 
-In the **Recommendation** tab, each channel has:
+## The Recommendation tab
 
+Below the graph, the **Recommendation** tab lists the recommended channels. Each row has, from left to right:
+
+- **Pin**: tick it for a channel already handed out (see below).
+- **System**, **Channel** and **MHz**.
 - **Interference**: the average level across the channel. Lower is better.
 - **Bursts**: the share of the time that intermittent signals hit the channel. The closer to 0 %, the better.
 - **Notes**: other problems, such as a nearby WiFi network or a pilot that is too close.
 
-**Remember** sets how many sweeps are averaged. With fewer, changes show sooner. With more, the result is steadier.
-
-## Pin channels already handed out
+### Pin channels already handed out
 
 If someone cannot change channel, **pin** it and the app will look for compatible channels for everyone else:
 
@@ -59,20 +78,6 @@ If someone cannot change channel, **pin** it and the app will look for compatibl
 
 Pinned channels count towards the total: with 4 pilots and 2 pinned, the app looks for 2 more. They are saved when you
 close the app. Before another session, check them or press **Unpin all**.
-
-## Pilots on the air
-
-The **On the air** list shows the VTXs that were detected. Unless it is pinned or ticked, each one counts as taken by
-someone else.
-
-| Situation | What to do |
-|---|---|
-| It is yours and **stays** on that channel | **Pin** the channel. It will be shown as *(pinned)* |
-| It is yours and **can move** | **Tick** it in the list. Its signal will not count as interference |
-| It is not yours | Leave it unticked |
-
-Ticks only last for the current analysis. If someone else is on a channel you have pinned, the app takes them for your
-pilot: unpin it.
 
 ## Common messages
 

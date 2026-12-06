@@ -10,26 +10,30 @@ Los ajustes se guardan solos y se recuerdan al volver a abrir la app.
 |---|---|---|
 | **Archivo** | *Hacer una captura* y *Empezar a grabar vídeo* | Lo mismo que los botones y las teclas **S** y **R** |
 | | *Carpeta de capturas* y *Carpeta de vídeos* | Abrir o cambiar las carpetas |
+| | *Abrir carpeta de grabaciones* | Las grabaciones IQ (solo en modo desarrollador) |
 | | *Abrir carpeta del log* | Encontrar el registro para [pedir ayuda](Solucion-de-problemas#pedir-ayuda) |
 | | *Crear acceso directo en el escritorio* e *Instalar driver del adaptador* | Solo en Windows |
 | **Ver** | *Forma de la imagen*, *Recortar los bordes* y *Pantalla completa* | Cambiar [cómo se ve el vídeo](Ver-y-grabar-video#ver-la-imagen) |
 | | *Tema* | *Sistema*, *Claro* u *Oscuro* |
 | **Opciones** | *Conectar el adaptador al abrir* | Activado por defecto |
 | | *Al conectar* | *Volver al último canal visto* o *Escanear las bandas* |
-| | *Modo desarrollador* y *Modo experimental (HDZero)* | Consulta los apartados siguientes |
+| | *Modo desarrollador* y *Modo experimental* | Consulta los apartados siguientes |
 | **Idioma** | *Idioma del sistema*, *English* o *Español* | Cambia al momento |
+| **Ayuda** | *Manual y código (GitHub)* y *Acerca de FPV-PitScope* | Estos manuales, y la versión |
 
 ## Dónde está cada cosa
 
 | Qué | Windows | Linux |
 |---|---|---|
-| Ajustes | `%APPDATA%\FPVDesktopWiFiReceiver\FPVDesktopWiFiReceiver.ini` | `~/.config/FPVDesktopWiFiReceiver/FPVDesktopWiFiReceiver.ini` |
-| Log | `%LOCALAPPDATA%\FPVDesktopWiFiReceiver\FPVDesktopWiFiReceiver.log` | `~/.local/share/FPVDesktopWiFiReceiver/FPVDesktopWiFiReceiver.log` |
-| Capturas | `Imágenes/FPVDesktopWiFiReceiver` | La misma, en tu carpeta de imágenes |
-| Vídeos | `Vídeos/FPVDesktopWiFiReceiver` | La misma, en tu carpeta de vídeos |
-| Grabaciones IQ | `Documentos/FPVDesktopWiFiReceiver` | La misma, en tu carpeta de documentos |
+| Ajustes | `%APPDATA%\FPV-PitScope\FPV-PitScope.ini` | `~/.config/FPV-PitScope/FPV-PitScope.ini` |
+| Log | `%LOCALAPPDATA%\FPV-PitScope\FPV-PitScope.log` | `~/.local/share/FPV-PitScope/FPV-PitScope.log` |
+| Capturas | `Imágenes/FPV-PitScope` | La misma, en tu carpeta de imágenes |
+| Vídeos | `Vídeos/FPV-PitScope` | La misma, en tu carpeta de vídeos |
+| Grabaciones IQ | `Documentos/FPV-PitScope` | La misma, en tu carpeta de documentos |
+| Informes y datos de carrera | `Documentos/FPV-PitScope/carreras` | La misma, en tu carpeta de documentos |
 
-Puedes cambiar las carpetas de capturas y vídeos desde el menú **Archivo**. Para volver a los ajustes iniciales,
+Puedes cambiar las carpetas de capturas y vídeos desde el menú **Archivo**, y la de los informes de carrera desde el
+engranaje del [Historial](Seguir-una-carrera#guardar-automáticamente). Para volver a los ajustes iniciales,
 **cierra la app** y cambia el nombre del `.ini`. Así puedes recuperar los anteriores si los necesitas. Esto también
 olvida los canales fijados y los elegidos con clic derecho.
 
@@ -47,14 +51,15 @@ Está pensado para diagnosticar problemas y analizar la señal. No hace falta pa
 
 Al desactivarlo, el muestreo y la ganancia vuelven a sus valores por defecto.
 
-## Modo experimental (HDZero)
+## Modo experimental
 
-Añade a la lista del escaneo **señales digitales** como HDZero. Salen en cursiva desde el siguiente escaneo. Sirve para
-saber qué canales están ocupados, **pero su vídeo no se puede ver**.
+Los pilotos HDZero se listan siempre y se pueden ver (consulta [Ver y grabar vídeo](Ver-y-grabar-video#buscar-pilotos)).
+Este modo añade a la lista del escaneo **otras señales digitales**, como *HDZero estrecho* o DJI. Salen en cursiva desde
+el siguiente escaneo. Sirve para saber qué canales están ocupados, **pero su vídeo no se puede ver**.
 
-La detección solo se ha probado con señales sintéticas, **no con un dron HDZero real**. Puede fallar o confundir una
-señal con otra, así que no la uses como única prueba de que un canal está libre. Los detalles están en el
-[README](https://github.com/Pwn3dP4nd4/FPVDesktopWiFiReceiver/blob/main/README.es.md#hdzero-experimental).
+Su detección solo se ha probado con señales sintéticas, **no con drones reales**. Puede fallar o confundir una señal
+con otra, así que no la uses como única prueba de que un canal está libre. Los detalles están en el
+[README](https://github.com/Pwn3dP4nd4/FPV-PitScope/blob/main/README.es.md#hdzero).
 
 ## Opciones de línea de comandos
 
@@ -74,5 +79,5 @@ No hacen falta para el uso normal.
 Por ejemplo, en PowerShell y desde la carpeta de la app:
 
 ```powershell
-.\FPVDesktopWiFiReceiver.exe --watch 5800 --fullscreen
+.\FPV-PitScope.exe --watch 5800 --fullscreen
 ```

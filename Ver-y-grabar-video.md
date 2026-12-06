@@ -9,8 +9,13 @@ Todo esto se hace en la sección **Vídeo** de la barra lateral.
 ## Buscar pilotos
 
 1. Pulsa **Escanear 5.8 GHz**. El barrido completo son 29 pasos y en Windows tarda unos 26 s.
-2. Cada piloto encontrado sale en una tarjeta con su canal, su frecuencia, el sistema (NTSC o PAL) y su **SNR**.
+2. Cada piloto encontrado sale en una tarjeta con su canal, su frecuencia, el sistema (NTSC, PAL o HDZero) y su
+   **SNR**.
 3. Al terminar, la app muestra el piloto analógico con más señal. Haz clic en otra tarjeta para ver ese piloto.
+
+Los pilotos **HDZero** también salen, con el nombre en cursiva, y se pueden ver: haz clic en su tarjeta. La imagen es
+de 960 × 720 a 60 fotogramas por segundo, de momento sin el OSD. Se recibe a 40 MS/s, así que hace falta un puerto
+**USB 3**. Solo funciona en anchura normal; el *HDZero estrecho* no está probado.
 
 La SNR indica cuánto destaca la señal sobre el ruido. Cuanto más alta, mejor:
 
@@ -62,7 +67,7 @@ En el menú **Ver** puedes cambiar:
 | | Captura (**S**) | Grabar vídeo (**R**) |
 |---|---|---|
 | Formato | PNG | MP4, unos 60 MB por minuto |
-| Carpeta | `Imágenes/FPVDesktopWiFiReceiver` | `Vídeos/FPVDesktopWiFiReceiver` |
+| Carpeta | `Imágenes/FPV-PitScope` | `Vídeos/FPV-PitScope` |
 | OSD de la app | No se incluye | No se incluye |
 
 Los archivos llevan la fecha, la hora y el canal, por ejemplo `fpv-20261128-183000-R4.mp4`. Si hay varios canales

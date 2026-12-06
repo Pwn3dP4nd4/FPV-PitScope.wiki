@@ -41,7 +41,7 @@ puerto**:
 
 En un PC con placa AMD, en unos 5 minutos hubo unos 26 atascos en un puerto del chipset y ninguno en uno de la CPU.
 Las pruebas están en
-[Windows y USB](https://github.com/Pwn3dP4nd4/FPVDesktopWiFiReceiver/blob/main/docs/windows-usb.md#5-cortes-del-flujo-según-el-puerto-usb-3).
+[Windows y USB](https://github.com/Pwn3dP4nd4/FPV-PitScope/blob/main/docs/windows-usb.md#5-cortes-del-flujo-según-el-puerto-usb-3).
 
 ## Aviso de USB 2
 
@@ -56,7 +56,7 @@ datos, **desenchúfalo unos segundos**. El chip puede quedarse bloqueado y reini
 
 ## El escaneo no encuentra mi dron
 
-1. Comprueba que el VTX (el emisor de vídeo **del dron**) es **analógico** y de 5,8 GHz, y que está encendido y
+1. Comprueba que el VTX (el emisor de vídeo **del dron**) es **analógico o HDZero** y de 5,8 GHz, y que está encendido y
    emitiendo. Algunos no emiten o bajan la potencia hasta que se arma el dron (*pit mode*). **No lo armes para
    probarlo con las hélices puestas.**
 2. Abre el **⚙** y pulsa **Todos**. Puede que el canal de tu VTX no esté marcado.
@@ -64,7 +64,8 @@ datos, **desenchúfalo unos segundos**. El chip puede quedarse bloqueado y reini
 4. Cambia la distancia entre el dron y el adaptador. Muy lejos llega poca señal; si el dron está muy cerca, su
    VTX puede saturar el adaptador.
 
-HDZero solo puede aparecer con el [modo experimental](Ajustes-y-archivos#modo-experimental-hdzero) y nunca se ve su
+Para ver un piloto HDZero hace falta un puerto USB 3 (se recibe a 40 MS/s), y solo en anchura normal. Otros sistemas
+digitales, como DJI, solo aparecen con el [modo experimental](Ajustes-y-archivos#modo-experimental) y nunca se ve su
 vídeo.
 
 ## La imagen se ve mal
@@ -126,7 +127,7 @@ adaptador hasta que instales el suyo otra vez.
 
 ## Pedir ayuda
 
-Abre una [incidencia en GitHub](https://github.com/Pwn3dP4nd4/FPVDesktopWiFiReceiver/issues) e incluye:
+Abre una [incidencia en GitHub](https://github.com/Pwn3dP4nd4/FPV-PitScope/issues) e incluye:
 
 - la versión de la app (**Ayuda → Acerca de**) y del sistema operativo;
 - el modelo, la versión y el ID USB del adaptador;

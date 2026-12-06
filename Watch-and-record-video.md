@@ -9,9 +9,13 @@ All of this happens in the **Video** section of the sidebar.
 ## Find pilots
 
 1. Press **Scan 5.8 GHz**. The full sweep has 29 steps and takes about 26 s on Windows.
-2. Each pilot found gets a card with its channel, frequency, video standard (NTSC or PAL) and **SNR**.
+2. Each pilot found gets a card with its channel, frequency, video system (NTSC, PAL or HDZero) and **SNR**.
 3. When the scan ends, the app shows the analog pilot with the strongest signal. Click another card to watch that
    pilot.
+
+**HDZero** pilots are listed too, with their name in italics, and can be watched: click the card. The picture is
+960 × 720 at 60 frames per second, without the OSD for now. It is received at 40 MS/s, so it needs a **USB 3** port.
+Only normal width works; *HDZero narrow* is not tested.
 
 SNR is how far the signal stands out from the noise. Higher is better:
 
@@ -62,7 +66,7 @@ In the **View** menu you can change:
 | | Snapshot (**S**) | Record video (**R**) |
 |---|---|---|
 | Format | PNG | MP4, about 60 MB per minute |
-| Folder | `Pictures/FPVDesktopWiFiReceiver` | `Videos/FPVDesktopWiFiReceiver` |
+| Folder | `Pictures/FPV-PitScope` | `Videos/FPV-PitScope` |
 | App's OSD | Not included | Not included |
 
 File names include the date, time and channel, such as `fpv-20261128-183000-R4.mp4`. If several channels are possible,

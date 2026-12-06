@@ -10,26 +10,30 @@ Settings are saved automatically and remembered the next time you open the app.
 |---|---|---|
 | **File** | *Take a snapshot* and *Start recording the video* | Same as the buttons and the **S** and **R** keys |
 | | *Snapshots folder* and *Videos folder* | Open or change the folders |
+| | *Open recordings folder* | The IQ recordings (developer mode only) |
 | | *Open log folder* | Find the log when you [ask for help](Troubleshooting#ask-for-help) |
 | | *Create desktop shortcut* and *Install adapter driver* | Windows only |
 | **View** | *Picture shape*, *Crop the borders* and *Full screen* | Change [how the video looks](Watch-and-record-video#watch-the-picture) |
 | | *Theme* | *System*, *Light* or *Dark* |
 | **Options** | *Connect the adapter on startup* | On by default |
 | | *On connect* | *Go back to the last channel* or *Scan the bands* |
-| | *Developer mode* and *Experimental mode (HDZero)* | See the sections below |
+| | *Developer mode* and *Experimental mode* | See the sections below |
 | **Language** | *System default*, *English* or *Español* | Changes straight away |
+| **Help** | *Manual and source code (GitHub)* and *About FPV-PitScope* | These manuals, and the version |
 
 ## Where everything is
 
 | What | Windows | Linux |
 |---|---|---|
-| Settings | `%APPDATA%\FPVDesktopWiFiReceiver\FPVDesktopWiFiReceiver.ini` | `~/.config/FPVDesktopWiFiReceiver/FPVDesktopWiFiReceiver.ini` |
-| Log | `%LOCALAPPDATA%\FPVDesktopWiFiReceiver\FPVDesktopWiFiReceiver.log` | `~/.local/share/FPVDesktopWiFiReceiver/FPVDesktopWiFiReceiver.log` |
-| Snapshots | `Pictures/FPVDesktopWiFiReceiver` | The same, in your pictures folder |
-| Videos | `Videos/FPVDesktopWiFiReceiver` | The same, in your videos folder |
-| IQ recordings | `Documents/FPVDesktopWiFiReceiver` | The same, in your documents folder |
+| Settings | `%APPDATA%\FPV-PitScope\FPV-PitScope.ini` | `~/.config/FPV-PitScope/FPV-PitScope.ini` |
+| Log | `%LOCALAPPDATA%\FPV-PitScope\FPV-PitScope.log` | `~/.local/share/FPV-PitScope/FPV-PitScope.log` |
+| Snapshots | `Pictures/FPV-PitScope` | The same, in your pictures folder |
+| Videos | `Videos/FPV-PitScope` | The same, in your videos folder |
+| IQ recordings | `Documents/FPV-PitScope` | The same, in your documents folder |
+| Race reports and data | `Documents/FPV-PitScope/carreras` | The same, in your documents folder |
 
-You can change the snapshots and videos folders from the **File** menu. To go back to the initial settings, **close the
+You can change the snapshots and videos folders from the **File** menu, and the race reports one from the gear in
+the [History](Track-a-race#save-automatically). To go back to the initial settings, **close the
 app** and rename the `.ini` file. That way you can get the old settings back if you need them. This also forgets pinned
 channels and the ones chosen with a right-click.
 
@@ -47,14 +51,15 @@ This is for diagnosing problems and analysing the signal. You do not need it to 
 
 When you turn it off, the sample rate and gain go back to their defaults.
 
-## Experimental mode (HDZero)
+## Experimental mode
 
-This adds **digital signals** such as HDZero to the scan list. They appear in italics from the next scan. It helps you
-see which channels are taken, **but their video cannot be shown**.
+HDZero pilots are always listed and can be watched (see [Watch and record video](Watch-and-record-video#find-pilots)).
+This mode adds **other digital signals** to the scan list, such as *HDZero narrow* or DJI. They appear in italics from
+the next scan. It helps you see which channels are taken, **but their video cannot be shown**.
 
-Detection has only been tested with synthetic signals, **not with a real HDZero drone**. It can miss a signal or mistake
+Their detection has only been tested with synthetic signals, **not with real drones**. It can miss a signal or mistake
 one for another, so do not rely on it alone to decide that a channel is free. The details are in the
-[README](https://github.com/Pwn3dP4nd4/FPVDesktopWiFiReceiver/blob/main/README.md#hdzero-experimental).
+[README](https://github.com/Pwn3dP4nd4/FPV-PitScope/blob/main/README.md#hdzero).
 
 ## Command-line options
 
@@ -74,5 +79,5 @@ You do not need these for normal use.
 For example, in PowerShell from the app's folder:
 
 ```powershell
-.\FPVDesktopWiFiReceiver.exe --watch 5800 --fullscreen
+.\FPV-PitScope.exe --watch 5800 --fullscreen
 ```

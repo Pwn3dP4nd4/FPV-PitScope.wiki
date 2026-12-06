@@ -41,7 +41,7 @@ port**:
 
 On one PC with an AMD motherboard, in about 5 minutes the adapter got stuck around 26 times on a chipset port and never
 on a CPU port. The tests are in
-[Windows and USB](https://github.com/Pwn3dP4nd4/FPVDesktopWiFiReceiver/blob/main/docs/windows-usb.md#5-cortes-del-flujo-según-el-puerto-usb-3)
+[Windows and USB](https://github.com/Pwn3dP4nd4/FPV-PitScope/blob/main/docs/windows-usb.md#5-cortes-del-flujo-según-el-puerto-usb-3)
 (in Spanish).
 
 ## USB 2 warning
@@ -57,16 +57,17 @@ arrives, **unplug it for a few seconds**. The chip can lock up, and restarting t
 
 ## The scan does not find my drone
 
-1. Check that the VTX (the video transmitter **on the drone**) is **analog** and 5.8 GHz, and that it is on and
-   transmitting. Some do not transmit, or lower their power, until the drone is armed (*pit mode*). **Do not arm it
-   to test this with the propellers on.**
+1. Check that the VTX (the video transmitter **on the drone**) is **analog or HDZero** and 5.8 GHz, and that it is on
+   and transmitting. Some do not transmit, or lower their power, until the drone is armed (*pit mode*). **Do not arm
+   it to test this with the propellers on.**
 2. Open **⚙** and press **All**. Your VTX's channel may not be ticked.
 3. Pick the channel in **Manual channel...**.
 4. Change the distance between the drone and the adapter. Too far away, the signal is weak; if the drone is very
    close, its VTX can overload the adapter.
 
-HDZero can only show up in [experimental mode](Settings-and-files#experimental-mode-hdzero), and its video is never
-shown.
+An HDZero pilot needs a USB 3 port to be watched (it is received at 40 MS/s), and only in normal width. Other digital
+systems, such as DJI, only show up in [experimental mode](Settings-and-files#experimental-mode), and their video is
+never shown.
 
 ## The picture looks bad
 
@@ -127,7 +128,7 @@ the adapter until you install its driver again.
 
 ## Ask for help
 
-Open an [issue on GitHub](https://github.com/Pwn3dP4nd4/FPVDesktopWiFiReceiver/issues) and include:
+Open an [issue on GitHub](https://github.com/Pwn3dP4nd4/FPV-PitScope/issues) and include:
 
 - the app version (**Help → About**) and operating system version;
 - the adapter's model, version and USB ID;

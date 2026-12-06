@@ -31,9 +31,9 @@ From the download to your first picture.
 ## 2. Install on Windows
 
 1. Download the Windows `.zip` from the
-   [latest release](https://github.com/Pwn3dP4nd4/FPVDesktopWiFiReceiver/releases/latest) and **extract all of it**.
+   [latest release](https://github.com/Pwn3dP4nd4/FPV-PitScope/releases/latest) and **extract all of it**.
    Do not open the app from inside the zip.
-2. Plug in the adapter and open `FPVDesktopWiFiReceiver.exe`. The first time, it is normal for the app to say it
+2. Plug in the adapter and open `FPV-PitScope.exe`. The first time, it is normal for the app to say it
    cannot open the adapter: the driver is missing.
 3. Choose **File → Install adapter driver (WinUSB)...** and accept the administrator prompt. Wait for the PowerShell
    window to finish. It stays open so you can read the result.
@@ -53,9 +53,9 @@ model, install it again from the latest version of the app.
 ## 3. Install on Linux
 
 1. Download the Linux `.tar.gz` from the
-   [latest release](https://github.com/Pwn3dP4nd4/FPVDesktopWiFiReceiver/releases/latest) and extract it. It uses the
+   [latest release](https://github.com/Pwn3dP4nd4/FPV-PitScope/releases/latest) and extract it. It uses the
    system's Qt 6, libusb and FFmpeg. It is built on Ubuntu 24.04; if it does not start on your distribution,
-   [build it yourself](https://github.com/Pwn3dP4nd4/FPVDesktopWiFiReceiver/blob/main/README.md#building).
+   [build it yourself](https://github.com/Pwn3dP4nd4/FPV-PitScope/blob/main/README.md#building).
 2. Give your user permission to use the adapter. You only need to do this once, from the extracted folder:
 
    ```bash
@@ -63,7 +63,7 @@ model, install it again from the latest version of the app.
    sudo udevadm control --reload && sudo udevadm trigger
    ```
 
-3. Unplug the adapter, plug it back in and run `./FPVDesktopWiFiReceiver`.
+3. Unplug the adapter, plug it back in and run `./FPV-PitScope`.
 
 You do not have to remove the system's WiFi driver: it lets go by itself when the app opens the adapter.
 
@@ -85,11 +85,13 @@ If there is no adapter, a **red banner** appears in every section. Plug it in an
 
 ## 5. The three sections
 
+In the sidebar, in this order:
+
 | Section | What it is for | Manual |
 |---|---|---|
-| **Video** | Finding pilots, watching and recording | [Watch and record video](Watch-and-record-video) |
-| **5.8 GHz channels** | Choosing video channels and tracking a race | [Choose channels](Choose-channels) · [Track a race](Track-a-race) |
-| **ELRS 2.4 GHz** | Measuring the 2.4 GHz band and setting up ExpressLRS | [Analyze ELRS](Analyze-ELRS) |
+| *Analyze* → **5.8 GHz channels** | Choosing video channels and tracking a race | [Choose channels](Choose-channels) · [Track a race](Track-a-race) |
+| *Analyze* → **ELRS 2.4 GHz** | Measuring the 2.4 GHz band and setting up ExpressLRS | [Analyze ELRS](Analyze-ELRS) |
+| *Receive* → **Video** | Finding pilots, watching and recording | [Watch and record video](Watch-and-record-video) |
 
 The arrow at the top collapses the sidebar. You can change section without stopping an analysis; a green dot marks the
 one that is measuring. The adapter does **one thing at a time**: there is no video while an analyzer is measuring, and
@@ -103,10 +105,10 @@ Change the language in the **Language** menu, and the light or dark theme in **V
 Demo mode shows **simulated** video, pilots and analyses. On Windows, open PowerShell in the app's folder:
 
 ```powershell
-.\FPVDesktopWiFiReceiver.exe --demo
+.\FPV-PitScope.exe --demo
 ```
 
-On Linux: `./FPVDesktopWiFiReceiver --demo`.
+On Linux: `./FPV-PitScope --demo`.
 
 ## Responsible use
 

@@ -27,6 +27,23 @@ recomendación, consulta [Analizador de 5,8 GHz](Analizador-de-canales).
 > **Legalidad:** la app elige entre las bandas que marques, pero no sabe cuáles están permitidas donde vuelas.
 > Compruébalo antes; hay más información en [Normativa](Analizador-de-canales#normativa).
 
+## Pilotos en el aire
+
+La lista **En el aire** muestra los VTX detectados. Sin fijar ni marcar, cada uno cuenta como ocupado por otra
+persona.
+
+| Situación | Qué hacer |
+|---|---|
+| Es tuyo y **se queda** en ese canal | **Fija** el canal. Saldrá como *(fijado)* |
+| Es tuyo y **puede cambiar** | **Márcalo** en la lista. Su señal no contará como interferencia |
+| No es tuyo | No lo marques |
+
+Las marcas solo valen para el análisis en curso. Si hay otra persona en un canal que tienes fijado, la app la toma por
+tu piloto: quita el fijado.
+
+Debajo de la lista, **Recordar** indica cuántos barridos se promedian. Con menos, los cambios se notan antes. Con más,
+el resultado es más estable.
+
 ## Leer la gráfica
 
 | Lo que se ve | Qué significa |
@@ -42,16 +59,18 @@ recomendación, consulta [Analizador de 5,8 GHz](Analizador-de-canales).
 Debajo hay una marca por cada canal analógico y HDZero: **verde** (limpio), **amarillo** (algo de interferencia) o
 **rojo** (ocupado o con ruido). Pasa el ratón por la gráfica para ver la frecuencia, el canal y los niveles medidos.
 
-En la pestaña **Recomendación**, cada canal tiene:
+## La pestaña Recomendación
 
-- **Interferencia**: nivel medio en el ancho del canal. Cuanto más bajo, mejor.
-- **Ráfagas**: parte del tiempo que pisan el canal señales intermitentes. Es mejor cuanto más se acerque al 0 %.
-- **Notas**: otros problemas, como una red WiFi cercana o un piloto demasiado próximo.
+Debajo de la gráfica, la pestaña **Recomendación** lista los canales recomendados. Cada fila tiene, de izquierda a
+derecha:
 
-**Recordar** indica cuántos barridos se promedian. Con menos, los cambios se notan antes. Con más, el resultado es
-más estable.
+- **Fijar**: márcala en un canal ya repartido (más abajo).
+- **Sistema**, **Canal** y **MHz**.
+- **Interferencia**: el nivel medio en todo el canal. Cuanto más bajo, mejor.
+- **Ráfagas**: la parte del tiempo en que le llegan señales intermitentes. Cuanto más cerca del 0 %, mejor.
+- **Notas**: otros problemas, como una red WiFi cerca o un piloto demasiado próximo.
 
-## Fijar canales ya repartidos
+### Fijar canales ya repartidos
 
 Si alguien no puede cambiar de canal, **fíjalo** y la app buscará canales compatibles para los demás:
 
@@ -61,20 +80,6 @@ Si alguien no puede cambiar de canal, **fíjalo** y la app buscará canales comp
 
 Los canales fijados cuentan dentro del total: con 4 pilotos y 2 fijados, la app busca otros 2. Se guardan al cerrar.
 Antes de otra sesión, revísalos o pulsa **Quitar todos los fijados**.
-
-## Pilotos en el aire
-
-La lista **En el aire** muestra los VTX detectados. Sin fijar ni marcar, cada uno cuenta como ocupado por otra
-persona.
-
-| Situación | Qué hacer |
-|---|---|
-| Es tuyo y **se queda** en ese canal | **Fija** el canal. Saldrá como *(fijado)* |
-| Es tuyo y **puede cambiar** | **Márcalo** en la lista. Su señal no contará como interferencia |
-| No es tuyo | No lo marques |
-
-Las marcas solo valen para el análisis en curso. Si hay otra persona en un canal que tienes fijado, la app la toma por
-tu piloto: quita el fijado.
 
 ## Mensajes habituales
 
