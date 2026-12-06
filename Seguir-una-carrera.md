@@ -3,9 +3,10 @@
 *[English](Track-a-race) · **Español***
 
 El **Seguimiento de carrera** vigila los canales de tus pilotos mientras vuelan. Te dice si un problema viene del
-canal y si conviene cambiarlo. Mientras funciona **no hay vídeo en la app**, porque el adaptador está midiendo.
+canal y, al acabar, a qué canal conviene cambiar a cada piloto **para la próxima carrera**: en plena carrera no se
+mueve a nadie. Mientras funciona **no hay vídeo en la app**, porque el adaptador está midiendo.
 
-![La pestaña Carrera en modo demo: recomienda mover a dos pilotos](img/race-es.png)
+![La pestaña Carrera en modo demo, al acabar: recomienda cambiar a dos pilotos para la próxima](img/race-es.png)
 
 *Datos simulados. El demo pone otros dos VTX (emisores de vídeo de drones) emitiendo cerca de R3 y R6.*
 
@@ -30,14 +31,21 @@ el análisis continúa hasta que pulses **Parar**.
 
 ## Qué hacer con cada recomendación
 
-Los primeros 10 barridos sirven para aprender cómo está cada canal. Después, mira la columna **Recomendación**:
+Los primeros 10 barridos sirven para aprender cómo está cada canal. Después, mira la columna **Recomendación**.
+Durante la carrera dice cómo va cada canal:
+
+| Recomendación | Qué significa |
+|---|---|
+| **Bien** | Nada que hacer |
+| **Problema del canal** | Su canal tiene interferencia, Wi-Fi o a alguien emitiendo encima. A qué canal cambiarlo se dice al acabar |
+| **Vídeo degradado: no es el canal** | Revisa las antenas, la potencia del VTX del dron y la distancia |
+
+Al parar la carrera, con todo lo medido, dice qué hacer **para la próxima**:
 
 | Recomendación | Qué hacer |
 |---|---|
-| **Bien** | Nada |
-| **→ F3 (5780 MHz, +19 dB)** | Su canal tiene un problema y hay otro libre claramente mejor. El valor en dB es la mejora estimada. Consulta [cómo cambiarlo](#cambiar-a-un-piloto-de-canal) |
-| **No hay canal libre mejor** | Cambiar no ayuda ahora. Cuando acabe la carrera, quita algún fijado o añade bandas |
-| **Vídeo flojo: no es el canal** | Revisa las antenas, la potencia del VTX del dron y la distancia |
+| **→ F3 (5780 MHz, +19 dB)** | Hay otro canal libre claramente mejor. El valor en dB es la mejora estimada. Consulta [cómo cambiarlo](#cambiar-a-un-piloto-de-canal-para-la-próxima-carrera) |
+| **No hay canal libre mejor** | Cambiar no ayudaría: quita algún fijado o añade bandas |
 
 Deja el ratón sobre la recomendación para ver la causa. El resto de columnas muestra los datos que hay detrás:
 
@@ -49,15 +57,17 @@ Deja el ratón sobre la recomendación para ver la causa. El resto de columnas m
 | **Interferencia** | Nivel en su canal, sin contar la señal del piloto |
 | **Calidad** | Estimación del vídeo: más es mejor. El peor sale resaltado |
 
-## Cambiar a un piloto de canal
+## Cambiar a un piloto de canal para la próxima carrera
 
-**Aplicar no cambia el canal del VTX del dron.** Solo actualiza el canal fijado en la app.
+Las recomendaciones de cambio salen **al acabar la carrera**, debajo de la tabla (*Para la próxima carrera: R3 → F3,
+R6 → B6*), y también quedan en el Historial y en el informe. **Aplicar no cambia el canal del VTX del dron.** Solo
+actualiza los canales fijados en la app.
 
-1. Avisa al piloto. Debe cambiar de canal **en tierra**, cuando sea seguro y el organizador lo permita, y comprobar
-   que no hay nadie usando el canal nuevo.
+1. Avisa al piloto. Debe cambiar de canal **en tierra**, antes de la próxima carrera, y comprobar que no hay nadie
+   usando el canal nuevo.
 2. Pulsa **Aplicar** o **Aplicar todas**. Para aplicar solo un cambio, haz clic derecho en su fila. Si la app indica
    que antes hay que aplicar los demás, sigue ese orden.
-3. El seguimiento de ese piloto vuelve a empezar en el canal nuevo. Los demás conservan sus datos.
+3. La próxima carrera ya sigue los canales nuevos.
 
 No quites ni añadas canales fijados a mano durante la carrera, porque eso reinicia el seguimiento.
 
@@ -92,12 +102,12 @@ intervalo.
 
 **Informe...** crea una página web (se abre en el navegador; se puede enviar o imprimir a PDF) con, de cada carrera:
 
-- Tarjetas arriba: el peor vídeo, cuántos vídeos degradados, los cambios de canal de los recomendados y los pilotos
-  sin problemas.
+- Tarjetas arriba: el peor vídeo, cuántos vídeos degradados, los cambios de canal para la próxima carrera y los
+  pilotos sin problemas.
 - De cada piloto: sus números (SNR, calidad, barridos sin verlo de cuántos, intrusos, interferencia), cuándo se le
-  vio por última vez, cuántas veces se recomendó moverlo y si se aplicó, y una **gráfica de SNR** a lo largo de la
-  carrera, con los vídeos degradados (rojo), los cortes (gris), los barridos con alguien más en su canal (puntos
-  naranjas) y los cambios de canal (azul).
+  vio por última vez, a qué canal cambiarlo para la próxima carrera y si se aplicó, y una **gráfica de SNR** a lo
+  largo de la carrera, con los vídeos degradados (rojo), los cortes (gris) y los barridos con alguien más en su canal
+  (puntos naranjas).
 - Cada vídeo degradado con su imagen (clic para ampliarla) y cada corte, de qué hora a qué hora.
 - La cronología al final, con los cortes y los vídeos degradados a la hora en que empezaron.
 

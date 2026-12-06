@@ -88,27 +88,29 @@ fijado:
 - la **interferencia** de su canal, con la señal de su propio piloto quitada (ruido, ráfagas, Wi-Fi recordado);
 - una **calidad** estimada del vídeo (la peor SNR menos lo que quitan el canal y los cortes). El peor se resalta.
 
-Durante los primeros 10 barridos está aprendiendo. Después, la columna **Recomendación** dice de un vistazo qué
-hacer con cada canal:
+Durante los primeros 10 barridos está aprendiendo. Después, la columna **Recomendación** dice de un vistazo cómo va
+cada canal. En plena carrera no se mueve a nadie (el piloto tendría que aterrizar y cambiar el VTX):
 
-- **→ F3 (5780 MHz, +18 dB)**: a su piloto le iría claramente mejor (al menos 3 dB) en ese canal libre, compatible
-  con los demás fijados y a una separación segura de las señales ajenas. La ayuda emergente da la causa: otro
-  emitiendo encima, o interferencia o Wi-Fi en su canal.
-- **No hay canal libre mejor**: su canal tiene interferencia o un intruso, pero ningún canal libre compatible sería
-  claramente mejor (desfija alguno o añade bandas).
-- **Vídeo flojo: no es el canal**: SNR baja o cortes con el canal limpio; cambiar de canal no lo arreglaría
+- **Problema del canal**: su canal tiene interferencia o un intruso (al menos 3 dB atribuibles al canal; se quita
+  por debajo de 2 dB, así que no parpadea). La ayuda emergente da la causa: otro emitiendo encima, o interferencia
+  o Wi-Fi en su canal.
+- **Vídeo degradado: no es el canal**: SNR baja o cortes con el canal limpio; cambiar de canal no lo arreglaría
   (antenas, potencia del VTX, distancia).
 - **Bien**.
 
-Puede haber varios cambios a la vez (primero el de peor vídeo); cada uno cuenta con los anteriores ya aplicados,
-así que se pueden aplicar todos juntos. Debajo de la tabla, *Cambiar: R3 → F3, R6 → B6* los resume. **Aplicar** (o
-**Aplicar todas**) fija los canales nuevos (dile a los pilotos que cambien) y vuelve a empezar solo su seguimiento;
-los demás conservan lo apuntado. Para aplicar solo uno, clic derecho en su fila (si solo cabe después de los demás,
-lo dice). Un intruso cuenta una vez: como intruso, no también como interferencia del canal. Hasta que un piloto
-aterriza y cambia, su señal en el canal viejo sigue siendo suya (*cambiando de canal* en *En el aire*), no la de
-otro. Un cambio que se está mostrando se mantiene mientras siga valiendo, salvo que otro canal sea al menos 3 dB
-mejor: no salta entre dos canales parecidos de un barrido a otro. Cambiar los fijados a mano reinicia el
-seguimiento; cambiar el modo estrecho de HDZero solo reinicia los HDZero.
+**Para la próxima carrera.** Al parar la carrera calcula una vez, con todo lo medido, a qué pilotos les iría
+claramente mejor (al menos 3 dB) en otro canal libre, compatible con los demás fijados y a una separación segura de
+las señales ajenas: **→ F3 (5780 MHz, +18 dB)** en su fila, o **No hay canal libre mejor** (desfija alguno o añade
+bandas). Puede haber varios cambios (primero el de peor vídeo); cada uno cuenta con los anteriores ya aplicados, así
+que se pueden aplicar todos juntos. Debajo de la tabla, *Para la próxima carrera: R3 → F3, R6 → B6* los resume, y
+quedan en el Historial y en el informe. **Aplicar** (o **Aplicar todas**), solo con la carrera parada, fija los
+canales nuevos (dile a los pilotos que cambien antes de la próxima). Para aplicar solo uno, clic derecho en su fila
+(si solo cabe después de los demás, lo dice). Calcularlo una vez al final es también lo que lo hace estable:
+calculado en cada barrido en plena carrera, una mejora rondando los 3 dB aparecía y desaparecía (el 5 de diciembre,
+un piloto alternó entre *→ R6 +3 dB* y *No hay canal libre mejor* cuatro veces en 3 minutos).
+
+Un intruso cuenta una vez: como intruso, no también como interferencia del canal. Cambiar los fijados a mano en
+plena carrera reinicia el seguimiento; cambiar el modo estrecho de HDZero solo reinicia los HDZero.
 
 **Empezar sola.** En vez de marcar la casilla en la salida, pulsa **Empezar al salir los pilotos** (arranca el
 análisis si no lo estaba) y elige cuántos (**Pilotos**: *todos* = uno por canal fijado). El seguimiento empieza solo
@@ -119,15 +121,15 @@ ve a ningún piloto fijado durante cerca de minuto y medio (un VTX que se queda 
 
 **Historial** (pestaña *Historial*). Todo lo que ha ido avisando la carrera queda apuntado con la hora y el tiempo
 de carrera: cuándo empieza y para (y por qué: a mano, sola, al parar el análisis...), cada cambio de recomendación
-de un canal (*Bien*, *→ F3*, *Vídeo flojo*...) con sus números en ese momento, los cambios aplicados y, al parar, un
-resumen de cada canal (el de peor vídeo, marcado). Se ve de dos formas:
+de un canal (*Bien*, *Problema del canal*, *Vídeo degradado*...) con sus números en ese momento y, al parar, un
+resumen de cada canal (el de peor vídeo, marcado), los cambios de canal para la próxima carrera y los aplicados. Se ve de dos formas:
 
-- **Por piloto** (un piloto por canal fijado al empezar, con los canales por los que ha pasado): una tabla con
+- **Por piloto** (un piloto por canal fijado al empezar): una tabla con
   primero los pilotos que han tenido problemas, del peor vídeo al mejor (los que no se vieron nunca, detrás), con su
   vídeo y cuántos eventos tiene de cada tipo, y al lado los eventos del piloto elegido agrupados en **Graves** (su
-  canal le da problemas: otro emitiendo encima o interferencia, con o sin canal mejor), **Avisos** (vídeo flojo que
-  no es del canal, una imagen de su vídeo degradado, un corte, una señal que no se va), **Cambios de canal**
-  aplicados e **Información** (bien, empezar, parar, resumen). Arriba dice quién ha tenido más problemas y quién
+  canal le da problemas: otro emitiendo encima o interferencia), **Avisos** (vídeo flojo que
+  no es del canal, una imagen de su vídeo degradado, un corte, una señal que no se va), **Cambios de canal** (para
+  la próxima carrera, y aplicados) e **Información** (bien, empezar, parar, resumen). Arriba dice quién ha tenido más problemas y quién
   ninguno; una carrera sin barridos todavía dice *Aún sin datos*.
 - **Cronológico**: todos los eventos seguidos, como un registro.
 
@@ -136,7 +138,8 @@ Guarda todas las carreras, una tras otra (se elige cuál ver arriba, o todas), h
 **Limpiar historial**; **Copiar como texto** lo pasa al portapapeles y **Exportar...** a un CSV (o texto), con la
 carrera, el piloto y la categoría de cada evento, y en los vídeos degradados y los cortes desde cuándo y cuánto
 duraron. Los números llevan los decimales de tu idioma. **Informe...** crea una página web con una gráfica de SNR
-por piloto, sus vídeos degradados y cortes, los cambios recomendados y aplicados, y un resumen del día por canal; el
+por piloto, sus vídeos degradados y cortes, los cambios de canal para la próxima carrera, y un resumen del día por
+canal; el
 engranaje de al lado guarda el informe y los datos solos al acabar cada carrera (ver [Seguir una
 carrera](Seguir-una-carrera#el-informe-de-carrera)).
 

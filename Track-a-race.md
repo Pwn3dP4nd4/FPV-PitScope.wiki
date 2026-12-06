@@ -3,9 +3,10 @@
 ***English** · [Español](Seguir-una-carrera)*
 
 **Race tracking** watches your pilots' channels while they fly. It tells you whether a problem comes from the channel
-and whether a move is worthwhile. While it runs **there is no video in the app**, because the adapter is measuring.
+and, when the race ends, which channel to give each pilot **for the next race**: nobody is moved mid-race. While it
+runs **there is no video in the app**, because the adapter is measuring.
 
-![The Race tab in demo mode, suggesting a move for two pilots](img/race-en.png)
+![The Race tab in demo mode, after the race: it suggests changing two pilots for the next one](img/race-en.png)
 
 *Simulated data. The demo adds two other VTXs (video transmitters on drones) transmitting near R3 and R6.*
 
@@ -30,14 +31,21 @@ VTX that stays on keeps it running. You can also untick **Race tracking**; the a
 
 ## What to do with each recommendation
 
-The first 10 sweeps are used to learn what each channel is like. After that, look at the **Recommendation** column:
+The first 10 sweeps are used to learn what each channel is like. After that, look at the **Recommendation** column.
+During the race it says how each channel is doing:
+
+| Recommendation | What it means |
+|---|---|
+| **OK** | Nothing to do |
+| **Channel problem** | Its channel has interference, WiFi or someone else transmitting on top. Which channel to change it to comes when the race ends |
+| **Weak video: not the channel** | Check the antennas, the drone's VTX power and the distance |
+
+When the race stops, with everything it measured, it says what to do **for the next race**:
 
 | Recommendation | What to do |
 |---|---|
-| **OK** | Nothing |
-| **→ F3 (5780 MHz, +19 dB)** | Its channel has a problem and another free one is clearly better. The dB value is the estimated gain. See [how to move it](#move-a-pilot-to-another-channel) |
-| **No better free channel** | Moving does not help right now. After the race, unpin a channel or add bands |
-| **Weak video: not the channel** | Check the antennas, the drone's VTX power and the distance |
+| **→ F3 (5780 MHz, +19 dB)** | Another free channel is clearly better. The dB value is the estimated gain. See [how to change it](#change-a-pilots-channel-for-the-next-race) |
+| **No better free channel** | Changing would not help: unpin a channel or add bands |
 
 Hover over the recommendation to see the cause. The other columns show the data behind it:
 
@@ -49,15 +57,17 @@ Hover over the recommendation to see the cause. The other columns show the data 
 | **Interference** | Level on its channel, not counting the pilot's own signal |
 | **Quality** | Estimate of the video: higher is better. The worst one is highlighted |
 
-## Move a pilot to another channel
+## Change a pilot's channel for the next race
 
-**Apply does not change the channel of the drone's VTX.** It only updates the channel pinned in the app.
+The channel changes come **when the race ends**, below the table (*For the next race: R3 → F3, R6 → B6*), and they
+are also kept in the History and the report. **Apply does not change the channel of the drone's VTX.** It only
+updates the channels pinned in the app.
 
-1. Tell the pilot. They should change channel **on the ground**, when it is safe and the organiser allows it, after
-   checking that nobody is using the new channel.
-2. Press **Apply** or **Apply all**. To apply only one move, right-click its row. If the app says the others must be
-   applied first, follow that order.
-3. Tracking for that pilot starts again on the new channel. The others keep their data.
+1. Tell the pilot. They should change channel **on the ground**, before the next race, after checking that nobody is
+   using the new channel.
+2. Press **Apply** or **Apply all**. To apply only one change, right-click its row. If the app says the others must
+   be applied first, follow that order.
+3. The next race already follows the new channels.
 
 Do not pin or unpin channels by hand during the race, because that restarts tracking.
 
@@ -91,12 +101,12 @@ dropouts, the CSV has *From* and *Duration (s)* columns, and the text ends each 
 
 **Report...** creates a web page (it opens in your browser; you can send it or print it to PDF) with, for each race:
 
-- Cards at the top: the worst video, how many weak-video episodes, the channel changes out of those recommended,
-  and the pilots with no trouble.
+- Cards at the top: the worst video, how many weak-video episodes, the channel changes for the next race, and the
+  pilots with no trouble.
 - For each pilot: its figures (SNR, quality, sweeps without it out of how many, intruders, interference), when it was
-  last seen, how many times a move was recommended and whether it was applied, and an **SNR chart** over the race,
-  with the weak-video episodes (red), the dropouts (grey), sweeps with someone else on its channel (orange dots) and
-  the channel changes (blue).
+  last seen, which channel to change it to for the next race and whether it was applied, and an **SNR chart** over
+  the race, with the weak-video episodes (red), the dropouts (grey) and sweeps with someone else on its channel
+  (orange dots).
 - Each weak-video episode with its picture (click to enlarge) and each dropout, from when to when.
 - The timeline at the end, with dropouts and weak video placed when they started.
 

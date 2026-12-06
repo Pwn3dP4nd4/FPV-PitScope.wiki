@@ -88,27 +88,29 @@ starts: the analyzer keeps sweeping and, sweep by sweep, records for each pinned
 - an estimated video **quality** (the worst SNR minus what the channel and the dropouts take away). The worst one
   is highlighted.
 
-For the first 10 sweeps it is learning. After that, the **Recommendation** column says at a glance what to do
-with each channel:
+For the first 10 sweeps it is learning. After that, the **Recommendation** column says at a glance how each
+channel is doing. Nobody is moved mid-race (the pilot would have to land and change the VTX):
 
-- **→ F3 (5780 MHz, +18 dB)**: its pilot would clearly do better (at least 3 dB) on that free channel, compatible
-  with the other pinned ones and at a safe spacing from other people's signals. The tooltip gives the cause:
-  someone else transmitting on top of it, or interference or WiFi on its channel.
-- **No better free channel**: its channel has interference or an intruder, but no compatible free channel would be
-  clearly better (unpin one or add bands).
+- **Channel problem**: its channel has interference or an intruder (at least 3 dB attributable to the channel; it
+  goes away below 2 dB, so it does not flicker). The tooltip gives the cause: someone else transmitting on top of
+  it, or interference or WiFi on its channel.
 - **Weak video: not the channel**: weak SNR or dropouts on a clean channel; changing channel would not fix it
   (antennas, VTX power, distance).
 - **OK**.
 
-Several channels can have a move at once (worst video first); each one counts with the previous ones already
-applied, so they can all be applied together. Below the table, *Change: R3 → F3, R6 → B6* sums them up.
-**Apply** (or **Apply all**) pins the new channels (tell the pilots to switch) and restarts only their tracking; the
-others keep their history. To apply just one, right-click its row (if it only fits after the others, it says so).
-An intruder counts once: as intruder, not also as interference on the channel. Until a pilot lands and switches,
-its signal on the old channel is still its own (*changing channel* in *On the air*), not someone else's. A move that
-is showing stays while it is still valid, unless another channel is at least 3 dB better: it does not jump between
-two similar channels from one sweep to the next. Changing the pinned channels by hand restarts the tracking;
-toggling HDZero narrow mode only restarts the HDZero ones.
+**For the next race.** When the race stops, it works out once, with everything measured, which pilots would clearly
+do better (at least 3 dB) on another free channel, compatible with the other pinned ones and at a safe spacing from
+other people's signals: **→ F3 (5780 MHz, +18 dB)** on its row, or **No better free channel** (unpin one or add
+bands). Several pilots can have a change (worst video first); each one counts with the previous ones already
+applied, so they can all be applied together. Below the table, *For the next race: R3 → F3, R6 → B6* sums them up,
+and they go to the History and the report. **Apply** (or **Apply all**), only with the race stopped, pins the new
+channels (tell the pilots to switch before the next race). To apply just one, right-click its row (if it only fits
+after the others, it says so). Working it out once at the end is also what keeps it steady: worked out every sweep
+mid-race, a gain around 3 dB came and went (on 5 Dec, one pilot alternated between *→ R6 +3 dB* and *No better free
+channel* four times in 3 minutes).
+
+An intruder counts once: as intruder, not also as interference on the channel. Changing the pinned channels by hand
+mid-race restarts the tracking; toggling HDZero narrow mode only restarts the HDZero ones.
 
 **Starting by itself.** Instead of ticking the box at the start, press **Start when the pilots are up** (it starts
 the analysis if it was not running) and choose how many (**Pilots**: *all* = one per pinned channel). Tracking
@@ -119,15 +121,15 @@ itself when no pinned pilot has been seen for about a minute and a half (a VTX l
 
 **History** (*History* tab). Everything the race warned about is kept with the clock time and the race time: when
 it started and stopped (and why: by hand, by itself, analysis stopped...), every change in a channel's
-recommendation (*OK*, *→ F3*, *Weak video*...) with its figures at that moment, the moves applied and, when it
-stops, a summary of each channel (the worst video marked). There are two views:
+recommendation (*OK*, *Channel problem*, *Weak video*...) with its figures at that moment and, when it stops, a
+summary of each channel (the worst video marked), the channel changes for the next race and the ones applied. There are two views:
 
-- **By pilot** (one pilot per pinned channel when the race started, with the channels it went through): a table with
+- **By pilot** (one pilot per pinned channel when the race started): a table with
   first the pilots who had trouble, from the worst video to the best (never seen ones after them), with its video and
   how many events of each kind it had, and next to it the chosen pilot's events grouped as **Serious** (its channel
-  gave it trouble: someone else on top of it or interference, with or without a better channel), **Warnings** (weak
+  gave it trouble: someone else on top of it or interference), **Warnings** (weak
   video that is not the channel's fault, a picture of its weak video, a dropout, a signal that would not go away),
-  **Channel changes** applied and **Information** (OK, start, stop, summary). Above, who had the most trouble and who
+  **Channel changes** (for the next race, and applied) and **Information** (OK, start, stop, summary). Above, who had the most trouble and who
   had none; a race with no sweeps yet says *No data yet*.
 - **Timeline**: every event in order, like a log.
 
@@ -136,7 +138,7 @@ It keeps every race, one after another (choose which one to see at the top, or a
 program or press **Clear history**; **Copy as text** puts it on the clipboard and **Export...** in a CSV (or text)
 file, with each event's race, pilot and category, and for weak video and dropouts from when and for how long. The
 figures use your language's decimal separator. **Report...** makes a web page with an SNR chart per pilot, its weak
-video and dropouts, the moves recommended and applied, and a day summary by channel; the gear next to it saves the
+video and dropouts, the channel changes for the next race, and a day summary by channel; the gear next to it saves the
 report and the data by themselves after each race (see [Track a race](Track-a-race#the-race-report)).
 
 What it cannot see:
