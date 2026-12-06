@@ -103,6 +103,10 @@ Besides the recommendations, it records:
 
 ### The race report
 
+![A race report in demo mode: the cards at the top and the first pilot, with its SNR chart and weak-video picture](img/report-en.png)
+
+*Simulated data from demo mode: two pilots have someone else on their channel for the whole race.*
+
 **Report...** creates a web page (it opens in your browser; you can send it or print it to PDF) with, for each race:
 
 - Cards at the top: the worst video, how many weak-video episodes, the channel changes for the next race, and the

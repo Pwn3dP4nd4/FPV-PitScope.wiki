@@ -104,6 +104,10 @@ Además de las recomendaciones, apunta:
 
 ### El informe de carrera
 
+![Un informe de carrera en modo demo: las tarjetas de arriba y el primer piloto, con su gráfica de SNR y la imagen de su vídeo degradado](img/report-es.png)
+
+*Datos simulados del modo demo: dos pilotos tienen a alguien más en su canal toda la carrera.*
+
 **Informe...** crea una página web (se abre en el navegador; se puede enviar o imprimir a PDF) con, de cada carrera:
 
 - Tarjetas arriba: el peor vídeo, cuántos vídeos degradados, los cambios de canal para la próxima carrera y los
