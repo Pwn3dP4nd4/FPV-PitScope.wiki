@@ -122,17 +122,23 @@ de carrera: cuándo empieza y para (y por qué: a mano, sola, al parar el análi
 de un canal (*Bien*, *→ F3*, *Vídeo flojo*...) con sus números en ese momento, los cambios aplicados y, al parar, un
 resumen de cada canal (el de peor vídeo, marcado). Se ve de dos formas:
 
-- **Por piloto** (un piloto por canal fijado al empezar, con los canales por los que ha pasado): una tabla de más a
-  menos problemas, con su vídeo y cuántos eventos tiene de cada tipo, y al lado los eventos del piloto elegido
-  agrupados en **Graves** (su canal le da problemas: otro emitiendo encima o interferencia, con o sin canal mejor),
-  **Avisos** (vídeo flojo que no es del canal, una señal que no se va), **Cambios de canal** aplicados e
-  **Información** (bien, empezar, parar, resumen). Arriba dice quién ha tenido más problemas y quién ninguno.
+- **Por piloto** (un piloto por canal fijado al empezar, con los canales por los que ha pasado): una tabla con
+  primero los pilotos que han tenido problemas, del peor vídeo al mejor (los que no se vieron nunca, detrás), con su
+  vídeo y cuántos eventos tiene de cada tipo, y al lado los eventos del piloto elegido agrupados en **Graves** (su
+  canal le da problemas: otro emitiendo encima o interferencia, con o sin canal mejor), **Avisos** (vídeo flojo que
+  no es del canal, una imagen de su vídeo degradado, un corte, una señal que no se va), **Cambios de canal**
+  aplicados e **Información** (bien, empezar, parar, resumen). Arriba dice quién ha tenido más problemas y quién
+  ninguno; una carrera sin barridos todavía dice *Aún sin datos*.
 - **Cronológico**: todos los eventos seguidos, como un registro.
 
 Cambiar los fijados a mano en plena carrera cierra lo de hasta entonces con su resumen y sigue como otra carrera.
 Guarda todas las carreras, una tras otra (se elige cuál ver arriba, o todas), hasta que cierras el programa o pulsas
-**Borrar**; **Copiar** lo pasa al portapapeles y **Guardar...** a un CSV (o texto), con la carrera, el piloto y la
-categoría de cada evento.
+**Limpiar historial**; **Copiar como texto** lo pasa al portapapeles y **Exportar...** a un CSV (o texto), con la
+carrera, el piloto y la categoría de cada evento, y en los vídeos degradados y los cortes desde cuándo y cuánto
+duraron. Los números llevan los decimales de tu idioma. **Informe...** crea una página web con una gráfica de SNR
+por piloto, sus vídeos degradados y cortes, los cambios recomendados y aplicados, y un resumen del día por canal; el
+engranaje de al lado guarda el informe y los datos solos al acabar cada carrera (ver [Seguir una
+carrera](Seguir-una-carrera#el-informe-de-carrera)).
 
 Lo que no puede ver:
 

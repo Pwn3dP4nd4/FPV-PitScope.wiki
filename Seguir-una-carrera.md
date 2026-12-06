@@ -67,14 +67,53 @@ No quites ni añadas canales fijados a mano durante la carrera, porque eso reini
 
 *Datos simulados del modo demo.*
 
-La pestaña **Historial** guarda los avisos y los cambios de todas las carreras, con un resumen de cada una al parar:
+La pestaña **Historial** guarda los avisos y los cambios de todas las carreras, con un resumen de cada una al parar.
+Arriba se elige qué carrera ver (cada una con su número, hora de salida y pilotos) o **Todas las carreras**. El botón
+de la flecha abre el historial en su propia ventana, con más sitio para las imágenes.
 
-- **Por piloto** pone primero a quien tuvo más problemas. Sus eventos se agrupan en graves, avisos, cambios de canal e
-  información.
-- **Cronológico** los muestra por orden.
+- **Por piloto** pone primero a los pilotos que tuvieron problemas, del peor vídeo al mejor; los que no se vieron
+  nunca van detrás. Sus eventos se agrupan en graves, avisos, cambios de canal e información.
+- **Cronológico** muestra todos los eventos por orden.
 
-**Copiar** los lleva al portapapeles y **Guardar...** crea un archivo CSV o de texto. **El historial se pierde al
-cerrar la app**: guárdalo antes si lo necesitas.
+Lo que apunta además de las recomendaciones:
+
+- **Vídeo degradado, con imagen.** Cuando el vídeo de un piloto analógico empeora, la app guarda una imagen de su
+  peor momento. Es lo que recibió el adaptador en boxes, no lo que vio el piloto en las gafas. Haz clic para verla en
+  grande.
+- **Cortes.** Cuando un piloto desaparece a media carrera y vuelve, el Historial apunta desde cuándo no se le veía y
+  cuánto duró. Menos de 30 s sin verlo no cuenta, ni antes de despegar, ni después de aterrizar, ni mientras cambia
+  de canal.
+
+**Copiar como texto** lleva la carrera al portapapeles y **Exportar...** crea un archivo CSV o de texto. En los vídeos
+degradados y los cortes, el CSV lleva las columnas *Desde* y *Duración (s)*, y el texto acaba cada línea con su
+intervalo.
+
+### El informe de carrera
+
+**Informe...** crea una página web (se abre en el navegador; se puede enviar o imprimir a PDF) con, de cada carrera:
+
+- Tarjetas arriba: el peor vídeo, cuántos vídeos degradados, los cambios de canal de los recomendados y los pilotos
+  sin problemas.
+- De cada piloto: sus números (SNR, calidad, barridos sin verlo de cuántos, intrusos, interferencia), cuándo se le
+  vio por última vez, cuántas veces se recomendó moverlo y si se aplicó, y una **gráfica de SNR** a lo largo de la
+  carrera, con los vídeos degradados (rojo), los cortes (gris), los barridos con alguien más en su canal (puntos
+  naranjas) y los cambios de canal (azul).
+- Cada vídeo degradado con su imagen (clic para ampliarla) y cada corte, de qué hora a qué hora.
+- La cronología al final, con los cortes y los vídeos degradados a la hora en que empezaron.
+
+Con **Todas las carreras** empieza por un **resumen por canal**: un canal por fila y una carrera por columna, con la
+calidad del vídeo, *nunca visto* o *→ R2* si se movió a su piloto, en cuántas carreras tuvo problemas y su calidad
+mediana. Así se ve de un vistazo qué canales evitar la próxima vez.
+
+Si una carrera siguió más de 2 minutos sin ver a nadie, su subtítulo lo dice: nadie la paró.
+
+### Guardar automáticamente
+
+El engranaje junto a **Informe...** guarda **su informe** y/o **sus datos (CSV e imágenes)** al acabar cada carrera,
+en *Documentos/FPV-PitScope/carreras* (se puede cambiar la carpeta). Si se guardan los dos, el informe enlaza las
+imágenes de la carpeta de los datos en lugar de llevarlas otra vez: deja la carpeta junto al informe.
+
+**El historial se pierde al cerrar la app**: guárdalo o activa el guardado automático si lo necesitas.
 
 ## Lo que no puede ver
 

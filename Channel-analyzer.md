@@ -122,18 +122,22 @@ it started and stopped (and why: by hand, by itself, analysis stopped...), every
 recommendation (*OK*, *→ F3*, *Weak video*...) with its figures at that moment, the moves applied and, when it
 stops, a summary of each channel (the worst video marked). There are two views:
 
-- **By pilot** (one pilot per pinned channel when the race started, with the channels it went through): a table from
-  most to least trouble, with its video and how many events of each kind it had, and next to it the chosen pilot's
-  events grouped as **Serious** (its channel gave it trouble: someone else on top of it or interference, with or
-  without a better channel), **Warnings** (weak video that is not the channel's fault, a signal that would not go
-  away), **Channel changes** applied and **Information** (OK, start, stop, summary). Above, who had the most trouble
-  and who had none.
+- **By pilot** (one pilot per pinned channel when the race started, with the channels it went through): a table with
+  first the pilots who had trouble, from the worst video to the best (never seen ones after them), with its video and
+  how many events of each kind it had, and next to it the chosen pilot's events grouped as **Serious** (its channel
+  gave it trouble: someone else on top of it or interference, with or without a better channel), **Warnings** (weak
+  video that is not the channel's fault, a picture of its weak video, a dropout, a signal that would not go away),
+  **Channel changes** applied and **Information** (OK, start, stop, summary). Above, who had the most trouble and who
+  had none; a race with no sweeps yet says *No data yet*.
 - **Timeline**: every event in order, like a log.
 
 Changing the pinned channels by hand mid-race closes what came before with its summary and goes on as another race.
 It keeps every race, one after another (choose which one to see at the top, or all of them), until you quit the
-program or press **Clear**; **Copy** puts it on the clipboard and **Save...** in a CSV (or text) file, with each
-event's race, pilot and category.
+program or press **Clear history**; **Copy as text** puts it on the clipboard and **Export...** in a CSV (or text)
+file, with each event's race, pilot and category, and for weak video and dropouts from when and for how long. The
+figures use your language's decimal separator. **Report...** makes a web page with an SNR chart per pilot, its weak
+video and dropouts, the moves recommended and applied, and a day summary by channel; the gear next to it saves the
+report and the data by themselves after each race (see [Track a race](Track-a-race#the-race-report)).
 
 What it cannot see:
 

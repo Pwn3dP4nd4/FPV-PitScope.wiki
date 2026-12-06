@@ -67,14 +67,52 @@ Do not pin or unpin channels by hand during the race, because that restarts trac
 
 *Simulated data from demo mode.*
 
-The **History** tab keeps the warnings and changes from every race, with a summary of each one when it stops:
+The **History** tab keeps the warnings and changes from every race, with a summary of each one when it stops. At
+the top, choose which race to see (each one with its number, start time and pilots) or **All races**. The arrow
+button opens the history in its own window, with more room for the pictures.
 
-- **By pilot** puts whoever had the most trouble first. Their events are grouped into serious, warnings, channel
-  changes and information.
-- **Timeline** shows them in order.
+- **By pilot** puts first the pilots who had trouble, from the worst video to the best; pilots never seen go after
+  them. Their events are grouped into serious, warnings, channel changes and information.
+- **Timeline** shows every event in order.
 
-**Copy** puts them on the clipboard and **Save...** creates a CSV or text file. **The history is lost when you close
-the app**: save it first if you need it.
+What it records besides the recommendations:
+
+- **Weak video, with a picture.** When an analog pilot's video gets weak, the app keeps a picture of its worst
+  moment. It is what the adapter received in the pits, not what the pilot saw in the goggles. Click it to see it
+  large.
+- **Dropouts.** When a pilot disappears mid-race and comes back, the History notes since when it was not seen and for
+  how long. Under 30 s without it is not counted, and neither is before take-off, after landing or while it changes
+  channel.
+
+**Copy as text** puts the race on the clipboard and **Export...** creates a CSV or text file. For weak video and
+dropouts, the CSV has *From* and *Duration (s)* columns, and the text ends each line with its time span.
+
+### The race report
+
+**Report...** creates a web page (it opens in your browser; you can send it or print it to PDF) with, for each race:
+
+- Cards at the top: the worst video, how many weak-video episodes, the channel changes out of those recommended,
+  and the pilots with no trouble.
+- For each pilot: its figures (SNR, quality, sweeps without it out of how many, intruders, interference), when it was
+  last seen, how many times a move was recommended and whether it was applied, and an **SNR chart** over the race,
+  with the weak-video episodes (red), the dropouts (grey), sweeps with someone else on its channel (orange dots) and
+  the channel changes (blue).
+- Each weak-video episode with its picture (click to enlarge) and each dropout, from when to when.
+- The timeline at the end, with dropouts and weak video placed when they started.
+
+With **All races** it starts with a **summary by channel**: one row per channel and one column per race, with the
+video quality, *never seen* or *→ R2* if its pilot was moved, in how many races it had trouble and its median
+quality. It shows at a glance which channels to avoid next time.
+
+If a race went on for more than 2 minutes with nobody seen, its subtitle says so: nobody stopped it.
+
+### Save automatically
+
+The gear next to **Report...** saves **its report** and/or **its data (CSV and pictures)** by themselves when each
+race ends, in *Documents/FPV-PitScope/carreras* (you can change the folder). If both are saved, the report links the
+pictures in the data folder instead of carrying them again: keep the folder next to the report.
+
+**The history is lost when you close the app**: save it or turn on automatic saving if you need it.
 
 ## What it cannot see
 
