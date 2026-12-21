@@ -1,4 +1,4 @@
-**[Home / Inicio](Home)**
+**[Home](Home) · [Inicio](Inicio)**
 
 **English**
 
