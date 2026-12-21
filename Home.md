@@ -3,7 +3,9 @@
 **English** · [Español](#wiki-de-fpv-pitscope)
 
 Choose 5.8 GHz channels for several pilots and track a race, check the 2.4 GHz band for ELRS, and watch 5.8 GHz FPV
-video (analog and HDZero) on Windows or Linux with an RTL8812BU USB WiFi adapter. These manuals are for **v0.17.0**.
+video (analog and HDZero) on Windows or Linux with an RTL8812BU USB WiFi adapter. An ESP32-C5 board can also be the
+receiver, here or in the browser with the [web version](ESP32-C5-board-and-web-version). These manuals are for
+**v0.20.0**.
 
 **New here?** Start with [Getting started](Getting-started).
 
@@ -14,7 +16,8 @@ video (analog and HDZero) on Windows or Linux with an RTL8812BU USB WiFi adapter
 | [Track a race](Track-a-race) | Watching the channels during a race, the history and the race report |
 | [Analyze 2.4 GHz ELRS](Analyze-ELRS) | Measuring the band and setting up ExpressLRS |
 | [Watch and record video](Watch-and-record-video) | Scanning, channels, snapshots, recording and shortcuts |
-| [Settings and files](Settings-and-files) | Menus, folders, developer mode and the command line |
+| [ESP32-C5 board and web version](ESP32-C5-board-and-web-version) | The other receiver, and the app in the browser or on a phone |
+| [Settings and files](Settings-and-files) | Menus, updates, folders, developer mode and the command line |
 | [Troubleshooting](Troubleshooting) | Adapter, driver, USB, picture and recording |
 
 **In depth:** [5.8 GHz analyzer](Channel-analyzer) explains how it picks channels, how it handles WiFi networks and
@@ -32,7 +35,8 @@ which ideas come from Ryan Quellet's video.
 
 Elige canales de 5,8 GHz para varios pilotos y sigue una carrera, mira cómo está la banda de 2,4 GHz para ELRS y ve
 vídeo FPV de 5,8 GHz (analógico y HDZero) en Windows o Linux con un adaptador WiFi USB RTL8812BU. Estos manuales son de
-la **v0.17.0**.
+la **v0.20.0**. Una placa ESP32-C5 también puede hacer de receptor, aquí o en el navegador con la
+[versión web](Placa-ESP32-C5-y-version-web).
 
 **¿Es tu primera vez?** Empieza por [Primeros pasos](Primeros-pasos).
 
@@ -43,7 +47,8 @@ la **v0.17.0**.
 | [Seguir una carrera](Seguir-una-carrera) | Cómo vigilar los canales durante la carrera, el historial y el informe de carrera |
 | [Analizar ELRS de 2,4 GHz](Analizar-ELRS) | Cómo medir la banda y configurar ExpressLRS |
 | [Ver y grabar vídeo](Ver-y-grabar-video) | Escaneo, canales, capturas, grabaciones y atajos |
-| [Ajustes y archivos](Ajustes-y-archivos) | Menús, carpetas, modo desarrollador y línea de comandos |
+| [Placa ESP32-C5 y versión web](Placa-ESP32-C5-y-version-web) | El otro receptor, y la app en el navegador o en el móvil |
+| [Ajustes y archivos](Ajustes-y-archivos) | Menús, actualizaciones, carpetas, modo desarrollador y línea de comandos |
 | [Solución de problemas](Solucion-de-problemas) | Adaptador, driver, USB, imagen y grabación |
 
 **Más a fondo:** [Analizador de 5,8 GHz](Analizador-de-canales) explica cómo elige canales, cómo tiene en cuenta las

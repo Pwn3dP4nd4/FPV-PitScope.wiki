@@ -14,12 +14,16 @@ Los ajustes se guardan solos y se recuerdan al volver a abrir la app.
 | | *Abrir carpeta del log* | Encontrar el registro para [pedir ayuda](Solucion-de-problemas#pedir-ayuda) |
 | | *Crear acceso directo en el escritorio* e *Instalar driver del adaptador* | Solo en Windows |
 | **Ver** | *Forma de la imagen*, *Recortar los bordes* y *Pantalla completa* | Cambiar [cómo se ve el vídeo](Ver-y-grabar-video#ver-la-imagen) |
+| | *Mosaico* (**M**) | La imagen de todos los receptores a la vez, con una [placa ESP32-C5](Placa-ESP32-C5-y-version-web#en-la-app-de-escritorio) |
 | | *Tema* | *Sistema*, *Claro* u *Oscuro* |
+| | *Colores para daltónicos* | Azul, amarillo y rojo, y marcas de canal con distinta forma |
 | **Opciones** | *Conectar el adaptador al abrir* | Activado por defecto |
-| | *Al conectar* | *Volver al último canal visto* o *Escanear las bandas* |
+| | *Al entrar en Vídeo por primera vez* | *Volver al último canal visto* o *Escanear las bandas* |
 | | *Modo desarrollador* y *Modo experimental* | Consulta los apartados siguientes |
+| | *Buscar versiones nuevas* | Activado por defecto: el [aviso de actualización](Primeros-pasos#6-actualizaciones) |
 | **Idioma** | *Idioma del sistema*, *English* o *Español* | Cambia al momento |
 | **Ayuda** | *Manual y código (GitHub)* y *Acerca de FPV-PitScope* | Estos manuales, y la versión |
+| | *Instalar el firmware del ESP32-C5 (pitscope-c5)* | Abre el [instalador del firmware](Placa-ESP32-C5-y-version-web#instalar-el-firmware) |
 
 ## Dónde está cada cosa
 

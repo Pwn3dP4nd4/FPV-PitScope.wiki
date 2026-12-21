@@ -87,8 +87,8 @@ An analyzer is running. In the **Video** section, press **Stop the analysis**. T
 
 ## The shortcuts do not work
 
-**F**, **S**, **R** and **O** only work in the **Video** section. **S** and **R** also need you to be watching a
-channel.
+**F**, **S**, **R**, **O**, **M** and **Page Up / Page Down** only work in the **Video** section. **S** and **R** also
+need you to be watching a channel. **Ctrl+1/2/3** and **F5** work in every section.
 
 ## I cannot record video
 
@@ -105,9 +105,23 @@ channel.
 - **Your VTX counts as taken:** [pin it or tick it](Choose-channels#pilots-on-the-air), depending on the case.
 - **The goggles receive something different:** the app measures where the adapter is. Move it closer to where you
   receive the video.
-- **A nearby radio transmits at high power:** it can overload the adapter, and the 5.8 GHz analyzer does not detect
-  this. Move it away.
+- **A nearby radio transmits at high power:** it can overload the adapter. The 5.8 GHz analyzer warns when the noise
+  floor of the whole band rises during the analysis, but not if the radio was already on when it started. Move it
+  away.
 - **ELRS sees lots of hopping signals:** turn off your radio and your receiver, then measure again.
+
+## It says the app is already open
+
+Only one copy of the app can be open, because only one can use the adapter. The window that is already open comes to
+the front: use that one. If you cannot find it, look for it in the taskbar.
+
+## The ESP32-C5 board does not connect
+
+- **"Does not have a compatible firmware":** install pitscope-c5 with the
+  [firmware installer](ESP32-C5-board-and-web-version#install-the-firmware).
+- Use the board's **native USB** port, not the one of the serial bridge.
+- **On Linux,** add your user to the `dialout` group (`uucp` on Arch), then log out and back in.
+- **In the browser,** use Chrome or Edge on a computer, or Chrome on Android. Other browsers cannot open the board.
 
 ## I cannot see the menu on Linux
 

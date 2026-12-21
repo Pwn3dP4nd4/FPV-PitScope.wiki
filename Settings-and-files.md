@@ -14,12 +14,16 @@ Settings are saved automatically and remembered the next time you open the app.
 | | *Open log folder* | Find the log when you [ask for help](Troubleshooting#ask-for-help) |
 | | *Create desktop shortcut* and *Install adapter driver* | Windows only |
 | **View** | *Picture shape*, *Crop the borders* and *Full screen* | Change [how the video looks](Watch-and-record-video#watch-the-picture) |
+| | *Mosaic* (**M**) | Every receiver's picture at once, with an [ESP32-C5 board](ESP32-C5-board-and-web-version#in-the-desktop-app) |
 | | *Theme* | *System*, *Light* or *Dark* |
+| | *Colour-blind friendly colours* | Blue, yellow and red, and channel marks with different shapes |
 | **Options** | *Connect the adapter on startup* | On by default |
-| | *On connect* | *Go back to the last channel* or *Scan the bands* |
+| | *When Video is first opened* | *Go back to the last channel* or *Scan the bands* |
 | | *Developer mode* and *Experimental mode* | See the sections below |
+| | *Check for new versions* | On by default: the [update notice](Getting-started#6-updates) |
 | **Language** | *System default*, *English* or *Español* | Changes straight away |
 | **Help** | *Manual and source code (GitHub)* and *About FPV-PitScope* | These manuals, and the version |
+| | *Install the ESP32-C5 firmware (pitscope-c5)* | Opens the [firmware installer](ESP32-C5-board-and-web-version#install-the-firmware) |
 
 ## Where everything is
 

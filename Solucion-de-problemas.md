@@ -87,8 +87,8 @@ elige un canal.
 
 ## No funcionan los atajos
 
-**F**, **S**, **R** y **O** solo funcionan en la sección **Vídeo**. Además, para usar **S** y **R** hay que estar
-viendo un canal.
+**F**, **S**, **R**, **O**, **M** y **Av Pág / Re Pág** solo funcionan en la sección **Vídeo**. Además, para usar **S**
+y **R** hay que estar viendo un canal. **Ctrl+1/2/3** y **F5** funcionan en todas las secciones.
 
 ## No puedo grabar vídeo
 
@@ -104,9 +104,24 @@ viendo un canal.
 - **Los canales cambian al principio:** es normal. En 5,8 GHz espera al menos un minuto.
 - **Tu VTX sale como ocupado:** [fíjalo o márcalo](Elegir-canales#pilotos-en-el-aire) según el caso.
 - **Las gafas reciben otra cosa:** la app mide donde está el adaptador. Acércalo al lugar de recepción.
-- **Una emisora cercana transmite con mucha potencia:** puede saturar el adaptador, y el analizador de 5,8 GHz no lo
-  detecta. Aléjala.
+- **Una emisora cercana transmite con mucha potencia:** puede saturar el adaptador. El analizador de 5,8 GHz avisa si
+  el suelo de ruido de toda la banda sube durante el análisis, pero no si la emisora ya estaba encendida al empezar.
+  Aléjala.
 - **ELRS ve muchas señales que saltan:** apaga tu emisora y tu receptor, y vuelve a medir.
+
+## Dice que la app ya está abierta
+
+Solo puede haber una copia abierta, porque solo una puede usar el adaptador. La ventana que ya estaba abierta pasa al
+frente: usa esa. Si no la encuentras, búscala en la barra de tareas.
+
+## La placa ESP32-C5 no se conecta
+
+- **"No tiene un firmware compatible":** instala pitscope-c5 con el
+  [instalador del firmware](Placa-ESP32-C5-y-version-web#instalar-el-firmware).
+- Usa el puerto **USB nativo** de la placa, no el del conversor serie.
+- **En Linux,** añade tu usuario al grupo `dialout` (`uucp` en Arch) y vuelve a iniciar sesión.
+- **En el navegador,** usa Chrome o Edge en un ordenador, o Chrome en Android. Los demás navegadores no pueden abrir
+  la placa.
 
 ## No veo el menú en Linux
 

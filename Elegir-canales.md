@@ -34,12 +34,20 @@ persona.
 
 | Situación | Qué hacer |
 |---|---|
-| Es tuyo y **se queda** en ese canal | **Fija** el canal. Saldrá como *(fijado)* |
+| Es tuyo y **se queda** en ese canal | **Fija** el canal. Saldrá con una chincheta |
 | Es tuyo y **puede cambiar** | **Márcalo** en la lista. Su señal no contará como interferencia |
 | No es tuyo | No lo marques |
 
 Las marcas solo valen para el análisis en curso. Si hay otra persona en un canal que tienes fijado, la app la toma por
 tu piloto: quita el fijado.
+
+Tus pilotos y tus canales fijados siguen en la lista aunque no se vean: con un **punto verde** si están en el aire y
+con un **círculo gris** si no (al dejar el ratón encima, dice desde hace cuánto). El botón **+** añade uno de tus
+pilotos antes de verlo, por banda y canal; desmárcalo para quitarlo de la lista. Con tu canal fijado, perder la imagen
+un rato o una lectura floja no hacen que tu canal parezca ocupado ni se inventan redes WiFi a su lado.
+
+Un piloto a más de 3 MHz de su canal lleva un **termómetro**: puede estar en un canal cercano, o su VTX puede estar
+desviándose porque se ha calentado demasiado.
 
 Debajo de la lista, **Recordar** indica cuántos barridos se promedian. Con menos, los cambios se notan antes. Con más,
 el resultado es más estable.
@@ -55,9 +63,27 @@ el resultado es más estable.
 | Línea vertical discontinua roja | Piloto en el aire que no se ha dado por tuyo |
 | **WiFi 165** | Red WiFi vista. La parte discontinua es lo que podría llegar a ocupar |
 | Barra **Barrido** | Lo brillante se acaba de medir |
+| Línea discontinua | **Retener máximos**: el nivel más alto visto en cada frecuencia |
+| Zona rayada y termómetro | Un VTX fuera de su canal, desde el canal hasta donde está |
 
 Debajo hay una marca por cada canal analógico y HDZero: **verde** (limpio), **amarillo** (algo de interferencia) o
 **rojo** (ocupado o con ruido). Pasa el ratón por la gráfica para ver la frecuencia, el canal y los niveles medidos.
+Con **Ver → Colores para daltónicos** son azul, amarillo y rojo, y las marcas también cambian de forma.
+
+Los botones de la línea de encima de la gráfica:
+
+- **Leyenda** explica sobre la gráfica cada color y cada marca. La cascada tiene la suya.
+- **Retener máximos** guarda el nivel más alto visto en cada frecuencia, para pillar las señales que van y vienen.
+  Empieza de cero al encenderlo o al empezar el análisis.
+- **Exportar...** guarda el espectro en CSV (una fila por frecuencia, en dB sobre el suelo de ruido) o como imagen
+  PNG.
+
+**Limpiar**, junto al botón del análisis, borra las gráficas y la media y vuelve a barrer desde cero sin parar, para
+ver la banda tal como está ahora. En carrera está desactivado.
+
+Bajo la gráfica, la **cascada** (se puede plegar) guarda una fila por barrido, la más reciente arriba: unos 3 minutos
+con toda la banda. Una franja continua es un VTX; puntos sueltos, WiFi. Se ve cuándo se encendió un VTX y si se
+desplaza al calentarse.
 
 ## La pestaña Recomendación
 
@@ -88,5 +114,10 @@ Antes de otra sesión, revísalos o pulsa **Quitar todos los fijados**.
   que sean tuyas.
 - **encima de la red WiFi... (ahora callada, no cuando se use)**: el canal parece libre, pero dejará de estarlo cuando
   alguien use esa red.
+- **El suelo de ruido ha subido... dB desde el principio**: una emisora a mucha potencia junto al adaptador (ELRS,
+  Crossfire) lo satura, aunque no emita en 5,8 GHz. Aléjala o bájale la potencia: mientras tanto, todos los canales se
+  ven más ruidosos.
+- **Señal muy fuerte cerca de... MHz: el adaptador ha bajado ahí su ganancia**: seguramente un VTX pegado al
+  adaptador. Las señales flojas de alrededor pueden no verse.
 
 Cuando tengas los canales repartidos, puedes [seguir la carrera](Seguir-una-carrera).

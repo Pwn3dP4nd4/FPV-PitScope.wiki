@@ -8,7 +8,7 @@ Todo esto se hace en la sección **Vídeo** de la barra lateral.
 
 ## Buscar pilotos
 
-1. Pulsa **Escanear 5.8 GHz**. El barrido completo son 29 pasos y en Windows tarda unos 26 s.
+1. Pulsa **Escanear 5,8 GHz**. El barrido completo son 29 pasos y en Windows tarda unos 26 s.
 2. Cada piloto encontrado sale en una tarjeta con su canal, su frecuencia, el sistema (NTSC, PAL o HDZero) y su
    **SNR**.
 3. Al terminar, la app muestra el piloto analógico con más señal. Haz clic en otra tarjeta para ver ese piloto.
@@ -60,7 +60,22 @@ En el menú **Ver** puedes cambiar:
 - **Recortar los bordes**: oculta un 3 % por cada lado, donde la imagen analógica suele verse sucia.
 - **Pantalla completa**.
 
+El botón redondo de abajo a la derecha de la imagen también la pone en pantalla completa, y sigue a la vista para
+salir.
+
 **Parar** deja de recibir el canal. **Desconectar** libera el adaptador.
+
+### VTX fuera de la frecuencia sintonizada
+
+Si la imagen analógica sigue enganchada 5 s con el VTX a **3 MHz o más** de la frecuencia sintonizada, un aviso
+encima del vídeo dice dónde parece estar. Pasa cuando el VTX está en un canal cercano (F4 y R5, por ejemplo, están a
+6 MHz y uno puede engancharse en el otro), y también cuando un VTX se desvía porque se ha calentado demasiado: el
+termómetro lo recuerda. **Sintonizar** va a esa frecuencia; **Ignorar** quita el aviso hasta que se sintonice otra. La
+app nunca cambia de frecuencia por su cuenta.
+
+Con una [placa ESP32-C5](Placa-ESP32-C5-y-version-web) como receptor, la imagen tiene menos resolución y el engranaje
+de al lado del botón de pantalla completa elige su calidad y su color. **Ver → Mosaico** (**M**) muestra todos los
+receptores a la vez.
 
 ## Capturas y vídeos
 
@@ -85,7 +100,7 @@ La captura y la grabación solo están disponibles mientras ves un canal.
 
 ## Atajos de teclado
 
-Solo funcionan en la sección **Vídeo**.
+Estos solo funcionan en la sección **Vídeo**:
 
 | Tecla | Qué hace |
 |---|---|
@@ -94,5 +109,10 @@ Solo funcionan en la sección **Vídeo**.
 | **O** | Mostrar u ocultar el OSD de la app |
 | **S** | Captura |
 | **R** | Empezar o parar la grabación |
+| **Av Pág** / **Re Pág** | Ver el piloto siguiente / anterior de la lista |
+| **M** | Mosaico, con varios receptores |
+
+En todas las secciones, **Ctrl+1**, **Ctrl+2** y **Ctrl+3** abren *Canales 5,8 GHz*, *ELRS* y *Vídeo*, y **F5**
+empieza o para el análisis del analizador que está en pantalla.
 
 ¿No se ve bien? Consulta [Solución de problemas](Solucion-de-problemas).

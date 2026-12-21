@@ -2,7 +2,7 @@
 
 ***English** · [Español](Analizador-de-canales)*
 
-The analyzer (*5.8 GHz channels* in the sidebar; *Tools → 5.8 GHz analyzer (video)* in earlier versions, *Channel analyzer* up to v0.12) sweeps the 5.8 GHz band with the adapter and recommends which channels
+The analyzer (*5.8 GHz channels* in the sidebar; *Tools → 5.8 GHz analyzer (video)* in earlier versions, *Channel analyzer* up to v0.12) sweeps the 5.8 GHz band with the adapter (or an [ESP32-C5 board](ESP32-C5-board-and-web-version)) and recommends which channels
 to use for several analog and HDZero pilots at once, so that they do not step on each other or on whatever is
 already on the air.
 
@@ -70,7 +70,7 @@ and 2 pinned, it looks for 2. On the graph they have a stronger band with marked
 *Pinned* is listed apart from *Suggested for the rest*. They are saved and kept between analyses and sessions. **Unpin all** clears them.
 
 A pilot on the air on a pinned channel (same system, within 5 MHz) is always yours: it does not take its own channel
-or count as interference, and in the *On the air* list it shows ticked and greyed out, *(pinned)*. Since pinned channels are kept between
+or count as interference, and in the *On the air* list it shows ticked and greyed out, with a pin. Since pinned channels are kept between
 sessions, the pinned row says so (*… is on the air here: taken as yours*): if it is someone else, unpin it. The tick in that
 list is for your other pilots, the ones not pinned yet: their channel is not taken and the advice may give them
 another one, or put someone else next to them, as if they were going to move too. If one of them is already on a
@@ -168,7 +168,7 @@ DiviMath/HDZero), which gives advice on choosing channels and getting range. Whi
 | DFS channels (R1, R2, Low Race) are "safe" because the router has to move away | [15:56](https://youtu.be/Yqq9Sd2aWXg?t=956) | **Not used**: DFS makes a router move away from a radar, not from a VTX. A network on a DFS channel counts the same |
 | HDZero narrow mode (17 MHz instead of 27) for more range | [11:08](https://youtu.be/Yqq9Sd2aWXg?t=668) | Already there: the *HDZero narrow mode* checkbox |
 | VTX output power is not the same on every channel (higher in the middle) | [17:37](https://youtu.be/Yqq9Sd2aWXg?t=1057) | **Not used**: there are no reliable measurements for each VTX |
-| A powerful ELRS/Crossfire transmitter next to the receiver overloads it | [11:48](https://youtu.be/Yqq9Sd2aWXg?t=708) | **Not detected yet**: it raises the noise of the whole band evenly, and the analyzer measures over the noise |
+| A powerful ELRS/Crossfire transmitter next to the receiver overloads it | [11:48](https://youtu.be/Yqq9Sd2aWXg?t=708) | **Warned about**: the analyzer measures over the noise, so it compares the noise floor of the whole band with the lowest seen in the analysis and warns when it rises 6 dB or more (a provisional threshold, not yet measured with a real transmitter) |
 | Low Race only with authorisation | [18:19](https://youtu.be/Yqq9Sd2aWXg?t=1099) | The L band is unticked by default |
 
 ## Checked with the adapter
@@ -191,8 +191,9 @@ With an RTL8812BU on USB 3:
   trusting the recommendation.
 - **The analyzer sweeps 5300 to 6000 MHz.** Networks on 5 GHz channels 36–64 are mostly outside it, but they do
   not reach any FPV channel either.
-- **It does not detect overload from a powerful transmitter nearby.** If you fly with the radio at high power,
-  keep it away from the adapter and the goggles.
+- **Overload from a powerful transmitter nearby is only caught if it starts during the analysis.** The warning
+  compares with the lowest noise floor seen since the start: a radio already transmitting when the analysis starts
+  goes unnoticed. If you fly with the radio at high power, keep it away from the adapter and the goggles.
 
 ## Regulations
 

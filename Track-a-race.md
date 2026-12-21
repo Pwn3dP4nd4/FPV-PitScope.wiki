@@ -60,7 +60,8 @@ When the race stops, with everything it measured, it says what to do **for the n
 | **→ F3 (5780 MHz, +19 dB)** | Another free channel is clearly better. The dB value is the estimated gain. See [how to change it](#change-a-pilots-channel-for-the-next-race) |
 | **No better free channel** | Changing would not help: unpin a channel or add bands |
 
-Hover over the recommendation to see the cause.
+Hover over the recommendation to see the cause. When someone else is on the channel, it says what kind of signal it is
+(analog, HDZero, DJI or WiFi) and at what frequency.
 
 ## Change a pilot's channel for the next race
 
@@ -91,7 +92,7 @@ top row, from left to right:
     them. Their events are grouped into serious, warnings, channel changes and information. Next to it, who had the
     most trouble and who had none.
   - **Timeline** shows every event in order.
-- **Report...**, the gear and the arrow, explained [below](#the-race-report).
+- **Report...**, the folder, the gear and the arrow, explained [below](#the-race-report).
 
 Besides the recommendations, it records:
 
@@ -114,7 +115,8 @@ Besides the recommendations, it records:
 - For each pilot: its figures (SNR, quality, sweeps without it out of how many, intruders, interference), when it was
   last seen, which channel to change it to for the next race and whether it was applied, and an **SNR chart** over
   the race, with the weak-video episodes (red), the dropouts (grey) and sweeps with someone else on its channel
-  (orange dots).
+  (orange dots). A pilot that flew more than 3 MHz off its channel gets a thermometer (an overheating VTX drifts), and
+  the foreign signal on its channel is named, with its kind and frequency.
 - Each weak-video episode with its picture (click to enlarge) and each dropout, from when to when.
 - The timeline at the end, with dropouts and weak video placed when they started.
 
@@ -127,8 +129,13 @@ If a race went on for more than 2 minutes with nobody seen, its subtitle says so
 ### Save automatically
 
 The **gear** next to **Report...** saves **its report** and/or **its data (CSV and pictures)** by themselves when each
-race ends, in *Documents/FPV-PitScope/carreras* (you can change the folder). If both are saved, the report links the
-pictures in the data folder instead of carrying them again: keep the folder next to the report.
+race ends, in *Documents/FPV-PitScope/carreras* (you can change the folder). The report is saved by default. If both
+are saved, the report links the pictures in the data folder instead of carrying them again: keep the folder next to
+the report.
+
+The **folder** button, to the left of the gear, lists the reports saved before and opens the one you choose (*Other
+report...* looks for one elsewhere). If the race already has its report, **Report...** asks whether to open it or to
+generate a new one.
 
 The **arrow** next to it opens the history in its own window, with more room for the pictures; the same button takes
 it back to the tab.
@@ -142,7 +149,9 @@ The buttons at the bottom:
   and the text ends each line with its time span.
 - **Clear history** removes the finished races and their pictures. It asks first, because it cannot be undone.
 
-**The history is lost when you close the app**: save it or turn on automatic saving if you need it.
+**The history is lost when you close the app**, but each race's report has been saved already, unless you turned it
+off. In the [web version](ESP32-C5-board-and-web-version#the-web-version) the history is still there after reloading
+the page.
 
 ## What it cannot see
 

@@ -23,7 +23,10 @@ De la descarga a ver el primer vídeo.
   alargador. Con USB 2 funciona más limitado. Si hay cortes, consulta
   [Solución de problemas](Solucion-de-problemas#la-imagen-se-corta-cada-pocos-segundos).
 - Un **dron con VTX analógico** de 5,8 GHz. El VTX es el emisor de vídeo que va **en el dron**; el adaptador USB, en
-  el PC, solo recibe. El vídeo digital (HDZero, DJI, Walksnail) no se puede ver.
+  el PC, solo recibe. El vídeo **HDZero** también se puede ver; el de DJI y Walksnail, no.
+
+> **¿Sin adaptador?** Una placa ESP32-C5 puede medir la banda de 5,8 GHz y mostrar una imagen analógica con poca
+> resolución, en esta app o en el navegador: consulta [Placa ESP32-C5 y versión web](Placa-ESP32-C5-y-version-web).
 
 > Mientras lo usa esta app, el adaptador no sirve para conectarse a Internet. En Windows tampoco servirá mientras
 > tenga instalado el driver WinUSB.
@@ -53,8 +56,8 @@ vuelve a instalarlo desde la versión más reciente de la app.
 ## 3. Instalar en Linux
 
 1. Descarga el `.tar.gz` de Linux de la
-   [última versión](https://github.com/Pwn3dP4nd4/FPV-PitScope/releases/latest) y descomprímelo. Usa Qt 6,
-   libusb y FFmpeg del sistema. Está compilado en Ubuntu 24.04; si en tu distribución no arranca,
+   [última versión](https://github.com/Pwn3dP4nd4/FPV-PitScope/releases/latest) y descomprímelo. Usa Qt 6 (con
+   Qt SerialPort), libusb y FFmpeg del sistema. Está compilado en Ubuntu 24.04; si en tu distribución no arranca,
    [compílalo](https://github.com/Pwn3dP4nd4/FPV-PitScope/blob/main/README.es.md#compilar).
 2. Da permiso a tu usuario para usar el adaptador. Solo hace falta una vez, desde la carpeta descomprimida:
 
@@ -95,10 +98,18 @@ En la barra lateral, por este orden:
 
 La flecha de arriba pliega la barra lateral. Puedes cambiar de sección sin parar un análisis; un punto verde marca la
 que está midiendo. El adaptador solo hace **una cosa a la vez**: mientras mide un analizador no hay vídeo, y al
-empezar un analizador se para el otro.
+empezar un analizador se para el otro. **Ctrl+1**, **Ctrl+2** y **Ctrl+3** abren las tres secciones.
 
 El idioma se cambia en el menú **Idioma** y el tema claro u oscuro, en **Ver → Tema**. El resto de opciones está en
 [Ajustes y archivos](Ajustes-y-archivos).
+
+## 6. Actualizaciones
+
+Cuando sale una versión nueva, un aviso arriba de la ventana ofrece **Actualizar**: descarga la versión nueva, la
+comprueba y reinicia la app. **Novedades** muestra lo que ha cambiado. Durante una carrera, el aviso espera a que
+acabe. **Opciones → Buscar versiones nuevas** lo desactiva.
+
+Solo se abre una copia de la app a la vez. Si la abres otra vez, pasa al frente la ventana que ya estaba abierta.
 
 ## Probar sin adaptador
 

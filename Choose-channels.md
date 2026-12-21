@@ -34,12 +34,20 @@ someone else.
 
 | Situation | What to do |
 |---|---|
-| It is yours and **stays** on that channel | **Pin** the channel. It will be shown as *(pinned)* |
+| It is yours and **stays** on that channel | **Pin** the channel. It will be shown with a pin |
 | It is yours and **can move** | **Tick** it in the list. Its signal will not count as interference |
 | It is not yours | Leave it unticked |
 
 Ticks only last for the current analysis. If someone else is on a channel you have pinned, the app takes them for your
 pilot: unpin it.
+
+Your pilots and your pinned channels stay in the list even when they are not seen: a **green dot** when they are on
+the air, a **grey circle** when not (the tooltip says for how long). The **+** button adds one of your pilots before it
+is seen, by band and channel; untick it to take it out of the list. With your channel pinned, losing your picture for
+a while, or a weak reading, does not make your channel look busy or invent WiFi networks next to it.
+
+A pilot more than 3 MHz from its channel gets a **thermometer**: it may be on a nearby channel, or its VTX may be
+drifting because it is overheating.
 
 Below the list, **Remember** sets how many sweeps are averaged. With fewer, changes show sooner. With more, the result
 is steadier.
@@ -55,9 +63,26 @@ is steadier.
 | Red dashed vertical line | A pilot on the air that is not taken as yours |
 | **WiFi 165** | A WiFi network that was seen. The dashed part is what it could grow to use |
 | **Sweep** bar | The bright part has just been measured |
+| Dashed line | **Max hold**: the highest level seen at each frequency |
+| Hatched area and thermometer | A VTX off its channel, from the channel to where it is |
 
 Below it there is a mark for each analog and HDZero channel: **green** (clean), **yellow** (some interference) or
-**red** (busy or noisy). Move the mouse over the graph to see the frequency, channel and measured levels.
+**red** (busy or noisy). Move the mouse over the graph to see the frequency, channel and measured levels. With
+**View → Colour-blind friendly colours** they are blue, yellow and red, and the marks also differ in shape.
+
+The buttons on the line above the graph:
+
+- **Legend** explains each colour and mark on top of the graph. The waterfall has its own.
+- **Max hold** keeps the highest level seen at each frequency, to catch signals that come and go. It starts afresh
+  when you turn it on or start the analysis.
+- **Export...** saves the spectrum as CSV (one row per frequency, in dB over the noise floor) or as a PNG picture.
+
+**Clear**, next to the analysis button, wipes the graphs and the average and sweeps again from scratch without
+stopping, to see the band as it is now. It is off during a race.
+
+Under the graph, the **waterfall** (it can be folded away) keeps one row per sweep, newest on top: about the last
+3 minutes with the whole band. A continuous band is a VTX; scattered dots are WiFi. It shows when a VTX was switched on
+and whether it drifts as it warms up.
 
 ## The Recommendation tab
 
@@ -86,5 +111,10 @@ close the app. Before another session, check them or press **Unpin all**.
   are yours.
 - **on WiFi network... (quiet now, not when it is used)**: the channel looks free, but it will not be once someone uses
   that network.
+- **The noise floor has risen... dB since the start**: a radio transmitting at high power close to the adapter (ELRS,
+  Crossfire) overloads it, even outside 5.8 GHz. Move it away or lower its power: meanwhile every channel reads
+  noisier.
+- **Very strong signal near... MHz: the adapter lowered its gain there**: probably a VTX right next to the adapter.
+  Weak signals around it may not show.
 
 Once the channels are handed out, you can [track the race](Track-a-race).

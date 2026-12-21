@@ -59,7 +59,21 @@ In the **View** menu you can change:
 - **Crop the borders**: hides 3 % on each side, where an analog picture is often dirty.
 - **Full screen**.
 
+The round button at the bottom right of the picture also puts it in full screen, and stays in view to leave it.
+
 **Stop** stops receiving the channel. **Disconnect** releases the adapter.
+
+### VTX off the tuned frequency
+
+If the analog picture stays locked for 5 s with the VTX **3 MHz or more** away from the tuned frequency, a notice over
+the video says where it seems to be. That happens when the VTX is on a nearby channel (F4 and R5, say, are 6 MHz apart
+and one can lock on the other), and also when a VTX drifts because it is overheating: the thermometer is a reminder.
+**Tune** goes to that frequency; **Ignore** hides the notice until another frequency is tuned. The app never retunes
+by itself.
+
+With an [ESP32-C5 board](ESP32-C5-board-and-web-version) as the receiver, the picture has a lower resolution and the
+gear next to the full-screen button chooses its quality and colour. **View → Mosaic** (**M**) shows every receiver at
+once.
 
 ## Snapshots and videos
 
@@ -83,7 +97,7 @@ Snapshots and recording are only available while you are watching a channel.
 
 ## Keyboard shortcuts
 
-They only work in the **Video** section.
+These only work in the **Video** section:
 
 | Key | What it does |
 |---|---|
@@ -92,5 +106,10 @@ They only work in the **Video** section.
 | **O** | Show or hide the app's OSD |
 | **S** | Snapshot |
 | **R** | Start or stop recording |
+| **Page Down** / **Page Up** | Watch the next / previous pilot in the list |
+| **M** | Mosaic, with several receivers |
+
+In every section, **Ctrl+1**, **Ctrl+2** and **Ctrl+3** open *5.8 GHz channels*, *ELRS* and *Video*, and **F5** starts
+or stops the analysis of the analyzer on screen.
 
 Not looking right? See [Troubleshooting](Troubleshooting).

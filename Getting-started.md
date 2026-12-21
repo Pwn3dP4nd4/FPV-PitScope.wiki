@@ -23,7 +23,10 @@ From the download to your first picture.
   extension cable. It also works on USB 2, with limitations. If the picture drops out, see
   [Troubleshooting](Troubleshooting#the-picture-drops-out-every-few-seconds).
 - A **drone with a 5.8 GHz analog VTX**. The VTX is the video transmitter **on the drone**; the USB adapter, on the
-  PC, only receives. Digital video (HDZero, DJI, Walksnail) cannot be shown.
+  PC, only receives. **HDZero** video can be shown too; DJI and Walksnail cannot.
+
+> **No adapter?** An ESP32-C5 board can measure the 5.8 GHz band and show a low-resolution analog picture, in this
+> app or in the browser: see [ESP32-C5 board and web version](ESP32-C5-board-and-web-version).
 
 > While this app is using the adapter, it cannot connect you to the Internet. On Windows, it also cannot do so while
 > the WinUSB driver is installed for it.
@@ -54,7 +57,7 @@ model, install it again from the latest version of the app.
 
 1. Download the Linux `.tar.gz` from the
    [latest release](https://github.com/Pwn3dP4nd4/FPV-PitScope/releases/latest) and extract it. It uses the
-   system's Qt 6, libusb and FFmpeg. It is built on Ubuntu 24.04; if it does not start on your distribution,
+   system's Qt 6 (with Qt SerialPort), libusb and FFmpeg. It is built on Ubuntu 24.04; if it does not start on your distribution,
    [build it yourself](https://github.com/Pwn3dP4nd4/FPV-PitScope/blob/main/README.md#building).
 2. Give your user permission to use the adapter. You only need to do this once, from the extracted folder:
 
@@ -95,10 +98,18 @@ In the sidebar, in this order:
 
 The arrow at the top collapses the sidebar. You can change section without stopping an analysis; a green dot marks the
 one that is measuring. The adapter does **one thing at a time**: there is no video while an analyzer is measuring, and
-starting one analyzer stops the other.
+starting one analyzer stops the other. **Ctrl+1**, **Ctrl+2** and **Ctrl+3** open the three sections.
 
 Change the language in the **Language** menu, and the light or dark theme in **View → Theme**. The other options are in
 [Settings and files](Settings-and-files).
+
+## 6. Updates
+
+When a new version is out, a notice at the top of the window offers **Update**: it downloads the new version, checks
+it and restarts the app. **What's new** shows what changed. During a race the notice waits until it ends.
+**Options → Check for new versions** turns it off.
+
+Only one copy of the app opens at a time. If you open it again, the window that is already open comes to the front.
 
 ## Try it without an adapter
 

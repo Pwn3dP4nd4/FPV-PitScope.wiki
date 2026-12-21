@@ -2,7 +2,7 @@
 
 *[English](Channel-analyzer) · **Español***
 
-El analizador (*Canales 5,8 GHz* en la barra lateral; en versiones anteriores, *Herramientas → Analizador de 5,8 GHz (vídeo)*; hasta la v0.12, *Analizador de canales*) barre la banda de 5,8 GHz con el adaptador y recomienda
+El analizador (*Canales 5,8 GHz* en la barra lateral; en versiones anteriores, *Herramientas → Analizador de 5,8 GHz (vídeo)*; hasta la v0.12, *Analizador de canales*) barre la banda de 5,8 GHz con el adaptador (o una [placa ESP32-C5](Placa-ESP32-C5-y-version-web)) y recomienda
 qué canales usar para varios pilotos analógicos y HDZero a la vez, de forma que no se pisen entre sí ni con lo que
 ya hay en el aire.
 
@@ -70,7 +70,7 @@ intensa, los bordes marcados y una chincheta; en el resumen, *Fijados* aparte de
 guardan y se conservan entre análisis y sesiones. **Quitar todos los fijados** los borra.
 
 Un piloto en el aire en un canal fijado (mismo sistema y a menos de 5 MHz) es siempre tuyo: no ocupa su propio canal
-ni cuenta como interferencia, y en la lista *En el aire* sale marcado y en gris, *(fijado)*. Como los fijados se conservan entre sesiones, la
+ni cuenta como interferencia, y en la lista *En el aire* sale marcado y en gris, con una chincheta. Como los fijados se conservan entre sesiones, la
 fila del fijado lo dice (*… está en el aire aquí: se da por tuyo*): si es de otro, desfíjalo. La casilla de esa lista
 es para tus otros pilotos, los que aún no están fijados: su canal no se toma como ocupado y la recomendación puede
 darles otro, o poner a alguien a su lado, como si también se fueran a mover. Si uno ya está en un canal
@@ -170,7 +170,7 @@ DiviMath/HDZero), que da consejos para elegir canal y alcance. Qué ideas se han
 | Los canales DFS (R1, R2, Low Race) son "seguros" porque el router tiene que apartarse | [15:56](https://youtu.be/Yqq9Sd2aWXg?t=956) | **No se usa**: DFS obliga a apartarse ante un radar, no ante un VTX. Una red en un canal DFS cuenta igual |
 | Modo estrecho de HDZero (17 MHz en vez de 27) para más alcance | [11:08](https://youtu.be/Yqq9Sd2aWXg?t=668) | Ya estaba: casilla *HDZero en modo estrecho* |
 | La potencia del VTX no es igual en todos los canales (más en el centro) | [17:37](https://youtu.be/Yqq9Sd2aWXg?t=1057) | **No se usa**: no hay medidas fiables de cada VTX |
-| Una emisora ELRS/Crossfire potente junto al receptor lo satura | [11:48](https://youtu.be/Yqq9Sd2aWXg?t=708) | **No se detecta todavía**: sube el ruido de toda la banda por igual, y el analizador mide sobre el ruido |
+| Una emisora ELRS/Crossfire potente junto al receptor lo satura | [11:48](https://youtu.be/Yqq9Sd2aWXg?t=708) | **Se avisa**: como el analizador mide sobre el ruido, compara el suelo de toda la banda con el más bajo visto en el análisis y avisa si sube 6 dB o más (umbral provisional, aún sin medir con una emisora real) |
 | Low Race solo con autorización | [18:19](https://youtu.be/Yqq9Sd2aWXg?t=1099) | La banda L está desmarcada por defecto |
 
 ## Lo comprobado con el adaptador
@@ -193,8 +193,9 @@ Con un RTL8812BU en USB 3:
   fiarte de la recomendación.
 - **El analizador barre de 5300 a 6000 MHz.** Las redes en los canales 36–64 de 5 GHz quedan casi todas fuera,
   pero tampoco llegan a ningún canal FPV.
-- **No detecta la saturación por una emisora potente cercana.** Si usas la radio de control a mucha potencia,
-  aléjala del adaptador y de las gafas.
+- **La saturación por una emisora potente cercana solo se ve si empieza durante el análisis.** El aviso compara con
+  el suelo de ruido más bajo visto desde el principio: una emisora que ya emitía al empezar el análisis pasa
+  desapercibida. Si usas la radio de control a mucha potencia, aléjala del adaptador y de las gafas.
 
 ## Normativa
 

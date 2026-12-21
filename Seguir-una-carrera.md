@@ -61,7 +61,8 @@ Al parar la carrera, con todo lo medido, dice qué hacer **para la próxima**:
 | **→ F3 (5780 MHz, +19 dB)** | Hay otro canal libre claramente mejor. El valor en dB es la mejora estimada. Consulta [cómo cambiarlo](#cambiar-a-un-piloto-de-canal-para-la-próxima-carrera) |
 | **No hay canal libre mejor** | Cambiar no ayudaría: quita algún fijado o añade bandas |
 
-Deja el ratón sobre la recomendación para ver la causa.
+Deja el ratón sobre la recomendación para ver la causa. Si hay alguien más en el canal, dice qué tipo de señal es
+(analógica, HDZero, DJI o WiFi) y en qué frecuencia.
 
 ## Cambiar a un piloto de canal para la próxima carrera
 
@@ -92,7 +93,7 @@ Su fila de arriba, de izquierda a derecha:
     nunca van detrás. Sus eventos se agrupan en graves, avisos, cambios de canal e información. Al lado, quién tuvo
     más problemas y quién ninguno.
   - **Cronológico** muestra todos los eventos por orden.
-- **Informe...**, el engranaje y la flecha, explicados [más abajo](#el-informe-de-carrera).
+- **Informe...**, la carpeta, el engranaje y la flecha, explicados [más abajo](#el-informe-de-carrera).
 
 Además de las recomendaciones, apunta:
 
@@ -115,7 +116,8 @@ Además de las recomendaciones, apunta:
 - De cada piloto: sus números (SNR, calidad, barridos sin verlo de cuántos, intrusos, interferencia), cuándo se le
   vio por última vez, a qué canal cambiarlo para la próxima carrera y si se aplicó, y una **gráfica de SNR** a lo
   largo de la carrera, con los vídeos degradados (rojo), los cortes (gris) y los barridos con alguien más en su canal
-  (puntos naranjas).
+  (puntos naranjas). Un piloto que voló a más de 3 MHz de su canal lleva un termómetro (un VTX que se calienta se
+  desvía), y se dice qué señal ajena pisaba su canal, con su tipo y su frecuencia.
 - Cada vídeo degradado con su imagen (clic para ampliarla) y cada corte, de qué hora a qué hora.
 - La cronología al final, con los cortes y los vídeos degradados a la hora en que empezaron.
 
@@ -128,8 +130,13 @@ Si una carrera siguió más de 2 minutos sin ver a nadie, su subtítulo lo dice:
 ### Guardar automáticamente
 
 El **engranaje** junto a **Informe...** guarda **su informe** y/o **sus datos (CSV e imágenes)** al acabar cada
-carrera, en *Documentos/FPV-PitScope/carreras* (se puede cambiar la carpeta). Si se guardan los dos, el informe
-enlaza las imágenes de la carpeta de los datos en lugar de llevarlas otra vez: deja la carpeta junto al informe.
+carrera, en *Documentos/FPV-PitScope/carreras* (se puede cambiar la carpeta). El informe se guarda por defecto. Si se
+guardan los dos, el informe enlaza las imágenes de la carpeta de los datos en lugar de llevarlas otra vez: deja la
+carpeta junto al informe.
+
+El botón de la **carpeta**, a la izquierda del engranaje, lista los informes guardados antes y abre el que elijas
+(*Otro informe...* busca uno en otro sitio). Si la carrera ya tiene su informe, **Informe...** pregunta si abrirlo o
+generar otro.
 
 La **flecha** de al lado abre el historial en su propia ventana, con más sitio para las imágenes; el mismo botón lo
 devuelve a la pestaña.
@@ -143,7 +150,9 @@ Los botones de abajo:
   *Desde* y *Duración (s)*, y el texto acaba cada línea con su intervalo.
 - **Limpiar historial** quita las carreras terminadas y sus imágenes. Pregunta antes, porque no se puede deshacer.
 
-**El historial se pierde al cerrar la app**: guárdalo o activa el guardado automático si lo necesitas.
+**El historial se pierde al cerrar la app**, pero el informe de cada carrera ya se ha guardado, salvo que lo hayas
+desactivado. En la [versión web](Placa-ESP32-C5-y-version-web#la-versión-web) el historial sigue ahí al recargar la
+página.
 
 ## Lo que no puede ver
 
