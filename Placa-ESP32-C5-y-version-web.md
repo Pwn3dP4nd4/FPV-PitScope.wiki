@@ -77,7 +77,8 @@ La primera vez, el navegador pregunta qué placa usar. Después:
 - Se puede **instalar como una app** con el botón *Instalar* del navegador. Una vez cargada, funciona **sin red**.
 - La pantalla **se queda encendida** mientras hay una placa abierta.
 - Si desenchufas la placa y la vuelves a enchufar, **se conecta sola**.
-- Los ajustes y el **historial de carreras** se guardan en el navegador y siguen ahí al recargar la página.
+- Los ajustes, tus **pilotos y mangas** y el **historial de carreras** se guardan en el navegador y siguen ahí al
+  recargar la página. No puede seguir a un cronometrador [RotorHazard](Seguir-una-carrera#con-rotorhazard).
 - El informe de carrera y los archivos exportados se **descargan**. En Android se **comparten**, para mandarlos o
   guardarlos donde quieras.
 - Cuando sale una versión nueva, un aviso ofrece ponerla. Si hay una carrera en marcha, espera a que acabe.

@@ -13,9 +13,10 @@ Todo esto se hace en la sección **Vídeo** de la barra lateral.
    **SNR**.
 3. Al terminar, la app muestra el piloto analógico con más señal. Haz clic en otra tarjeta para ver ese piloto.
 
-Los pilotos **HDZero** también salen, con el nombre en cursiva, y se pueden ver: haz clic en su tarjeta. La imagen es
-de 960 × 720 a 60 fotogramas por segundo, de momento sin el OSD. Se recibe a 40 MS/s, así que hace falta un puerto
-**USB 3**. Solo funciona en anchura normal; el *HDZero estrecho* no está probado.
+Los pilotos **HDZero** también salen, con el nombre en cursiva, y se pueden ver: haz clic en su tarjeta. La imagen
+lleva su OSD, dibujado como en las gafas HDZero. Se recibe a 40 MS/s, así que hace falta un puerto **USB 3**. La app
+reconoce sola el modo del VTX: 720p60, 960x720p60, 540p90, 540p60 (el estrecho) o 1080p30. Si usa otro, avisa de que no
+se puede mostrar. Con un VTX real solo se ha probado 720p60.
 
 La SNR indica cuánto destaca la señal sobre el ruido. Cuanto más alta, mejor:
 

@@ -85,9 +85,9 @@ Bajo la gráfica, la **cascada** (se puede plegar) guarda una fila por barrido, 
 con toda la banda. Una franja continua es un VTX; puntos sueltos, WiFi. Se ve cuándo se encendió un VTX y si se
 desplaza al calentarse.
 
-## La pestaña Recomendación
+## La pestaña Canales
 
-Debajo de la gráfica, la pestaña **Recomendación** lista los canales recomendados. Cada fila tiene, de izquierda a
+Debajo de la gráfica, la pestaña **Canales** lista los canales recomendados. Cada fila tiene, de izquierda a
 derecha:
 
 - **Fijar**: márcala en un canal ya repartido (más abajo).
@@ -106,6 +106,10 @@ Si alguien no puede cambiar de canal, **fíjalo** y la app buscará canales comp
 
 Los canales fijados cuentan dentro del total: con 4 pilotos y 2 fijados, la app busca otros 2. Se guardan al cerrar.
 Antes de otra sesión, revísalos o pulsa **Quitar todos los fijados**.
+
+Si voláis siempre los mismos, guardaos como una [manga](Seguir-una-carrera#pilotos-y-mangas): al elegirla arriba se
+fija el canal de cada uno, con su nombre. La pestaña pone entonces primero a sus pilotos y, aparte, canales para más
+pilotos.
 
 ## Mensajes habituales
 

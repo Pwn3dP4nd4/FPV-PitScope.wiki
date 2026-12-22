@@ -65,9 +65,20 @@ arrives, **unplug it for a few seconds**. The chip can lock up, and restarting t
 4. Change the distance between the drone and the adapter. Too far away, the signal is weak; if the drone is very
    close, its VTX can overload the adapter.
 
-An HDZero pilot needs a USB 3 port to be watched (it is received at 40 MS/s), and only in normal width. Other digital
+An HDZero pilot needs a USB 3 port to be watched (it is received at 40 MS/s). Other digital
 systems, such as DJI, only show up in [experimental mode](Settings-and-files#experimental-mode), and their video is
 never shown.
+
+## RotorHazard does not connect
+
+In the *Pilots and heats* window, press **Test connection** and read the line under it:
+
+- **It does not answer:** check the address and that the computer is on the timer's network. Without a port, the app
+  uses 5000.
+- **The plugin is missing:** install it in RotorHazard and restart it ([how to](Track-a-race#with-rotorhazard)).
+- **The versions do not match:** update the app or the plugin.
+
+The web version cannot connect to RotorHazard.
 
 ## The picture looks bad
 

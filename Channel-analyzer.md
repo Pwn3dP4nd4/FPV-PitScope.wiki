@@ -67,7 +67,7 @@ the recommendation table, or right-click a channel mark on the graph to pin any 
 recommended). Pinned channels are always part of the recommendation, even if busy, noisy or outside the chosen
 bands, and the search only picks the missing ones, keeping spacing and intermodulation with them: with 4 pilots
 and 2 pinned, it looks for 2. On the graph they have a stronger band with marked edges and a pin; in the summary,
-*Pinned* is listed apart from *Suggested for the rest*. They are saved and kept between analyses and sessions. **Unpin all** clears them.
+*Pinned* is listed apart from *Suggested for the rest*. They are saved and kept between analyses and sessions. **Unpin all** clears them. Choosing a [heat](Track-a-race#pilots-and-heats) pins all its channels at once, with their pilots.
 
 A pilot on the air on a pinned channel (same system, within 5 MHz) is always yours: it does not take its own channel
 or count as interference, and in the *On the air* list it shows ticked and greyed out, with a pin. Since pinned channels are kept between
@@ -119,7 +119,7 @@ meanwhile it shows how many it has (*Waiting for the pilots: 3 of 4*). **Stop wa
 that is fine, nothing before take-off counts as dropouts. With **Stop when all have landed** (in the same menu), tracking stops by
 itself when no pinned pilot has been seen for about a minute and a half (a VTX left on after landing keeps it going).
 
-**History** (*History* tab). Everything the race warned about is kept with the clock time and the race time: when
+**History** (the *History* button in the *Race* tab). Everything the race warned about is kept with the clock time and the race time: when
 it started and stopped (and why: by hand, by itself, analysis stopped...), every change in a channel's
 recommendation (*OK*, *Channel problem*, *Weak video*...) with its figures at that moment and, when it stops, a
 summary of each channel (the worst video marked), the channel changes for the next race and the ones applied. There are two views:

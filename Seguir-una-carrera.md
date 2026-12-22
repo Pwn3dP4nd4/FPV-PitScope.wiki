@@ -13,8 +13,58 @@ mueve a nadie. Mientras funciona **no hay vídeo en la app**, porque el adaptado
 ## Antes de la carrera
 
 1. [Elige los canales](Elegir-canales) y repártelos.
-2. **Fija el canal de cada piloto**, con su sistema correcto (analógico o HDZero). Solo se siguen los canales fijados.
+2. **Elige la manga** arriba, o **fija a mano el canal de cada piloto** con su sistema correcto (analógico o HDZero).
+   Solo se siguen los canales fijados.
 3. Deja el adaptador quieto, donde lleguen bien todas las señales.
+
+### Pilotos y mangas
+
+![La ventana Pilotos y mangas, con cuatro pilotos en una manga](img/heats-es.png)
+
+El **lápiz** que hay junto a **Manga** abre la ventana *Pilotos y mangas*. Añade tus pilotos a la izquierda y una
+manga a la derecha, y elige en qué canal vuela cada uno. Se guardan para la próxima vez.
+
+Al elegir una manga se fijan sus canales, y la tabla de la carrera, los consejos, el historial y el informe llaman a
+cada piloto por su nombre. Si no hay ninguna elegida, el selector pone **Modo análisis**. Si fijas o quitas un canal a
+mano, dejas la manga.
+
+**Historial...**, debajo de los pilotos, enseña cómo le ha ido al piloto elegido de una carrera a otra, con sus canales
+del mejor al peor. A diferencia del [historial de carreras](#revisar-el-historial), se conserva al cerrar la app.
+
+### Con RotorHazard
+
+Si cronometras con [RotorHazard](https://github.com/RotorHazard/RotorHazard), la app puede seguirlo: coge los pilotos y
+canales de la manga que lleve, y su carrera empieza y para a la vez que la del cronometrador. Solo en la app de
+escritorio.
+
+1. Instala el [plugin de FPV-PitScope](https://github.com/Pwn3dP4nd4/fpvpitscope-rotorhazard#español) en RotorHazard y
+   reinícialo. Solo lee: en RotorHazard no cambia nada.
+2. En *Pilotos y mangas*, escribe la dirección del cronometrador (por ejemplo, `192.168.1.50`) y pulsa **Probar
+   conexión**. Si falla, te dice por qué: no contesta, falta el plugin o las versiones no coinciden.
+3. Elige **RotorHazard** en el selector de manga y pulsa **Empezar el análisis**. Tiene que estar en marcha cuando
+   empiece la carrera del cronometrador; si no, esa carrera no se sigue.
+
+En modo práctica, sin manga, fija las frecuencias de los nodos del cronometrador. Si cambias a un piloto de canal,
+cámbialo también en RotorHazard: al acabar la carrera, la app vuelve a coger los canales del cronometrador.
+
+Se ha probado con un RotorHazard simulado, todavía no con un cronometrador de verdad.
+
+### Quién falta
+
+![Antes de la carrera: cinco pilotos en el aire, y Dani, que puede estar en R8](img/before-race-es.png)
+
+*Datos simulados.*
+
+Con el análisis en marcha, la tabla de la carrera dice en vivo, antes de empezar, cómo está cada piloto:
+
+| Estado | Qué significa |
+|---|---|
+| **En el aire** | Se le ve en su canal, con su SNR |
+| **Sin ver aún** | No hay nada en su canal |
+| **Sin ver aún. ¿En R8?** | No hay nada en su canal, pero en R8 hay una señal del mismo sistema que no es de nadie. Puede que se haya equivocado de canal |
+
+Si el canal de un piloto es malo, el recuadro de encima de la gráfica propone uno mejor que encaje con los demás
+(*Mejor en otro canal*). Es solo una sugerencia: no cambia ni la manga ni RotorHazard.
 
 ## Empezar y parar
 
@@ -33,12 +83,12 @@ arriba.
 
 ## La tabla de la carrera
 
-Los primeros 10 barridos sirven para aprender cómo está cada canal. Después, cada fila muestra, de izquierda a
-derecha:
+Al empezar la carrera, la tabla cambia. Los primeros 10 barridos sirven para aprender cómo está cada canal. Después,
+cada fila muestra, de izquierda a derecha:
 
 | Columna | Qué mide |
 |---|---|
-| **Canal**, **MHz** | El canal fijado |
+| **Canal**, **MHz** | El canal fijado, con el nombre de su piloto si lo tiene |
 | **SNR (mediana / baja)** | La señal habitual y la de los peores momentos |
 | **Cortes** | Barridos en los que no se vio al piloto, sin contar el despegue ni el aterrizaje |
 | **Intrusos** | Parte de los barridos con la señal de otro encima |
@@ -74,18 +124,19 @@ Solo actualiza los canales fijados en la app.
    usando el canal nuevo.
 2. Pulsa **Aplicar** o **Aplicar todas**. Para aplicar solo un cambio, haz clic derecho en su fila. Si la app indica
    que antes hay que aplicar los demás, sigue ese orden.
-3. La próxima carrera ya sigue los canales nuevos.
+3. La próxima carrera ya sigue los canales nuevos. Si habías elegido una manga guardada, también se actualiza.
 
 No quites ni añadas canales fijados a mano durante la carrera, porque eso reinicia el seguimiento.
 
 ## Revisar el historial
 
-![La pestaña Historial en modo demo, por piloto](img/history-es.png)
+![El historial en modo demo, por piloto](img/history-es.png)
 
 *Datos simulados del modo demo.*
 
-La pestaña **Historial** guarda los avisos y los cambios de todas las carreras, con un resumen de cada una al parar.
-Su fila de arriba, de izquierda a derecha:
+En la pestaña **Carrera**, los botones **En vivo** e **Historial**, a la derecha, cambian entre la carrera y su
+historial: los avisos y los cambios de todas las carreras, con un resumen de cada una al parar. Su fila de arriba, de
+izquierda a derecha:
 
 - **Qué carrera** ver: cada una con su número, hora de salida y pilotos, o **Todas las carreras**.
 - **Por piloto** o **Cronológico**:
@@ -139,7 +190,7 @@ El botón de la **carpeta**, a la izquierda del engranaje, lista los informes gu
 generar otro.
 
 La **flecha** de al lado abre el historial en su propia ventana, con más sitio para las imágenes; el mismo botón lo
-devuelve a la pestaña.
+devuelve a su sitio.
 
 ### Copiar, exportar y limpiar
 

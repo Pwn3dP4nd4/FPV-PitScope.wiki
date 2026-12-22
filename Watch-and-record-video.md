@@ -13,9 +13,10 @@ All of this happens in the **Video** section of the sidebar.
 3. When the scan ends, the app shows the analog pilot with the strongest signal. Click another card to watch that
    pilot.
 
-**HDZero** pilots are listed too, with their name in italics, and can be watched: click the card. The picture is
-960 × 720 at 60 frames per second, without the OSD for now. It is received at 40 MS/s, so it needs a **USB 3** port.
-Only normal width works; *HDZero narrow* is not tested.
+**HDZero** pilots are listed too, with their name in italics, and can be watched: click the card. The picture
+comes with its OSD, drawn as in the HDZero goggles. It is received at 40 MS/s, so it needs a **USB 3** port. The app
+finds the VTX's mode by itself: 720p60, 960x720p60, 540p90, 540p60 (narrow) or 1080p30. In any other mode it says that
+it cannot be shown. Only 720p60 has been tried with a real VTX.
 
 SNR is how far the signal stands out from the noise. Higher is better:
 

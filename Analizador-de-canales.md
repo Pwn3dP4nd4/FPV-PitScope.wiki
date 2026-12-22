@@ -67,7 +67,8 @@ cualquier otro (también uno que no esté recomendado). Los fijados entran siemp
 ocupados, sucios o fuera de las bandas elegidas, y la búsqueda solo elige los que faltan, respetando con ellos la
 separación y la intermodulación: con 4 pilotos y 2 fijados, busca 2. En la gráfica se ven con la franja más
 intensa, los bordes marcados y una chincheta; en el resumen, *Fijados* aparte de *Sugeridos para los demás*. Se
-guardan y se conservan entre análisis y sesiones. **Quitar todos los fijados** los borra.
+guardan y se conservan entre análisis y sesiones. **Quitar todos los fijados** los borra. Elegir una [manga](Seguir-una-carrera#pilotos-y-mangas) fija de una vez todos
+sus canales, con sus pilotos.
 
 Un piloto en el aire en un canal fijado (mismo sistema y a menos de 5 MHz) es siempre tuyo: no ocupa su propio canal
 ni cuenta como interferencia, y en la lista *En el aire* sale marcado y en gris, con una chincheta. Como los fijados se conservan entre sesiones, la
@@ -119,7 +120,7 @@ cuántos lleva (*Esperando a los pilotos: 3 de 4*). **Dejar de esperar** lo canc
 antes de despegar no cuenta como cortes. Con **Parar cuando aterricen todos** (en el mismo menú), el seguimiento se para solo si no se
 ve a ningún piloto fijado durante cerca de minuto y medio (un VTX que se queda encendido al aterrizar lo mantiene).
 
-**Historial** (pestaña *Historial*). Todo lo que ha ido avisando la carrera queda apuntado con la hora y el tiempo
+**Historial** (botón *Historial* de la pestaña *Carrera*). Todo lo que ha ido avisando la carrera queda apuntado con la hora y el tiempo
 de carrera: cuándo empieza y para (y por qué: a mano, sola, al parar el análisis...), cada cambio de recomendación
 de un canal (*Bien*, *Problema del canal*, *Vídeo degradado*...) con sus números en ese momento y, al parar, un
 resumen de cada canal (el de peor vídeo, marcado), los cambios de canal para la próxima carrera y los aplicados. Se ve de dos formas:

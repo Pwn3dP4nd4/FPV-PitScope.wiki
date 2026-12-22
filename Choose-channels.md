@@ -84,9 +84,9 @@ Under the graph, the **waterfall** (it can be folded away) keeps one row per swe
 3 minutes with the whole band. A continuous band is a VTX; scattered dots are WiFi. It shows when a VTX was switched on
 and whether it drifts as it warms up.
 
-## The Recommendation tab
+## The Channels tab
 
-Below the graph, the **Recommendation** tab lists the recommended channels. Each row has, from left to right:
+Below the graph, the **Channels** tab lists the recommended channels. Each row has, from left to right:
 
 - **Pin**: tick it for a channel already handed out (see below).
 - **System**, **Channel** and **MHz**.
@@ -103,6 +103,10 @@ If someone cannot change channel, **pin** it and the app will look for compatibl
 
 Pinned channels count towards the total: with 4 pilots and 2 pinned, the app looks for 2 more. They are saved when you
 close the app. Before another session, check them or press **Unpin all**.
+
+If you fly with the same people again and again, save them as a [heat](Track-a-race#pilots-and-heats): choosing it at
+the top pins everyone's channel, with their names. The tab then lists its pilots first and, apart, channels for more
+pilots.
 
 ## Common messages
 

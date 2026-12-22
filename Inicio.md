@@ -4,7 +4,7 @@
 
 Elige canales de 5,8 GHz para varios pilotos y sigue una carrera, mira cómo está la banda de 2,4 GHz para ELRS y ve
 vídeo FPV de 5,8 GHz (analógico y HDZero) en Windows o Linux con un adaptador WiFi USB RTL8812BU. Estos manuales son de
-la **v0.20.0**. Una placa ESP32-C5 también puede hacer de receptor, aquí o en el navegador con la
+la **v0.21.0**. Una placa ESP32-C5 también puede hacer de receptor, aquí o en el navegador con la
 [versión web](Placa-ESP32-C5-y-version-web).
 
 **¿Es tu primera vez?** Empieza por [Primeros pasos](Primeros-pasos).
@@ -13,7 +13,7 @@ la **v0.20.0**. Una placa ESP32-C5 también puede hacer de receptor, aquí o en 
 |---|---|
 | [Primeros pasos](Primeros-pasos) | Adaptadores compatibles, instalación y primer vídeo |
 | [Elegir canales de 5,8 GHz](Elegir-canales) | Cómo repartir canales entre varios pilotos |
-| [Seguir una carrera](Seguir-una-carrera) | Cómo vigilar los canales durante la carrera, el historial y el informe de carrera |
+| [Seguir una carrera](Seguir-una-carrera) | Pilotos y mangas, RotorHazard, cómo vigilar los canales durante la carrera, el historial y el informe |
 | [Analizar ELRS de 2,4 GHz](Analizar-ELRS) | Cómo medir la banda y configurar ExpressLRS |
 | [Ver y grabar vídeo](Ver-y-grabar-video) | Escaneo, canales, capturas, grabaciones y atajos |
 | [Placa ESP32-C5 y versión web](Placa-ESP32-C5-y-version-web) | El otro receptor, y la app en el navegador o en el móvil |

@@ -58,7 +58,7 @@ When you turn it off, the sample rate and gain go back to their defaults.
 ## Experimental mode
 
 HDZero pilots are always listed and can be watched (see [Watch and record video](Watch-and-record-video#find-pilots)).
-This mode adds **other digital signals** to the scan list, such as *HDZero narrow* or DJI. They appear in italics from
+This mode adds **other digital signals** to the scan list, such as DJI. They appear in italics from
 the next scan. It helps you see which channels are taken, **but their video cannot be shown**.
 
 Their detection has only been tested with synthetic signals, **not with real drones**. It can miss a signal or mistake

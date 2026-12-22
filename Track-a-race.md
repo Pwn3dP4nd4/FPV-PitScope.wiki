@@ -13,8 +13,56 @@ runs **there is no video in the app**, because the adapter is measuring.
 ## Before the race
 
 1. [Choose the channels](Choose-channels) and hand them out.
-2. **Pin each pilot's channel**, with the right system (analog or HDZero). Only pinned channels are tracked.
+2. **Choose the heat** at the top, or **pin each pilot's channel** by hand with the right system (analog or HDZero).
+   Only pinned channels are tracked.
 3. Leave the adapter still, somewhere it receives every signal well.
+
+### Pilots and heats
+
+![The Pilots and heats window, with four pilots in one heat](img/heats-en.png)
+
+The **pencil** next to **Heat** opens the *Pilots and heats* window. Add your pilots on the left, a heat on the right,
+and choose which channel each pilot flies in it. They are saved for the next time.
+
+When you choose a heat, its channels are pinned, and the race table, the advice, the history and the report call each
+pilot by name. With no heat the selector says **Analysis mode**. Pinning or unpinning a channel by hand leaves the heat.
+
+**History...**, under the pilots, shows how the chosen pilot did from one race to the next, with their channels from
+best to worst. Unlike the [race history](#review-the-history), it is kept when you close the app.
+
+### With RotorHazard
+
+If you time with [RotorHazard](https://github.com/RotorHazard/RotorHazard), the app can follow it: it takes the pilots
+and channels of the current heat, and its race starts and stops with the timer's. Desktop app only.
+
+1. Install the [FPV-PitScope plugin](https://github.com/Pwn3dP4nd4/fpvpitscope-rotorhazard#install) in RotorHazard and
+   restart it. It only reads: it changes nothing in RotorHazard.
+2. In *Pilots and heats*, type the timer's address (such as `192.168.1.50`) and press **Test connection**. If it fails,
+   it says why: no answer, no plugin, or a version that does not match.
+3. Choose **RotorHazard** in the heat selector and press **Start analysis**. The analysis has to be running when the
+   timer's race starts; otherwise that race is not followed.
+
+In practice mode, with no heat, it pins the frequencies of the timer's nodes. If you change a pilot's channel, change
+it in RotorHazard too: after the race the app takes the timer's channels again.
+
+It has been tried with a simulated RotorHazard, not yet with a real timer.
+
+### Who is missing
+
+![Before the race: five pilots on the air, and Dani, who may be on R8](img/before-race-en.png)
+
+*Simulated data.*
+
+With the analysis running, the race table says live, before the race, how each pilot is:
+
+| Status | What it means |
+|---|---|
+| **On the air** | Seen on their channel, with their SNR |
+| **Not seen yet** | Nothing on their channel |
+| **Not seen yet. On R8?** | Nothing on their channel, but there is a signal of the same system on R8 that is nobody's. They may be on the wrong channel |
+
+If a pilot's channel is bad, the box above the graph suggests a better one that suits the others (*Better on another
+channel*). It is only a hint: neither the heat nor RotorHazard changes.
 
 ## Start and stop
 
@@ -33,11 +81,12 @@ During the race the button says **Stop race**. Stopping it does not stop the ana
 
 ## The race table
 
-The first 10 sweeps are used to learn what each channel is like. Then each row shows, from left to right:
+Once the race starts, the table changes. The first 10 sweeps are used to learn what each channel is like. Then each
+row shows, from left to right:
 
 | Column | What it measures |
 |---|---|
-| **Channel**, **MHz** | The pinned channel |
+| **Channel**, **MHz** | The pinned channel, with its pilot's name if it has one |
 | **SNR (median / low)** | The usual signal, and the signal in the worst moments |
 | **Dropouts** | Sweeps in which the pilot was not seen, not counting take-off and landing |
 | **Intruders** | Share of the sweeps with someone else's signal on top |
@@ -73,18 +122,18 @@ VTX.** It only updates the channels pinned in the app.
    using the new channel.
 2. Press **Apply** or **Apply all**. To apply only one change, right-click its row. If the app says the others must
    be applied first, follow that order.
-3. The next race already follows the new channels.
+3. The next race already follows the new channels. If you had chosen a saved heat, it is updated too.
 
 Do not pin or unpin channels by hand during the race, because that restarts tracking.
 
 ## Review the history
 
-![The History tab in demo mode, by pilot](img/history-en.png)
+![The history in demo mode, by pilot](img/history-en.png)
 
 *Simulated data from demo mode.*
 
-The **History** tab keeps the warnings and changes from every race, with a summary of each one when it stops. Its
-top row, from left to right:
+In the **Race** tab, the **Live** and **History** buttons on the right switch between the race and its history: the
+warnings and changes from every race, with a summary of each one when it stops. Its top row, from left to right:
 
 - **Which race** to see: each one with its number, start time and pilots, or **All races**.
 - **By pilot** or **Timeline**:
@@ -138,7 +187,7 @@ report...* looks for one elsewhere). If the race already has its report, **Repor
 generate a new one.
 
 The **arrow** next to it opens the history in its own window, with more room for the pictures; the same button takes
-it back to the tab.
+it back.
 
 ### Copy, export and clear
 

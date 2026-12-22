@@ -76,7 +76,8 @@ The first time, the browser asks which board to use. Then:
 - It can be **installed as an app** with the browser's *Install* button. Once loaded, it works **without a network**.
 - The screen **stays on** while a board is open.
 - If you unplug the board and plug it back in, it **reconnects by itself**.
-- The settings and the **race history** are kept in the browser and are still there after reloading the page.
+- The settings, your **pilots and heats** and the **race history** are kept in the browser and are still there after
+  reloading the page. It cannot follow a [RotorHazard](Track-a-race#with-rotorhazard) timer.
 - The race report and the exported files are **downloaded**. On Android they are **shared**, to send them or save
   them wherever you like.
 - When a new version is out, a notice offers to load it. If a race is on, it waits until the race ends.

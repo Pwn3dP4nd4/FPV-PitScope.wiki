@@ -58,7 +58,7 @@ Al desactivarlo, el muestreo y la ganancia vuelven a sus valores por defecto.
 ## Modo experimental
 
 Los pilotos HDZero se listan siempre y se pueden ver (consulta [Ver y grabar vídeo](Ver-y-grabar-video#buscar-pilotos)).
-Este modo añade a la lista del escaneo **otras señales digitales**, como *HDZero estrecho* o DJI. Salen en cursiva desde
+Este modo añade a la lista del escaneo **otras señales digitales**, como DJI. Salen en cursiva desde
 el siguiente escaneo. Sirve para saber qué canales están ocupados, **pero su vídeo no se puede ver**.
 
 Su detección solo se ha probado con señales sintéticas, **no con drones reales**. Puede fallar o confundir una señal

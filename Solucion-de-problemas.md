@@ -64,9 +64,20 @@ datos, **desenchúfalo unos segundos**. El chip puede quedarse bloqueado y reini
 4. Cambia la distancia entre el dron y el adaptador. Muy lejos llega poca señal; si el dron está muy cerca, su
    VTX puede saturar el adaptador.
 
-Para ver un piloto HDZero hace falta un puerto USB 3 (se recibe a 40 MS/s), y solo en anchura normal. Otros sistemas
+Para ver un piloto HDZero hace falta un puerto USB 3 (se recibe a 40 MS/s). Otros sistemas
 digitales, como DJI, solo aparecen con el [modo experimental](Ajustes-y-archivos#modo-experimental) y nunca se ve su
 vídeo.
+
+## RotorHazard no se conecta
+
+En la ventana *Pilotos y mangas*, pulsa **Probar conexión** y lee lo que sale debajo:
+
+- **No contesta:** comprueba la dirección y que el ordenador está en la red del cronometrador. Sin puerto, la app usa
+  el 5000.
+- **Falta el plugin:** instálalo en RotorHazard y reinícialo ([cómo](Seguir-una-carrera#con-rotorhazard)).
+- **Las versiones no coinciden:** actualiza la app o el plugin.
+
+La versión web no puede conectarse a RotorHazard.
 
 ## La imagen se ve mal
 
