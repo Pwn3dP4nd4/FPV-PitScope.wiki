@@ -35,6 +35,7 @@ Los ajustes se guardan solos y se recuerdan al volver a abrir la app.
 | Vídeos | `Vídeos/FPV-PitScope` | La misma, en tu carpeta de vídeos |
 | Grabaciones IQ | `Documentos/FPV-PitScope` | La misma, en tu carpeta de documentos |
 | Informes y datos de carrera | `Documentos/FPV-PitScope/carreras` | La misma, en tu carpeta de documentos |
+| [Mediciones compartidas](Elegir-canales#compartir-una-medición) | `Documentos/FPV-PitScope/mediciones`, o la última carpeta que elegiste | La misma, en tu carpeta de documentos |
 
 Puedes cambiar las carpetas de capturas y vídeos desde el menú **Archivo**, y la de los informes de carrera desde el
 engranaje del [Historial](Seguir-una-carrera#guardar-automáticamente). Para volver a los ajustes iniciales,

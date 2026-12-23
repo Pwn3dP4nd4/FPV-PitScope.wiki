@@ -76,7 +76,7 @@ Los botones de la línea de encima de la gráfica:
 - **Retener máximos** guarda el nivel más alto visto en cada frecuencia, para pillar las señales que van y vienen.
   Empieza de cero al encenderlo o al empezar el análisis.
 - **Exportar...** guarda el espectro en CSV (una fila por frecuencia, en dB sobre el suelo de ruido) o como imagen
-  PNG.
+  PNG. También sirve para [compartir la medición](#compartir-una-medición).
 
 **Limpiar**, junto al botón del análisis, borra las gráficas y la media y vuelve a barrer desde cero sin parar, para
 ver la banda tal como está ahora. En carrera está desactivado.
@@ -84,6 +84,24 @@ ver la banda tal como está ahora. En carrera está desactivado.
 Bajo la gráfica, la **cascada** (se puede plegar) guarda una fila por barrido, la más reciente arriba: unos 3 minutos
 con toda la banda. Una franja continua es un VTX; puntos sueltos, WiFi. Se ve cuándo se encendió un VTX y si se
 desplaza al calentarse.
+
+### Compartir una medición
+
+Las mediciones con otros VTX y receptores nos ayudan a mejorar el analizador. Si la app acierta, también nos sirve
+saberlo.
+
+1. Enciende el VTX y fija su canal.
+2. Empieza el análisis y espera al menos 5 barridos.
+3. Elige **Exportar... → Compartir medición...** y uno de los dos botones:
+   - **Publicar en GitHub...** guarda el archivo, abre su carpeta y te abre un
+     [formulario](https://github.com/Pwn3dP4nd4/FPV-PitScope/issues/new?template=measurement.yml) con el receptor y los canales
+     fijados ya puestos. Arrastra ahí el archivo y completa el resto: solo tú sabes qué VTX era, con qué potencia y si
+     la app acertó.
+   - **Guardar informe...** solo guarda el archivo, donde tú elijas. La app recuerda la carpeta.
+
+El archivo lleva el espectro, el receptor, la versión de la app, tu sistema operativo y lo que la app ha detectado y
+recomendado. **No lleva nombres de pilotos ni de redes WiFi**. Para publicarlo necesitas una cuenta de GitHub, lo que
+mandas es público y no se publica nada hasta que envías el formulario.
 
 ## La pestaña Canales
 

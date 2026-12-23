@@ -35,6 +35,7 @@ Settings are saved automatically and remembered the next time you open the app.
 | Videos | `Videos/FPV-PitScope` | The same, in your videos folder |
 | IQ recordings | `Documents/FPV-PitScope` | The same, in your documents folder |
 | Race reports and data | `Documents/FPV-PitScope/carreras` | The same, in your documents folder |
+| [Shared measurements](Choose-channels#share-a-measurement) | `Documents/FPV-PitScope/mediciones`, or the last folder you chose | The same, in your documents folder |
 
 You can change the snapshots and videos folders from the **File** menu, and the race reports one from the gear in
 the [History](Track-a-race#save-automatically). To go back to the initial settings, **close the

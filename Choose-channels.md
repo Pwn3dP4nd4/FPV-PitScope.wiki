@@ -75,7 +75,8 @@ The buttons on the line above the graph:
 - **Legend** explains each colour and mark on top of the graph. The waterfall has its own.
 - **Max hold** keeps the highest level seen at each frequency, to catch signals that come and go. It starts afresh
   when you turn it on or start the analysis.
-- **Export...** saves the spectrum as CSV (one row per frequency, in dB over the noise floor) or as a PNG picture.
+- **Export...** saves the spectrum as CSV (one row per frequency, in dB over the noise floor) or as a PNG picture. It
+  can also [share the measurement](#share-a-measurement).
 
 **Clear**, next to the analysis button, wipes the graphs and the average and sweeps again from scratch without
 stopping, to see the band as it is now. It is off during a race.
@@ -83,6 +84,23 @@ stopping, to see the band as it is now. It is off during a race.
 Under the graph, the **waterfall** (it can be folded away) keeps one row per sweep, newest on top: about the last
 3 minutes with the whole band. A continuous band is a VTX; scattered dots are WiFi. It shows when a VTX was switched on
 and whether it drifts as it warms up.
+
+### Share a measurement
+
+Measurements with other VTXs and receivers help us improve the analyzer. Correct detections are as useful as mistakes.
+
+1. Turn on the VTX and pin its channel.
+2. Start the analysis and let it run for at least 5 sweeps.
+3. Choose **Export... → Share measurement...** and one of the two buttons:
+   - **Publish on GitHub...** saves the file, opens its folder and opens a
+     [form](https://github.com/Pwn3dP4nd4/FPV-PitScope/issues/new?template=measurement.yml) with the receiver and the
+     pinned channels already filled in. Drag the file there and complete the rest: only you know which VTX it was, its
+     power and whether the app got it right.
+   - **Save report...** only saves the file, wherever you choose. The app remembers the folder.
+
+The file has the spectrum, the receiver, the app version, your operating system, and what the app detected and
+recommended. It has **no pilot or WiFi names**. You need a GitHub account to publish it, what you send is public, and
+nothing is published until you submit the form.
 
 ## The Channels tab
 

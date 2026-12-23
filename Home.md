@@ -5,7 +5,7 @@
 Choose 5.8 GHz channels for several pilots and track a race, check the 2.4 GHz band for ELRS, and watch 5.8 GHz FPV
 video (analog and HDZero) on Windows or Linux with an RTL8812BU USB WiFi adapter. An ESP32-C5 board can also be the
 receiver, here or in the browser with the [web version](ESP32-C5-board-and-web-version). These manuals are for
-**v0.21.0**.
+**v0.22.0**.
 
 **New here?** Start with [Getting started](Getting-started).
 

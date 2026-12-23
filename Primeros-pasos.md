@@ -106,7 +106,7 @@ El idioma se cambia en el menú **Idioma** y el tema claro u oscuro, en **Ver �
 ## 6. Actualizaciones
 
 Cuando sale una versión nueva, un aviso arriba de la ventana ofrece **Actualizar**: descarga la versión nueva, la
-comprueba y reinicia la app. **Novedades** muestra lo que ha cambiado. Durante una carrera, el aviso espera a que
+comprueba y reinicia la app, con una ventana pequeña que te dice cómo va. **Novedades** muestra lo que ha cambiado. Durante una carrera, el aviso espera a que
 acabe. **Opciones → Buscar versiones nuevas** lo desactiva.
 
 Solo se abre una copia de la app a la vez. Si la abres otra vez, pasa al frente la ventana que ya estaba abierta.

@@ -106,7 +106,7 @@ Change the language in the **Language** menu, and the light or dark theme in **V
 ## 6. Updates
 
 When a new version is out, a notice at the top of the window offers **Update**: it downloads the new version, checks
-it and restarts the app. **What's new** shows what changed. During a race the notice waits until it ends.
+it and restarts the app, with a small window that shows how it is going. **What's new** shows what changed. During a race the notice waits until it ends.
 **Options → Check for new versions** turns it off.
 
 Only one copy of the app opens at a time. If you open it again, the window that is already open comes to the front.
