@@ -145,7 +145,7 @@ izquierda a derecha:
     nunca van detrás. Sus eventos se agrupan en graves, avisos, cambios de canal e información. Al lado, quién tuvo
     más problemas y quién ninguno.
   - **Cronológico** muestra todos los eventos por orden.
-- **Informe...**, **PDF**, la carpeta, el engranaje y la flecha, explicados [más abajo](#el-informe-de-carrera).
+- **Informe...**, la carpeta, el engranaje y la flecha, explicados [más abajo](#el-informe-de-carrera).
 
 Además de las recomendaciones, apunta:
 
@@ -161,8 +161,9 @@ Además de las recomendaciones, apunta:
 
 *Datos simulados: a Ana le empeora el vídeo en su segunda vuelta.*
 
-**Informe...** crea una página web, que se abre en el navegador. **PDF** guarda el mismo informe en PDF, para imprimirlo
-o enviarlo. De cada carrera, lleva:
+**Informe...** pregunta el formato: **Página web (HTML)...**, que se abre en el navegador, o **PDF...**, para imprimirlo o
+enviarlo. El contenido es el mismo. (En la v0.23 de escritorio, **PDF** es un botón aparte, al lado.) De cada carrera,
+lleva:
 
 - Tarjetas arriba: el peor vídeo, cuántos vídeos degradados, los cambios de canal para la próxima carrera y los
   pilotos sin problemas.
@@ -209,8 +210,8 @@ guardan el informe y los datos, el informe enlaza las imágenes de la carpeta de
 carpeta junto al informe.
 
 El botón de la **carpeta**, a la izquierda del engranaje, lista los informes guardados antes y abre el que elijas
-(*Otro informe...* busca uno en otro sitio). Si la carrera ya tiene su informe, **Informe...** pregunta si abrirlo o
-generar otro.
+(*Otro informe...* busca uno en otro sitio). Si la carrera ya tiene su página web, al elegir ese formato
+en **Informe...** pregunta si abrirla o generar otra.
 
 La **flecha** de al lado abre el historial en su propia ventana, con más sitio para las imágenes; el mismo botón lo
 devuelve a su sitio.

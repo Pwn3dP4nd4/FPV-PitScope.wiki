@@ -138,8 +138,8 @@ Cambiar los fijados a mano en plena carrera cierra lo de hasta entonces con su r
 Guarda todas las carreras, una tras otra (se elige cuál ver arriba, o todas), hasta que cierras el programa o pulsas
 **Limpiar historial**; **Copiar como texto** lo pasa al portapapeles y **Exportar...** a un CSV (o texto), con la
 carrera, el piloto y la categoría de cada evento, y en los vídeos degradados y los cortes desde cuándo y cuánto
-duraron. Los números llevan los decimales de tu idioma. **Informe...** crea una página web, y **PDF** un archivo
-para imprimir o enviar, con una gráfica y una tabla para comparar a todos los pilotos, una gráfica de SNR
+duraron. Los números llevan los decimales de tu idioma. **Informe...** crea una página web o un PDF, lo que
+elijas, con una gráfica y una tabla para comparar a todos los pilotos, una gráfica de SNR
 por piloto, sus vídeos degradados y cortes, los cambios de canal para la próxima carrera, y un resumen del día por
 canal; el
 engranaje de al lado guarda el informe y los datos solos al acabar cada carrera (ver [Seguir una

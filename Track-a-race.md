@@ -143,7 +143,7 @@ warnings and changes from every race, with a summary of each one when it stops. 
     them. Their events are grouped into serious, warnings, channel changes and information. Next to it, who had the
     most trouble and who had none.
   - **Timeline** shows every event in order.
-- **Report...**, **PDF**, the folder, the gear and the arrow, explained [below](#the-race-report).
+- **Report...**, the folder, the gear and the arrow, explained [below](#the-race-report).
 
 Besides the recommendations, it records:
 
@@ -159,8 +159,8 @@ Besides the recommendations, it records:
 
 *Simulated data: Ana's video gets weak in her second lap.*
 
-**Report...** creates a web page, which opens in your browser. **PDF** saves the same report as a PDF, to print or send.
-For each race, it has:
+**Report...** asks for the format: **Web page (HTML)...**, which opens in your browser, or **PDF...**, to print or send.
+The content is the same. (In the v0.23 desktop app, **PDF** is a separate button next to it.) For each race, it has:
 
 - Cards at the top: the worst video, how many weak-video episodes, the channel changes for the next race, and the
   pilots with no trouble.
@@ -207,8 +207,8 @@ report and the data are saved, the report links the pictures in the data folder 
 the report.
 
 The **folder** button, to the left of the gear, lists the reports saved before and opens the one you choose (*Other
-report...* looks for one elsewhere). If the race already has its report, **Report...** asks whether to open it or to
-generate a new one.
+report...* looks for one elsewhere). If the race already has its web page, choosing that
+format in **Report...** asks whether to open it or to generate a new one.
 
 The **arrow** next to it opens the history in its own window, with more room for the pictures; the same button takes
 it back.
