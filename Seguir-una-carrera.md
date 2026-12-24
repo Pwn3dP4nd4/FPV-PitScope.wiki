@@ -33,7 +33,7 @@ del mejor al peor. A diferencia del [historial de carreras](#revisar-el-historia
 
 ### Con RotorHazard
 
-Si cronometras con [RotorHazard](https://github.com/RotorHazard/RotorHazard), la app puede seguirlo: coge los pilotos y
+Si cronometras con [RotorHazard](https://github.com/RotorHazard/RotorHazard), la app puede seguirlo: usa los pilotos y
 canales de la manga que lleve, y su carrera empieza y para a la vez que la del cronometrador. Solo en la app de
 escritorio.
 
@@ -45,7 +45,7 @@ escritorio.
    empiece la carrera del cronometrador; si no, esa carrera no se sigue.
 
 En modo práctica, sin manga, fija las frecuencias de los nodos del cronometrador. Si cambias a un piloto de canal,
-cámbialo también en RotorHazard: al acabar la carrera, la app vuelve a coger los canales del cronometrador.
+cámbialo también en RotorHazard: al acabar la carrera, la app vuelve a leer los canales del cronometrador.
 
 Se ha probado con un RotorHazard simulado, todavía no con un cronometrador de verdad.
 
