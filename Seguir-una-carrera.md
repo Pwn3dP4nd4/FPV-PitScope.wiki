@@ -34,11 +34,12 @@ del mejor al peor. A diferencia del [historial de carreras](#revisar-el-historia
 ### Con RotorHazard
 
 Si cronometras con [RotorHazard](https://github.com/RotorHazard/RotorHazard), la app puede seguirlo: usa los pilotos y
-canales de la manga que lleve, y su carrera empieza y para a la vez que la del cronometrador. Solo en la app de
-escritorio.
+canales de la manga que lleve, su carrera empieza y para a la vez que la del cronometrador, y el informe
+muestra [cómo fue el vídeo en cada vuelta](#el-vídeo-de-cada-vuelta). Solo en la app de escritorio.
 
 1. Instala el [plugin de FPV-PitScope](https://github.com/Pwn3dP4nd4/fpvpitscope-rotorhazard#español) en RotorHazard y
-   reinícialo. Solo lee: en RotorHazard no cambia nada.
+   reinícialo. Solo lee: en RotorHazard no cambia nada. Si lo instalaste antes de la v0.23, cámbialo por la versión
+   0.2.0: la anterior no da las vueltas.
 2. En *Pilotos y mangas*, escribe la dirección del cronometrador (por ejemplo, `192.168.1.50`) y pulsa **Probar
    conexión**. Si falla, te dice por qué: no contesta, falta el plugin o las versiones no coinciden.
 3. Elige **RotorHazard** en el selector de manga y pulsa **Empezar el análisis**. Tiene que estar en marcha cuando
@@ -130,9 +131,9 @@ No quites ni añadas canales fijados a mano durante la carrera, porque eso reini
 
 ## Revisar el historial
 
-![El historial en modo demo, por piloto](img/history-es.png)
+![El historial, por piloto](img/history-es.png)
 
-*Datos simulados del modo demo.*
+*Datos simulados.*
 
 En la pestaña **Carrera**, los botones **En vivo** e **Historial**, a la derecha, cambian entre la carrera y su
 historial: los avisos y los cambios de todas las carreras, con un resumen de cada una al parar. Su fila de arriba, de
@@ -144,7 +145,7 @@ izquierda a derecha:
     nunca van detrás. Sus eventos se agrupan en graves, avisos, cambios de canal e información. Al lado, quién tuvo
     más problemas y quién ninguno.
   - **Cronológico** muestra todos los eventos por orden.
-- **Informe...**, la carpeta, el engranaje y la flecha, explicados [más abajo](#el-informe-de-carrera).
+- **Informe...**, **PDF**, la carpeta, el engranaje y la flecha, explicados [más abajo](#el-informe-de-carrera).
 
 Además de las recomendaciones, apunta:
 
@@ -156,14 +157,19 @@ Además de las recomendaciones, apunta:
 
 ### El informe de carrera
 
-![Un informe de carrera en modo demo: las tarjetas de arriba y el primer piloto, con su gráfica de SNR y la imagen de su vídeo degradado](img/report-es.png)
+![Un informe de carrera: las tarjetas de arriba, la gráfica con todos los pilotos y la tabla que los compara](img/report-es.png)
 
-*Datos simulados del modo demo: dos pilotos tienen a alguien más en su canal toda la carrera.*
+*Datos simulados: a Ana le empeora el vídeo en su segunda vuelta.*
 
-**Informe...** crea una página web (se abre en el navegador; se puede enviar o imprimir a PDF) con, de cada carrera:
+**Informe...** crea una página web, que se abre en el navegador. **PDF** guarda el mismo informe en PDF, para imprimirlo
+o enviarlo. De cada carrera, lleva:
 
 - Tarjetas arriba: el peor vídeo, cuántos vídeos degradados, los cambios de canal para la próxima carrera y los
   pilotos sin problemas.
+- **Todos los pilotos** juntos: una gráfica de SNR con un color por piloto, y una tabla con el buen vídeo de cada uno, su
+  SNR, su calidad, sus vídeos degradados, el tiempo sin verlo y los intrusos. *Buen vídeo* es cuántos de sus barridos
+  llegaron a 25 dB o más sin nadie más en su canal. En la página web, pulsa un nombre para ver solo a ese piloto, y
+  pasa el ratón por una gráfica para ver la SNR de ese momento.
 - De cada piloto: sus números (SNR, calidad, barridos sin verlo de cuántos, intrusos, interferencia), cuándo se le
   vio por última vez, a qué canal cambiarlo para la próxima carrera y si se aplicó, y una **gráfica de SNR** a lo
   largo de la carrera, con los vídeos degradados (rojo), los cortes (gris) y los barridos con alguien más en su canal
@@ -172,17 +178,34 @@ Además de las recomendaciones, apunta:
 - Cada vídeo degradado con su imagen (clic para ampliarla) y cada corte, de qué hora a qué hora.
 - La cronología al final, con los cortes y los vídeos degradados a la hora en que empezaron.
 
+Si a un piloto no se le vio nunca, dice a qué puede deberse: su VTX estaba apagado, en otro canal o fuera del alcance
+del adaptador.
+
 Con **Todas las carreras** empieza por un **resumen por canal**: un canal por fila y una carrera por columna, con la
 calidad del vídeo, *nunca visto* o *→ R2* si se movió a su piloto, en cuántas carreras tuvo problemas y su calidad
 mediana. Así se ve de un vistazo qué canales evitar la próxima vez.
 
 Si una carrera siguió más de 2 minutos sin ver a nadie, su subtítulo lo dice: nadie la paró.
 
+### El vídeo de cada vuelta
+
+![El apartado de Ana en el informe: su gráfica de SNR, la tabla de vueltas, con la mejor y la de peor vídeo marcadas, y la imagen de su vídeo degradado](img/laps-es.png)
+
+Si la app sigue a [RotorHazard](#con-rotorhazard), cada piloto tiene también una tabla con sus vueltas: el tiempo, la SNR
+habitual y la más baja, cuánto de la vuelta tuvo buen vídeo, y sus cortes e intrusos. La **mejor vuelta** y la de **peor
+vídeo** salen marcadas.
+
+- La app mide a cada piloto más o menos una vez cada 3 segundos. Si una vuelta tiene menos de 4 medidas, pone **pocos
+  datos** en vez de una nota. Es normal en vueltas de menos de unos 12 segundos.
+- Si corriges una vuelta en RotorHazard al acabar la carrera, antes de guardarla o borrarla allí, genera otra vez el
+  informe: el que se guardó solo al acabar no cambia.
+- Es el vídeo que recibió el adaptador en boxes, no lo que vio el piloto en las gafas.
+
 ### Guardar automáticamente
 
-El **engranaje** junto a **Informe...** guarda **su informe** y/o **sus datos (CSV e imágenes)** al acabar cada
+El **engranaje** junto a **Informe...** guarda **su informe**, **su informe en PDF** y/o **sus datos (CSV e imágenes)** al acabar cada
 carrera, en *Documentos/FPV-PitScope/carreras* (se puede cambiar la carpeta). El informe se guarda por defecto. Si se
-guardan los dos, el informe enlaza las imágenes de la carpeta de los datos en lugar de llevarlas otra vez: deja la
+guardan el informe y los datos, el informe enlaza las imágenes de la carpeta de los datos en lugar de llevarlas otra vez: deja la
 carpeta junto al informe.
 
 El botón de la **carpeta**, a la izquierda del engranaje, lista los informes guardados antes y abre el que elijas

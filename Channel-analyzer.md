@@ -137,7 +137,8 @@ Changing the pinned channels by hand mid-race closes what came before with its s
 It keeps every race, one after another (choose which one to see at the top, or all of them), until you quit the
 program or press **Clear history**; **Copy as text** puts it on the clipboard and **Export...** in a CSV (or text)
 file, with each event's race, pilot and category, and for weak video and dropouts from when and for how long. The
-figures use your language's decimal separator. **Report...** makes a web page with an SNR chart per pilot, its weak
+figures use your language's decimal separator. **Report...** makes a web page, and **PDF** a file to print or send, with a
+chart and a table to compare all the pilots, an SNR chart per pilot, its weak
 video and dropouts, the channel changes for the next race, and a day summary by channel; the gear next to it saves the
 report and the data by themselves after each race (see [Track a race](Track-a-race#the-race-report)).
 

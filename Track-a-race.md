@@ -33,10 +33,12 @@ best to worst. Unlike the [race history](#review-the-history), it is kept when y
 ### With RotorHazard
 
 If you time with [RotorHazard](https://github.com/RotorHazard/RotorHazard), the app can follow it: it takes the pilots
-and channels of the current heat, and its race starts and stops with the timer's. Desktop app only.
+and channels of the current heat, its race starts and stops with the timer's, and the report shows
+[how the video was in each lap](#the-video-in-each-lap). Desktop app only.
 
 1. Install the [FPV-PitScope plugin](https://github.com/Pwn3dP4nd4/fpvpitscope-rotorhazard#install) in RotorHazard and
-   restart it. It only reads: it changes nothing in RotorHazard.
+   restart it. It only reads: it changes nothing in RotorHazard. If you installed it before v0.23, replace it with
+   version 0.2.0: the older one does not give the laps.
 2. In *Pilots and heats*, type the timer's address (such as `192.168.1.50`) and press **Test connection**. If it fails,
    it says why: no answer, no plugin, or a version that does not match.
 3. Choose **RotorHazard** in the heat selector and press **Start analysis**. The analysis has to be running when the
@@ -128,9 +130,9 @@ Do not pin or unpin channels by hand during the race, because that restarts trac
 
 ## Review the history
 
-![The history in demo mode, by pilot](img/history-en.png)
+![The history, by pilot](img/history-en.png)
 
-*Simulated data from demo mode.*
+*Simulated data.*
 
 In the **Race** tab, the **Live** and **History** buttons on the right switch between the race and its history: the
 warnings and changes from every race, with a summary of each one when it stops. Its top row, from left to right:
@@ -141,7 +143,7 @@ warnings and changes from every race, with a summary of each one when it stops. 
     them. Their events are grouped into serious, warnings, channel changes and information. Next to it, who had the
     most trouble and who had none.
   - **Timeline** shows every event in order.
-- **Report...**, the folder, the gear and the arrow, explained [below](#the-race-report).
+- **Report...**, **PDF**, the folder, the gear and the arrow, explained [below](#the-race-report).
 
 Besides the recommendations, it records:
 
@@ -153,14 +155,19 @@ Besides the recommendations, it records:
 
 ### The race report
 
-![A race report in demo mode: the cards at the top and the first pilot, with its SNR chart and weak-video picture](img/report-en.png)
+![A race report: the cards at the top, the chart with all the pilots and the table that compares them](img/report-en.png)
 
-*Simulated data from demo mode: two pilots have someone else on their channel for the whole race.*
+*Simulated data: Ana's video gets weak in her second lap.*
 
-**Report...** creates a web page (it opens in your browser; you can send it or print it to PDF) with, for each race:
+**Report...** creates a web page, which opens in your browser. **PDF** saves the same report as a PDF, to print or send.
+For each race, it has:
 
 - Cards at the top: the worst video, how many weak-video episodes, the channel changes for the next race, and the
   pilots with no trouble.
+- **All pilots** together: one SNR chart with a colour per pilot, and a table with each one's good video, SNR, quality,
+  weak video, time not seen and intruders. *Good video* is how many of its sweeps were at 25 dB or more with nobody else
+  on its channel. In the web page, click a name to see only that pilot, and move the mouse over a chart to read the
+  SNR at that moment.
 - For each pilot: its figures (SNR, quality, sweeps without it out of how many, intruders, interference), when it was
   last seen, which channel to change it to for the next race and whether it was applied, and an **SNR chart** over
   the race, with the weak-video episodes (red), the dropouts (grey) and sweeps with someone else on its channel
@@ -169,17 +176,34 @@ Besides the recommendations, it records:
 - Each weak-video episode with its picture (click to enlarge) and each dropout, from when to when.
 - The timeline at the end, with dropouts and weak video placed when they started.
 
+A pilot who was never seen gets a possible reason instead: its VTX was off, on another channel or out of the adapter's
+reach.
+
 With **All races** it starts with a **summary by channel**: one row per channel and one column per race, with the
 video quality, *never seen* or *→ R2* if its pilot was moved, in how many races it had trouble and its median
 quality. It shows at a glance which channels to avoid next time.
 
 If a race went on for more than 2 minutes with nobody seen, its subtitle says so: nobody stopped it.
 
+### The video in each lap
+
+![Ana's section in the report: her SNR chart, the lap table, with the best lap and the one with the worst video marked, and the picture of her weak video](img/laps-en.png)
+
+If the app follows [RotorHazard](#with-rotorhazard), each pilot also gets a table with its laps: the time, the usual and
+the lowest SNR, how much of the lap had good video, and its dropouts and intruders. The **best lap** and the one with the
+**worst video** are marked.
+
+- The app measures each pilot about once every 3 seconds. A lap with fewer than 4 measurements says **few data**
+  instead of a rating, which is normal in laps shorter than about 12 seconds.
+- If you correct a lap in RotorHazard after the race, before saving or clearing it there, generate the report again: the
+  one saved by itself when the race ended does not change.
+- It is the video the adapter received in the pits, not what the pilot saw in the goggles.
+
 ### Save automatically
 
-The **gear** next to **Report...** saves **its report** and/or **its data (CSV and pictures)** by themselves when each
-race ends, in *Documents/FPV-PitScope/carreras* (you can change the folder). The report is saved by default. If both
-are saved, the report links the pictures in the data folder instead of carrying them again: keep the folder next to
+The **gear** next to **Report...** saves **its report**, **its report as PDF** and/or **its data (CSV and pictures)** by themselves when each
+race ends, in *Documents/FPV-PitScope/carreras* (you can change the folder). The report is saved by default. If the
+report and the data are saved, the report links the pictures in the data folder instead of carrying them again: keep the folder next to
 the report.
 
 The **folder** button, to the left of the gear, lists the reports saved before and opens the one you choose (*Other
